@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>The Morning Paper</title>
+    <link>https://progressiveconversations-newsletter.beehiiv.com/</link>
+    <description>Progressive Conversations' daily Morning Paper — the day's progressive news, explained in plain language.</description>
+    <language>en-us</language>
+    <copyright>© 2026 Progressive Conversations</copyright>
+    <managingEditor>lindonmatthew@gmail.com (Lindon Matthew)</managingEditor>
+    <itunes:author>Lindon Matthew</itunes:author>
+    <itunes:summary>Progressive Conversations' daily Morning Paper — the day's progressive news, explained in plain language.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Lindon Matthew</itunes:name>
+      <itunes:email>lindonmatthew@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://progressiveconversations.github.io/morning-paper-feed/cover.png"/>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>The Morning Paper — November 30, 2026</title>
+      <description>Vesper reads today's Progressive Conversations Morning Paper: the Senate leadership vote, Portland workers losing coverage tonight, the Epstein files vote coming, Fair Fares expansion in New York, and Oregon's universal health plan.</description>
+      <itunes:summary>Vesper reads today's Progressive Conversations Morning Paper: the Senate leadership vote, Portland workers losing coverage tonight, the Epstein files vote coming, Fair Fares expansion in New York, and Oregon's universal health plan.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 11:30:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-fc689614-708d-4dba-bda6-3aac3e3b9a3d.mp3" length="3481854" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-fc689614-708d-4dba-bda6-3aac3e3b9a3d.mp3</guid>
+      <itunes:duration>7:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Morning Paper — November 29, 2026</title>
+      <description>Vesper reads today's Progressive Conversations Morning Paper: Defend the Vote marches, two million children losing food stamps, ACA premiums up 58 percent, a prosecutor warning Democrats, and Serrano holding the Senate's top post.</description>
+      <itunes:summary>Vesper reads today's Progressive Conversations Morning Paper: Defend the Vote marches, two million children losing food stamps, ACA premiums up 58 percent, a prosecutor warning Democrats, and Serrano holding the Senate's top post.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-5dbc1b80-95ee-4e61-89ca-0086ccbcbbc1.mp3" length="4683966" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-5dbc1b80-95ee-4e61-89ca-0086ccbcbbc1.mp3</guid>
+      <itunes:duration>9:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Morning Paper — November 28, 2026</title>
+      <description>Vesper reads today's Progressive Conversations Morning Paper: new tariff proposals, Medicare cut-off letters to about 300,000 immigrants, Medicaid work rules, the Epstein BOP deadline passing, and the Macy's parade back on after the storm.</description>
+      <itunes:summary>Vesper reads today's Progressive Conversations Morning Paper: new tariff proposals, Medicare cut-off letters to about 300,000 immigrants, Medicaid work rules, the Epstein BOP deadline passing, and the Macy's parade back on after the storm.</itunes:summary>
+      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-03c90208-4549-48d7-b0ef-2af9ae022c54.mp3" length="4204734" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-03c90208-4549-48d7-b0ef-2af9ae022c54.mp3</guid>
+      <itunes:duration>8:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Morning Paper — November 27, 2026</title>
+      <description>Vesper reads today's Progressive Conversations Morning Paper: the Epstein BOP deadline, Trump on meeting El-Sayed about Medicare for All, a 104-day strike win, Thanksgiving food lines after the SNAP cuts, and the Senate leadership fight.</description>
+      <itunes:summary>Vesper reads today's Progressive Conversations Morning Paper: the Epstein BOP deadline, Trump on meeting El-Sayed about Medicare for All, a 104-day strike win, Thanksgiving food lines after the SNAP cuts, and the Senate leadership fight.</itunes:summary>
+      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-3148a5d8-d4df-491c-8c3e-0438b36feb5e.mp3" length="3312126" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-3148a5d8-d4df-491c-8c3e-0438b36feb5e.mp3</guid>
+      <itunes:duration>6:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Morning Paper — November 25, 2026</title>
+      <description>Vesper reads today's Progressive Conversations Morning Paper: Brigham nurses ratify, measles, and New York on Thanksgiving eve.</description>
+      <itunes:summary>Vesper reads today's Progressive Conversations Morning Paper: Brigham nurses ratify, measles, and New York on Thanksgiving eve.</itunes:summary>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-4ec12d94-41b6-4db3-9fc9-76a112b2cb10.mp3" length="2972094" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1443266345540571/776640f8-f80f-45a6-99a9-c4a6e1003738/ep-4ec12d94-41b6-4db3-9fc9-76a112b2cb10.mp3</guid>
+      <itunes:duration>6:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
