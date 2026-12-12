@@ -6,12 +6,12 @@
     <description>Progressive Conversations' daily Morning Paper — the day's progressive news, explained in plain language.</description>
     <language>en-us</language>
     <copyright>© 2026 Progressive Conversations</copyright>
-    <managingEditor>lindonmatthew@gmail.com (Lindon Matthew)</managingEditor>
+    <managingEditor>lindonmmatthew@gmail.com (Lindon Matthew)</managingEditor>
     <itunes:author>Lindon Matthew</itunes:author>
     <itunes:summary>Progressive Conversations' daily Morning Paper — the day's progressive news, explained in plain language.</itunes:summary>
     <itunes:owner>
       <itunes:name>Lindon Matthew</itunes:name>
-      <itunes:email>lindonmatthew@gmail.com</itunes:email>
+      <itunes:email>lindonmmatthew@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://progressiveconversations.github.io/morning-paper-feed/cover.png"/>
     <itunes:category text="News">
