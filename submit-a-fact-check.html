@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a Fact-Check — Progressive Conversations</title>
+<meta name="description" content="See a claim online that smells off? Send it to Progressive Conversations. We verify it against primary sources and publish what we find — true, false, or somewhere in between.">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #0E284C; color: #fff; margin: 0; padding: 32px 20px 48px; }
+  main { max-width: 620px; margin: 0 auto; }
+  a.home { color: #F5E642; text-decoration: none; font-weight: 700; font-size: 14px; }
+  h1 { font-size: 30px; margin: 14px 0 6px; line-height: 1.2; }
+  p.tag { color: #F5E642; font-weight: 700; margin: 0 0 18px; font-size: 13px; letter-spacing: .04em; }
+  p.intro { color: #cdd9ea; font-size: 15.5px; line-height: 1.6; margin: 0 0 14px; }
+  p.intro strong { color: #fff; }
+  form { background: #fff; color: #0E284C; border-radius: 14px; padding: 24px 22px 20px; margin-top: 22px; }
+  label { display: block; font-weight: 700; font-size: 14.5px; margin: 0 0 6px; }
+  label small { display: block; font-weight: 400; color: #43587a; font-size: 13px; margin-top: 2px; line-height: 1.45; }
+  input[type="text"], input[type="url"], input[type="email"], textarea, select {
+    width: 100%; box-sizing: border-box; font: inherit; font-size: 15.5px;
+    padding: 11px 12px; border: 2px solid #c3cfe0; border-radius: 9px; margin: 0 0 18px; background: #fbfcfe; color: #0E284C;
+  }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: #0E284C; }
+  textarea { min-height: 96px; resize: vertical; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button { background: #F5E642; color: #0E284C; border: none; font: inherit; font-weight: 800; font-size: 16.5px; padding: 13px 22px; border-radius: 10px; cursor: pointer; width: 100%; }
+  button:hover { background: #ffe914; }
+  button:disabled { opacity: .55; cursor: wait; }
+  .fineprint { color: #43587a; font-size: 12.5px; line-height: 1.5; margin: 14px 0 0; }
+  #done { display: none; background: #123a1f; border: 2px solid #2f9e5f; color: #dff5e6; border-radius: 14px; padding: 22px; margin-top: 22px; line-height: 1.6; font-size: 15.5px; }
+  #done strong { color: #fff; }
+  #error { display: none; background: #4c1420; border: 2px solid #c0392b; color: #fbe3e6; border-radius: 14px; padding: 18px 22px; margin-top: 22px; line-height: 1.55; font-size: 15px; }
+  .how { margin-top: 30px; }
+  .how h2 { font-size: 19px; margin: 0 0 10px; }
+  .how ol { color: #cdd9ea; line-height: 1.65; font-size: 15px; padding-left: 22px; margin: 0; }
+  .how ol strong { color: #fff; }
+  footer { margin-top: 34px; color: #8ba0bd; font-size: 13px; line-height: 1.5; }
+  footer a { color: #F5E642; }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="./">← Progressive Conversations</a>
+  <h1>Submit a fact-check</h1>
+  <p class="tag">YOU SEND THE CLAIM. WE CHECK THE RECEIPTS.</p>
+  <p class="intro">See a post, video, or meme making a claim that smells off — a number that seems too big, a quote that seems too perfect, a "fact" everybody is sharing and nobody is sourcing? Send it here.</p>
+  <p class="intro">We check every submission against <strong>primary sources</strong> — the actual bill, the actual vote, the actual data — never just other people's summaries. If a claim is true, we say so. If it's false or rigged, we show the receipts. The strongest submissions become full fact-checks on the site and in our videos.</p>
+
+  <form id="fc-form" novalidate>
+    <label for="claim">The claim — or a link to it *
+      <small>Paste the link to the post, video, or article if you have it. No link? Type the claim as exactly as you can.</small>
+    </label>
+    <textarea id="claim" name="claim" required placeholder="e.g. https://… or “Senator X said Y happened last week”"></textarea>
+
+    <label for="where">Where did you see it?</label>
+    <select id="where" name="where_seen">
+      <option value="">Choose one (optional)</option>
+      <option>Facebook</option>
+      <option>Instagram</option>
+      <option>TikTok</option>
+      <option>Threads</option>
+      <option>X / Twitter</option>
+      <option>YouTube</option>
+      <option>Truth Social</option>
+      <option>News article</option>
+      <option>Somewhere else</option>
+    </select>
+
+    <label for="why">Why do you want it checked?
+      <small>What looks off about it? Anything you already found is welcome too.</small>
+    </label>
+    <textarea id="why" name="why_check" placeholder="Optional — a line or two is plenty"></textarea>
+
+    <label for="name">Your name
+      <small>Optional. If we publish the check, we can credit you as the tipster — first name only.</small>
+    </label>
+    <input type="text" id="name" name="name" autocomplete="name">
+
+    <label for="email">Your email
+      <small>Optional — only used if we need to ask a follow-up or tell you the check is published. Never shared, never added to any list.</small>
+    </label>
+    <input type="email" id="email" name="email" autocomplete="email">
+
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+    <button type="submit" id="send">Send it for checking</button>
+    <p class="fineprint">* Required. Submissions go to the Progressive Conversations inbox. Not every submission becomes a published fact-check — we take the ones we can verify or debunk with primary sources, and we read everything.</p>
+  </form>
+
+  <div id="done" role="status"><strong>Got it — thank you.</strong><br>Your claim is in the queue. We verify against primary sources before anything is published, so checks take a little time. Watch the <a href="./#fact-checks" style="color:#F5E642">fact-check desk</a> and the Morning Paper for the result.</div>
+  <div id="error" role="alert">That didn't go through — please check your connection and try once more. If it keeps failing, send the claim through the newsletter page instead.</div>
+
+  <div class="how">
+    <h2>How a submission becomes a fact-check</h2>
+    <ol>
+      <li><strong>We find the original.</strong> The full video, the full quote, the document underneath the claim.</li>
+      <li><strong>We verify.</strong> Multiple independent sources, primary documents first. Wikipedia alone is never enough.</li>
+      <li><strong>We publish the verdict</strong> — true, false, or partly true — with the sources linked, on the website. News and policy checks also run in the Morning Paper.</li>
+    </ol>
+  </div>
+
+  <footer>Run by Lindon Matthew, LPN, Albany, NY.<br>Prefer email? Reply to any Morning Paper issue, or <a href="https://progressiveconversations-newsletter.beehiiv.com/">subscribe to the newsletter</a>.</footer>
+</main>
+<script>
+  document.getElementById('fc-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var form = e.target, btn = document.getElementById('send');
+    var claim = document.getElementById('claim').value.trim();
+    if (!claim) { document.getElementById('claim').focus(); return; }
+    if (form.querySelector('[name="_honey"]').value) { return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    var data = {
+      claim: claim,
+      where_seen: document.getElementById('where').value,
+      why_check: document.getElementById('why').value,
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      _subject: 'Fact-check submission — progressiveconversations.com',
+      _template: 'table'
+    };
+    fetch('https://formsubmit.co/ajax/lindonmmatthew@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function (r) {
+      if (!r.ok) { throw new Error('send failed'); }
+      form.style.display = 'none';
+      document.getElementById('done').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = 'Send it for checking';
+      document.getElementById('error').style.display = 'block';
+    });
+  });
+</script>
+</body>
+</html>
