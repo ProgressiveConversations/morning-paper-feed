@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
-    <title>The Morning Paper</title>
+    <title>The Morning Progressive</title>
     <link>https://progressiveconversations-newsletter.beehiiv.com/</link>
-    <description>Progressive Conversations' daily Morning Paper — the day's progressive news, explained in plain language.</description>
+    <description>Progressive Conversations' daily Morning Progressive — the day's progressive news, explained in plain language.</description>
     <language>en-us</language>
     <copyright>© 2026 Progressive Conversations</copyright>
     <managingEditor>lindonmmatthew@gmail.com (Lindon Matthew)</managingEditor>
     <itunes:author>Lindon Matthew</itunes:author>
-    <itunes:summary>Progressive Conversations' daily Morning Paper — the day's progressive news, explained in plain language.</itunes:summary>
+    <itunes:summary>Progressive Conversations' daily Morning Progressive — the day's progressive news, explained in plain language.</itunes:summary>
     <itunes:owner>
       <itunes:name>Lindon Matthew</itunes:name>
       <itunes:email>lindonmmatthew@gmail.com</itunes:email>
