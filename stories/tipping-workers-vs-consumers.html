@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Progressive Conversations — The Morning Paper</title>
+<meta name="description" content="The Morning Paper for Friday, December 11, 2026 — " />
+<link rel="canonical" href="https://progressiveconversations.com/editions/2026-12-13.html" />
+<meta property="og:title" content="Progressive Conversations — The Morning Paper" />
+<meta property="og:description" content="The Morning Paper for Friday, December 11, 2026 — " />
+<meta property="og:url" content="https://progressiveconversations.com/editions/2026-12-13.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Progressive Conversations — The Morning Paper" />
+<meta name="twitter:description" content="The Morning Paper for Friday, December 11, 2026 — " />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .front{padding:26px 0 6px}
+  .front-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:28px;align-items:start}
+  @media(max-width:860px){.front-grid{grid-template-columns:1fr}}
+  .lead h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:900;margin-top:8px}
+  .lead h1 em{font-style:normal;color:var(--navy)}
+  .lead .lede{font-size:1.18rem;color:var(--ink2);margin-top:14px}
+  .lead figure{margin:18px 0 0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .lead figure img{width:100%;height:min(44vh,440px);object-fit:cover}
+  .lead figcaption{font-family:"Archivo",sans-serif;font-size:.78rem;color:var(--muted);padding:8px 2px 0}
+  .rail{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);padding:18px}
+  .rail h2{font-size:1.15rem}
+  .rail ul{list-style:none;margin:12px 0 0;padding:0}
+  .rail li{padding:11px 0;border-top:1px solid var(--line);font-size:1rem}
+  .rail li:first-child{border-top:0;padding-top:2px}
+  .rail .when{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+  .rail p{margin:2px 0 4px;color:var(--ink2)}
+  .plat-links{font-family:"Archivo",sans-serif;font-size:.85rem;font-weight:700}
+  .plat-links a{margin-right:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+  .sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;margin-top:6px}
+  .sec-sub{color:var(--ink2);max-width:780px;margin-top:8px}
+
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 18px}
+  .filters button{font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:40px}
+  .filters button[aria-pressed="true"]{background:var(--navy-deep);color:#fff;border-color:var(--navy-deep)}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .card img{width:100%;height:210px;object-fit:cover}
+  .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card .meta{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .card h3{font-size:1.28rem;font-weight:800}
+  .card p{margin:0;color:var(--ink2);font-size:1rem}
+  .card .fact{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:.95rem;color:var(--muted)}
+  .card .fact strong{color:var(--ink)}
+  .card[hidden]{display:none}
+
+  .paper{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .paper-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;align-items:center}
+  @media(max-width:820px){.paper-grid{grid-template-columns:1fr}}
+  .paper img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:var(--radius)}
+  .paper h2{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:900;margin-top:6px}
+  .paper ul{padding-left:1.15em;margin:.7em 0}
+  .paper li{margin:.4em 0}
+  .sub-note{font-family:"Archivo",sans-serif;font-size:.85rem;color:var(--muted);margin-top:10px}
+
+  .dives{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+  @media(max-width:900px){.dives{grid-template-columns:1fr}}
+  .dive{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:var(--radius);padding:18px;background:var(--card)}
+  .dive .meta{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .dive h3{font-size:1.2rem;font-weight:800;margin-top:6px}
+  .dive p{color:var(--ink2);font-size:1rem;margin:.55em 0 0}
+  .checks{list-style:none;padding:0;margin:18px 0 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .checks li{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+  .checks li:last-child{border-bottom:0}
+  @media(max-width:560px){.checks li{flex-direction:column;gap:8px}}
+  .verdict-badge{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;padding:4px 10px;border-radius:3px;white-space:nowrap;margin-top:3px}
+  .v-false{background:var(--false);color:#fff}
+  .v-true{background:var(--true);color:#fff}
+  .v-mixed{background:var(--yellow);color:var(--yellow-ink)}
+  @media (prefers-color-scheme: dark){.v-false,.v-true{color:#0c1320}}
+  .checks h3{font-size:1.08rem;font-weight:800}
+  .checks p{margin:3px 0 0;color:var(--ink2);font-size:.98rem}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  @media(max-width:860px){.two-col{grid-template-columns:1fr}}
+  .series{list-style:none;padding:0;margin:14px 0 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .series li{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;background:var(--card);border-bottom:1px solid var(--line);font-family:"Archivo",sans-serif;font-size:.95rem;align-items:baseline;flex-wrap:wrap}
+  .series li:last-child{border-bottom:0}
+  .series .who{font-weight:800}
+  .series .when{color:var(--muted)}
+  .series li.quote{display:block}
+  .series .quote-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+  .series blockquote{margin:6px 0 8px;font-family:"Newsreader",Georgia,serif;font-size:1.05rem;line-height:1.45;color:var(--ink2)}
+  .editions{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  @media(max-width:560px){.editions{grid-template-columns:1fr}}
+  .editions a{display:block;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:10px 12px;font-family:"Archivo",sans-serif;font-weight:700;font-size:.9rem;text-decoration:none}
+  .editions a:hover{border-color:var(--navy)}
+  .editions .ed-when{display:block;font-family:"Archivo Narrow",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+  .panel{background:var(--navy-deep);color:#e8eff9;border-radius:var(--radius);padding:22px}
+  .panel h3{font-size:1.35rem;font-weight:900;color:#fff}
+  .panel .kicker{color:var(--yellow)}
+  .panel p{color:#c9d8ee;margin:.6em 0 0}
+  .panel .btn{border-color:#e8eff9;color:#fff}
+  .panel .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .calendar{display:grid;grid-template-columns:1fr;gap:14px;margin-top:10px}
+  .cal{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--card)}
+  .cal .date{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;color:var(--gold)}
+  .cal h3{font-size:1.05rem;font-weight:800;margin-top:4px}
+  .cal p{margin:.4em 0 0;color:var(--ink2);font-size:.97rem}
+
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+  .follow-list{list-style:none;padding:0;margin:14px 0 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .follow-list li{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;background:var(--card);border-bottom:1px solid var(--line);font-family:"Archivo",sans-serif;font-size:.95rem;align-items:center;flex-wrap:wrap}
+  .follow-list li:last-child{border-bottom:0}
+  .follow-list .plat{font-weight:800}
+  .follow-list .handle{color:var(--muted)}
+  .principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  @media(max-width:520px){.principles{grid-template-columns:1fr}}
+  .principles div{background:var(--bg2);border-radius:var(--radius);padding:14px 16px}
+  .principles h3{font-size:1rem}
+  .principles p{margin:.35em 0 0;color:var(--ink2);font-size:.97rem}
+
+  footer{border-top:3px solid var(--ink);padding:26px 0 40px;margin-top:10px}
+  footer .cols{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+  @media(max-width:820px){footer .cols{grid-template-columns:1fr}}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Sunday, December 13, 2026 · New York State</span><span>The Morning Paper — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/editions/2026-12-13.html">← The Morning Paper — December 13, 2026</a></p>
+<div class="kicker">The Morning Paper · Sunday, December 13, 2026</div>
+<h1>The Fight at the Register Is Rigged: Workers and Customers Are Paying the Same Bill</h1>
+<p><em>The argument over tip screens and "tip creep" pits the two people at the register against each other. Underneath it is a wage structure from 1991 that bills the customer for the boss's payroll — and an industry doing better than fine at the top. Division is the trick. Solidarity is the answer.</em></p>
+<p>You know the moment. The tablet spins around, the tip screen lights up — 20%, 25%, 30% — and a small resentment flares in both directions. The customer feels squeezed, and suspects the worker of shaking them down. The worker watches the customer's face fall and braces to be called entitled, or to watch the tip shrink. Both leave angry. Neither is angry at the right party.</p>
+<p>Because neither of them set the price of that moment. Federal law did, in 1991 — and an industry has spent the decades since making sure the two of you keep arguing with each other instead of asking why.</p>
+<h2>How it is supposed to work by law</h2>
+<p>Start with the plain mechanics, because most people have never had them explained.</p>
+<p>The Fair Labor Standards Act — the federal wage law — lets an employer pay a tipped worker a cash wage as low as <strong>$2.13 an hour</strong>. That figure was set in 1991. In 1996, when Congress raised the regular minimum wage, it formally separated the tipped wage from it, and $2.13 has not moved a cent since. The mechanism that makes this legal is called the <strong>tip credit</strong>: the employer may count up to <strong>$5.12 an hour of the customer's tips</strong> toward its own legal obligation to reach the $7.25 federal minimum wage.</p>
+<p>Read that again, because it is the whole story. The first $5.12 an hour that you tip is not, in the eyes of the law, a reward for good service. It is the employer's payroll, routed through your generosity. In a $2.13 state, the customer is not tipping on top of a wage. The customer substantially <em>is</em> the wage.</p>
+<p>The law does contain a protection: if a worker's cash wage plus tips falls short of $7.25 in any given workweek, the employer must top it up to the full minimum. On paper, no tipped worker can legally take home less than $7.25 an hour. In practice, the protection leaks. In the Labor Department's Wage and Hour Division sweep of nearly 9,000 full-service restaurants in 2010–2012, <strong>83.8% of the investigated restaurants had violations</strong> of the wage law. Investigators recovered $56.8 million in back wages, including some 1,170 cases involving the tip credit itself. A guarantee that depends on a low-wage worker auditing her own pay stub — against her own employer, in an industry where shifts are favors — is not much of a guarantee.</p>
+<p>This arrangement is not ancient custom. It has a specific history, and the history is not flattering. As One Fair Wage's research recounts, tipping in America took hold after Emancipation, when formerly enslaved Black workers were channeled into service jobs — railways, hotels, restaurants — where employers paid them little or nothing and told them to live on whatever customers chose to give. When the Fair Labor Standards Act created a federal minimum wage in 1938, the restaurant industry lobbied successfully to leave tipped workers out of it entirely. Tipped workers did not get any federal wage floor until 1966. The $2.13 figure arrived in 1991, and the 1996 decoupling froze it there. A workforce that is today roughly two-thirds women, and disproportionately workers of color, is still paid under a structure designed in that lineage.</p>
+<p>There is another way, and it is not theoretical. <strong>Seven states — Alaska, California, Minnesota, Montana, Nevada, Oregon, and Washington — allow no tip credit at all.</strong> Employers there pay the full state minimum wage as the base, and tips land on top, the way most people already imagine tipping works. The industry did not collapse. Restaurant employment grew faster in the fair-wage states than in subminimum states between 2021 and 2023 — 17% versus 13%, in One Fair Wage's analysis of Bureau of Labor Statistics data. California, the largest restaurant market in the country, is also the top state in the nation for tips, according to Toast payment data. A real base wage does not kill tipping. It kills the subsidy.</p>
+<h2>The industry's case, stated fairly</h2>
+<p>The restaurant industry is not shy about defending the tip credit, and its arguments deserve to be heard in their strongest form — not least because some of them are made in good faith by people who run small restaurants, not chains.</p>
+<p><strong>First: margins.</strong> Full-service restaurants run on famously thin margins, and labor is their largest controllable cost. A mandate that multiplies the cash wage for every server, bartender, and busser lands somewhere — menu prices, hours, staffing levels, or the survival of the business itself. For a neighborhood independent already near the edge, this is not an abstraction.</p>
+<p><strong>Second: the workers who do well.</strong> At a busy restaurant, a good server can out-earn any flat hourly wage anyone is proposing — $30, $40 an hour or more on a Friday night. Some of those servers genuinely prefer the current system, said so loudly during the D.C. fight, and resent being told they need rescuing. Tipping, in this telling, is a commission: it rewards hustle, attentiveness, and skill in a way a flat wage never will.</p>
+<p><strong>Third: consumers will pay anyway.</strong> If the wage comes out of the tip line, it goes into the menu price. The total cost of the meal barely changes; what changes is who writes the check. On this view, the tip credit is not a subsidy — it is a payment rail, and an efficient one, because it scales the worker's pay with the restaurant's actual business on the night.</p>
+<p><strong>Fourth: the transition risk.</strong> End the credit abruptly, the industry warns, and restaurants will respond with service charges customers hate, tip pools that spread earnings to the kitchen (or don't), automation, counter service, and closures — with small and minority-owned independents hit first and hardest.</p>
+<p>Now the answers, because each of these arguments meets the record somewhere.</p>
+<p>Margins are real — but they are the argument for honest pricing, not for a hidden wage. Every other industry pays its full minimum wage out of its prices; restaurants in seven states do it too, including every price point from diners to fine dining. On prices specifically, the Federal Reserve Bank of Boston measured the effect directly: a 10% minimum-wage increase raised dining-out costs by about 0.3 percentage points. Real money, worth conceding — and nowhere near the apocalypse in the lobbying materials.</p>
+<p>The high-earning server is real too — and is the exception the system is sold on. For every Friday-night bartender clearing $40 an hour, the workforce as a whole lives in poverty at twice the rate of other workers: 12.8% against 6.5%, and 18% for servers and bartenders in the states that use the $2.13 wage. The median employee at Darden — the company's own number, from its own SEC filing — made $23,074 in fiscal 2025. A system defended by its best night is a system that runs on everyone else's worst ones. And note what the preference argument leaves out: in the seven fair-wage states, tipping did not wither when the base wage rose. California servers earn the most tips in America <em>on top of</em> the full minimum wage. The commission survives. What disappears is the dependence.</p>
+<p>"Consumers will pay anyway" is the most honest of the four — and it concedes the whole argument. Yes: the wage gets paid either way. The question is whether it is paid openly, in the price, by the employer who owes it — or assembled at the register out of a customer's guilt and a frozen statute, with the shortfall risk dumped on the worker whenever the room is slow, the section is bad, or the customer is having a night. The current system doesn't spare the customer. It just makes the customer do payroll's job, badly, one awkward tablet screen at a time.</p>
+<p>And the transition argument has now been tested at scale for years in seven states and a growing list of cities. The predicted die-off did not arrive; employment grew faster in the fair-wage states than in the subminimum ones. Closures happen in every system, for the usual reasons restaurants close. What the record does not show is a state that ended the tip credit and lost its restaurant industry.</p>
+<h2>How it ties into the administration's actions</h2>
+<p>The administration's headline answer on tipping is "No Tax on Tips," enacted in July 2025 as §70201 of the One Big Beautiful Bill Act. What it actually is: a tax <strong>deduction</strong> — up to $25,000 of qualified tips, for workers in roughly 68 to 70 IRS-listed tipped occupations, available for tax years <strong>2025 through 2028 only</strong>, phasing out for higher earners. Tips remain subject to payroll taxes; the IRS says so explicitly. And the provision never touches the wage floor: when it expires at the end of 2028, the $2.13 base wage will still be sitting there, exactly where it has sat since 1991.</p>
+<p>The criticism, from One Fair Wage and the UC Berkeley Food Labor Research Center's 2024 report <em>Short Changed</em>, is arithmetic: <strong>66% of tipped restaurant workers would see no benefit</strong> from eliminating income tax on tips, because their incomes are too low to owe federal income tax in the first place. A deduction is worth nothing to a worker with no tax liability. One Fair Wage supports the alternative version — Rep. Steven Horsford's TIPS Act — which pairs the tax cut with eliminating the subminimum wage itself. Their summary is difficult to improve on: a tax cut on a poverty wage is still a poverty wage.</p>
+<p>Meanwhile, the live fight over the wage itself is happening in Washington, D.C., and it shows who actually holds the pen. D.C. voters approved Initiative 82 in 2022 with about <strong>74% of the vote</strong>, phasing the tipped wage up to full equality with the regular minimum wage by 2027. In 2025, Mayor Muriel Bowser — backed by the Restaurant Association Metropolitan Washington — proposed rolling the tipped wage back to $5.95 an hour. The Council paused the scheduled raise, then voted 7–5 to partially repeal the initiative its own voters had passed. Under the law as amended, D.C.'s tipped wage is now a permanent subminimum: $10.30 an hour against an $18.40 minimum as of July 2026, climbing in steps to a cap of <strong>75% of the minimum wage in 2034 — never equal</strong>. It is the second time the Council has overridden a voter-approved tipped-wage elimination; it killed Initiative 77 the same way in 2018. The voters said one thing. The lobby got a cap. That is the rigged fight, conducted in the open.</p>
+<p>And then there is the money at the top of the house — the part of the ledger that never appears on the tip screen.</p>
+<p><strong>Darden Restaurants</strong>, the parent of Olive Garden and LongHorn Steakhouse, paid its CEO, Ricardo Cardenas, <strong>$13,995,870 in total compensation in fiscal 2025</strong>, according to the company's own SEC proxy statement. Darden's own disclosed pay ratio for that year: <strong>606 to 1</strong>, against a median employee who made $23,074. Spread over a standard 2,080-hour work year, the CEO's compensation works out to roughly <strong>$6,729 an hour</strong>. A server working at the $2.13 federal base wage would need about <strong>3,159 years</strong> to earn what he was paid in one. The same year, Darden earned $1.05 billion and returned <strong>$1.1 billion to its shareholders</strong> through dividends and buybacks. Texas Roadhouse's proxy tells the same story at a slightly smaller scale: CEO Gerald Morgan was paid $10,822,133 in fiscal 2025, a company-disclosed ratio of 527 to 1.</p>
+<p>To be precise about what those numbers are: the CEO figures are total compensation as reported to the SEC — mostly stock and option awards valued when granted, not cash in a checking account. That caveat matters, and it changes nothing structural. The stock is real wealth, granted by the same company that tells its servers the law won't let it pay them a full minimum wage — a law its industry's lobby works to keep. Nobody at the register is haggling over that money. They're haggling over each other's.</p>
+<p>One more line in the ledger, because it captures the entire arrangement in miniature. The National Restaurant Association — the lobby that has fought minimum-wage increases for decades — owns ServSafe, the food-safety training most restaurant workers are required to take. Workers pay about $15 each for it; in four of the largest states, the training is required by law. More than 3.6 million workers have taken it, sending <strong>about $25 million since 2010 to the industry's lobbying arm</strong> — more, the New York Times reported in January 2023, than the Association spent on lobbying over the same period. The Association bought the training company in 2007 and lobbied states to mandate the training it sells. The workforce at the bottom is, in part, paying for the campaign to keep its own wage at $2.13.</p>
+<h2>How it affects everyone, regardless of politics</h2>
+<p>If you eat in restaurants, this structure is already in your life, whichever side of the counter you stand on. As a customer, you are not really being asked for a gratuity in the old sense. You are being presented with a share of the employer's labor cost, itemized as a test of your character. Tip too little and you haven't saved money on a fairly priced meal — you have docked a worker's wage. The resentment that produces is real, and it is aimed sideways. Bankrate's 2025 survey found 41% of Americans saying tipping culture has gotten out of control and 38% annoyed by pre-entered tip screens — and <strong>41% saying businesses should pay their employees better rather than relying so much on tips</strong>. The public, notably, already blames the structure more than it blames each other.</p>
+<p>As a worker, the structure means your income is a weather system. The shift, the section, the season, and the mood of strangers decide whether rent clears — and the legal floor under all of it is $2.13, plus a top-up promise that federal investigators found broken in the overwhelming majority of restaurants they examined. It also means your dignity at work is priced by the hour: when your income depends on a customer's discretion, tolerating the customer becomes part of the job. And as a citizen, you subsidize the gap either way — poverty wages are backstopped by the public programs low-wage workers rely on to eat and see a doctor, while the companies at the top of the industry return billions to shareholders. The choice was never between your wallet and the server's. It is between a wage paid honestly by the employer, and a wage assembled at the register out of guilt, guesswork, and a number frozen in 1991.</p>
+<p>Picture the alternative, because seven states already live in it. The menu price is the real price. The server is paid a full wage by the house, the way the cook and the host already are. You tip — most people still do, at rates as high as anywhere in the country — but the tip is what it was always supposed to be: a bonus for good service, not the difference between your server and the poverty line. Nobody's rent rides on your mood. Nobody has to smile through being shorted. The fight at the register simply ends, because there is nothing left to fight over.</p>
+<p>The demand that puts the customer and the worker on the same side is a simple one, and the polling says it is not controversial: 71% of Americans supported eliminating the subminimum wage in the National Employment Law Project's 2015 poll, and 73% of major-city voters support ending it in Lake Research Partners' October 2025 study. One fair wage — a real base wage, paid by the employer, with tips on top.</p>
+<p>Division is the trick. Solidarity is the answer.</p>
+<hr />
+<p><em>Sources: U.S. Department of Labor, Fact Sheet #15 and state tipped-wage table; EPI, "Twenty-Three Years and Still Waiting for Change" (2014) and 2015 minimum-wage fact sheet; Darden Restaurants SEC proxy statement (filed Aug. 4, 2025) and fiscal 2025 Form 10-K; Texas Roadhouse SEC proxy statement (filed Apr. 10, 2026); New York Times, Jan. 17, 2023; One Big Beautiful Bill Act, P.L. 119-21, §70201, and IRS guidance; One Fair Wage / UC Berkeley Food Labor Research Center, "Short Changed" (2024); One Fair Wage analyses of BLS QCEW data and Toast payment data; Federal Reserve Bank of Boston (2017) on minimum wages and dining-out prices; Washingtonian (2025) and D.C. Code §32-1003(f) as amended by D.C. Law 26-55; Bankrate Tipping Survey, June 2025. Full research and verification notes: tell-me-more-2026-12-12-tipping-workers-vs-consumers.md.</em></p>
+<hr /></main>
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to the Morning Paper ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Paper on Spotify ↗</a></p>
+<p class="fine">Page updated December 13, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+
+</body>
+</html>
