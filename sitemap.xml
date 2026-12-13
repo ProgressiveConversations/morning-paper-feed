@@ -234,4 +234,10 @@
     <loc>https://progressiveconversations.com/stories/milwaukee-food-drive.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
+  <url>
+    <loc>https://progressiveconversations.com/stories/dhs-fairfax-factcheck.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
