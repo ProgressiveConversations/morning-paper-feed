@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Stories — Every Story, Fact-Check and Explainer | Progressive Conversations</title>
+<meta name="description" content="Every story Progressive Conversations has published — fact-checks, explainers, and news &amp; policy — newest first, each with its own direct link." />
+<link rel="canonical" href="https://progressiveconversations.com/stories/" />
+<meta property="og:title" content="Stories — Progressive Conversations" />
+<meta property="og:description" content="Every story, fact-check and explainer, newest first — each with its own direct link." />
+<meta property="og:url" content="https://progressiveconversations.com/stories/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .verdictbox.mixed{border-color:var(--gold)}
+  .verdictbox.mixed .vt{color:var(--gold)}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  .mast .tagline{font-family:"Archivo",sans-serif;font-weight:800;color:var(--navy);font-size:1.05rem;margin:12px 0 0}
+  .mast .tagline span{border-bottom:3px solid var(--yellow);padding-bottom:2px}
+  .story-tools{margin:22px 0 6px}
+  .story-search{width:100%;font-family:"Archivo",sans-serif;font-size:1rem;padding:13px 16px;border:1.5px solid var(--line);border-radius:var(--radius);background:var(--card);color:var(--ink)}
+  .story-search:focus{outline:3px solid var(--yellow);outline-offset:1px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+  .chip-btn{font-family:"Archivo",sans-serif;font-weight:700;font-size:.9rem;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+  .chip-btn[aria-pressed="true"]{background:var(--navy-deep);color:#fff;border-color:var(--navy-deep)}
+  .story-count{font-family:"Archivo",sans-serif;color:var(--muted);font-size:.9rem;margin:10px 0 0}
+  .story-list{list-style:none;margin:8px 0 0;padding:0}
+  .story-item{padding:20px 0;border-bottom:1px solid var(--line)}
+  .story-item:first-child{padding-top:10px}
+  .story-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.74rem}
+  .story-cat{color:var(--gold)}
+  .story-date{color:var(--muted)}
+  .story-item h3{font-size:1.42rem;margin:7px 0 6px}
+  .story-item h3 a{color:var(--ink);text-decoration:none}
+  .story-item h3 a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+  .story-sum{margin:0;color:var(--ink2);font-size:1.02rem;line-height:1.55;max-width:760px}
+  .story-link{font-family:"Archivo",sans-serif;font-weight:700;font-size:.9rem;margin-top:8px;display:inline-block}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+  footer.site{border-top:1px solid var(--line);padding:26px 0 40px;margin-top:10px;color:var(--ink2);font-size:.95rem}
+  footer.site .fine{color:var(--muted);font-size:.85rem}
+  .noresults{font-family:"Archivo",sans-serif;color:var(--muted);padding:18px 0}
+
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Tuesday, December 15, 2026 · New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline"><span>One stop shop for all things progressive.</span></p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/" aria-current="page">Stories</a><a href="https://progressiveconversations.com/editions/">The Morning Progressive</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/submit-a-fact-check.html">Submit a Fact-Check</a><a href="https://progressiveconversations.com/submit-an-issue.html">Raise an Issue</a>
+  <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+
+<main>
+<div class="wrap">
+<p style="margin-top:18px"><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">The archive · 59 stories</div>
+<h1 style="font-size:clamp(2rem,5vw,3rem);margin-top:8px">Stories</h1>
+<p style="font-size:1.12rem;color:var(--ink2);max-width:760px;margin:12px 0 0">Every story we’ve published — fact-checks, explainers, and news &amp; policy — newest first. Every headline is a direct link to that story, so you can bookmark it or share the exact page. Use the search box or the filters to find a story fast.</p>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+<div class="story-tools">
+  <input class="story-search" id="storySearch" type="search" placeholder="Search stories — try “Mamdani”, “Nvidia”, “Medicaid”…" aria-label="Search stories">
+  <div class="chips" role="group" aria-label="Filter stories by kind">
+    <button class="chip-btn" type="button" data-filter="all" aria-pressed="true">All stories (59)</button>
+    <button class="chip-btn" type="button" data-filter="factcheck" aria-pressed="false">Fact-checks (24)</button>
+    <button class="chip-btn" type="button" data-filter="explainer" aria-pressed="false">Explainers (13)</button>
+    <button class="chip-btn" type="button" data-filter="news" aria-pressed="false">News &amp; policy (22)</button>
+  </div>
+  <p class="story-count" id="storyCount">Showing all 59 stories, newest first.</p>
+</div>
+<ul class="story-list" id="storyList">
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/mamdani-tax-rich-nonprofits-factcheck.html">73 Groups or 92? The Mamdani “$1.8 Billion” Meme, Checked Against Its Own Source</a></h3>
+      <p class="story-sum">A viral post says 73 tax-exempt nonprofits backing Mamdani’s Tax the Rich plan “bring in $1.8 billion a year” and “don’t pay taxes</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/mamdani-tax-rich-nonprofits-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/fact-check-internet-shutdown-bonus.html">FACT-CHECK: &quot;In 42 Hours, the Internet Will Shut Down&quot; — False. And the $3,000 &quot;Tripled&quot; Bonus That Wasn&#x27;t New</a></h3>
+      <p class="story-sum">Two viral claims, checked: the internet is not shutting down in 42 hours, and the “tripled” $3,000 bonus wasn&#x27;t new.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/fact-check-internet-shutdown-bonus.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/how-far-a-false-story-travels.html">How Far a False Story Travels: Anatomy of the “$1.8 Billion” Meme</a></h3>
+      <p class="story-sum">We logged 21 verified stops as one misleading framing of a real Fox News investigation circled the internet for a week — and what got lost at every hop.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/how-far-a-false-story-travels.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/medicare-for-all-how-it-works-dec15.html">MEDICARE FOR ALL — How It Actually Works: the Mechanism, the Money, and the Dilution to Name</a></h3>
+      <p class="story-sum">How Medicare for All would actually work — the mechanism, the money, and the watered-down versions being sold under its name.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/medicare-for-all-how-it-works-dec15.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/albany-narcan-rule.html">New York’s Narcan-at-Work Rule Is Live. Here’s What It Actually Requires.</a></h3>
+      <p class="story-sum">Announced from Albany on December 11 and in effect since December 12, New York’s new law — Labor Law § 27-f</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/albany-narcan-rule.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/cpc-tax-the-rich-2027.html">Ten Ways to Tax the Rich — and the Three That Already Exist as Bills</a></h3>
+      <p class="story-sum">The Congressional Progressive Caucus published its pay-for list for the Congress seated January 3: ten ways to tax the rich — and the three that already exist as bills.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/cpc-tax-the-rich-2027.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/comey-case-dismissed-what-happened.html">The Comey Case Was Dismissed. Here’s What the Judge Actually Said.</a></h3>
+      <p class="story-sum">A federal judge really did dismiss the Trump administration’s case against James Comey — that headline is true.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/comey-case-dismissed-what-happened.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/iran-war-funding-vote-explained.html">The House Voted to End the Iran War Four Times. Then Congress Paid for 100 More Days.</a></h3>
+      <p class="story-sum">The House voted four times to end the Iran war, and in June the Senate agreed — both chambers told the president to bring the troops home.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/iran-war-funding-vote-explained.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/fair-share-explained.html">What’s the Fair Share of Someone Else’s Money? Fair Share of What?</a></h3>
+      <p class="story-sum">The libertarian line asks: what’s the fair share of someone else’s money? The question smuggles in its answer.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/fair-share-explained.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/hulscher-chemo-93-factcheck.html">“93% Failure”: What That Chemotherapy Study Actually Measured</a></h3>
+      <p class="story-sum">A viral post says chemotherapy has a “93% FAILURE RATE” across 68 clinical trials and “FAILED to save them in almost ALL cases.” The numbers trace to a real 2015</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/hulscher-chemo-93-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 15, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/aoc-donations-factcheck.html">“Commie Terrorists” and $687: The AOC Donation Graphic, Checked Against the Record</a></h3>
+      <p class="story-sum">A Western Journal graphic says AOC, launching her Senate bid, “took donations from commie terrorists whose group bombed the Capitol.” The donations are real FEC records:</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/aoc-donations-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/boss-huang-megaspeed.html">&quot;Boss Huang&quot;: Reuters Found the Executive Who &quot;Left&quot; — and Today Nvidia&#x27;s Answers Are Due in the Senate</a></h3>
+      <p class="story-sum">Reuters found Alice Huang, the Megaspeed executive who supposedly “left” — and with Nvidia&#x27;s answers due in the Senate, the story is bigger than the one Congress started with.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/boss-huang-megaspeed.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/aoc-22-million-factcheck.html">$22 Million From a Satire Page: The AOC Net-Worth Graphic, Checked</a></h3>
+      <p class="story-sum">An Instagram graphic from @magacomeback claims Alexandria Ocasio-Cortez has a “suspicious $22 million net worth” and is refusing to cooperate with federal auditors.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/aoc-22-million-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/musk-340-billion-factcheck.html">$340 Billion From Nowhere: Katie Miller’s Musk Number, Checked</a></h3>
+      <p class="story-sum">Katie Miller told 584,000 viewers that Elon Musk “directly injected close to $340 billion into the US economy” in five years, “by one estimate.” No estimator</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/musk-340-billion-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/fact-check-meuser-niagara.html">FACT-CHECK: A Congressman Said the Video Was Edited. He Hadn&#x27;t Watched It. And No, the President Did Not Threaten to Turn Off Niagara Falls.</a></h3>
+      <p class="story-sum">Rep. Dan Meuser called a reporter&#x27;s video “heavily edited” — without watching it. We checked his claims, and the threat claim attached to them.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/fact-check-meuser-niagara.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/pardon-economy-boosie-neguse.html">He Said the Administration Is Selling Pardons. The Tape Proves Something Narrower — and Worse.</a></h3>
+      <p class="story-sum">Rep. Joe Neguse said “the Trump administration by all accounts is selling pardons.” We checked the hearing record and the 60 Minutes segment he was citing: the witness</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/pardon-economy-boosie-neguse.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/pardon-market-koh-factcheck.html">Our Side’s Clip Got Three Details Wrong. The Real Pardon Record Is Worse.</a></h3>
+      <p class="story-sum">Dan Koh said Trump’s associates made millions off presidential pardons. The market is real — but his three named figures are each wrong in detail: Milton’s $1.8M was a</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/pardon-market-koh-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/michelle-obama-johnson-factcheck.html">She Was Talking to Marlon: Benny Johnson’s Michelle Obama “Admission,” Checked</a></h3>
+      <p class="story-sum">A Benny Johnson video from April 2025 — recirculating now — puts “MICHELLE OBAMA ADMITS SHE IS A ‘TRANS BLACK MAN’” on screen.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/michelle-obama-johnson-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/singapore-huang-blocked-factcheck.html">Singapore Wasn’t Blocked. It Was Ignored: The Huang Meme, Checked</a></h3>
+      <p class="story-sum">A viral post says Singapore tried to investigate Alice Huang but was “BLOCKED by the Trump administration,” and calls it treason.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/singapore-huang-blocked-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/musk-18-billion-pledge-factcheck.html">The $18 Billion Pledge, in Fine Print: Musk, SpaceX, and the Cartoon</a></h3>
+      <p class="story-sum">A Federalist Papers cartoon credits Elon Musk with an $18 billion pledge to American children, a brain implant helping paralyzed people, and an $11 billion tax bill</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/musk-18-billion-pledge-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/epstein-act-2-explained.html">The New Epstein Law, Explained in Plain English</a></h3>
+      <p class="story-sum">Congress passed a second Epstein files law almost unanimously. President Trump hasn&#x27;t signed it — and he doesn&#x27;t have to.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/epstein-act-2-explained.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/al-mughayyir-settler-attack-december-2026.html">The Outpost Was Legalized Wednesday. Al-Mughayyir Was Attacked Thursday.</a></h3>
+      <p class="story-sum">On Dec. 3, 2026, Israel’s Central Command chief legalized the Malachei HaShalom outpost on al-Mughayyir’s land. On Dec.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/al-mughayyir-settler-attack-december-2026.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/omar-warrant-sealed-factcheck.html">The Warrant Was Already Public: The Omar Sealing Ruling, Checked</a></h3>
+      <p class="story-sum">A viral post says a judge sealed Ilhan Omar’s search warrant “to protect her privacy” while Trump’s was unsealed in four days. The search and the Dec.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/omar-warrant-sealed-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/eeo1-reporting-ended-factcheck.html">They Didn’t Smash a Tracking Machine. They Blindfolded the Government.</a></h3>
+      <p class="story-sum">A viral post says Trump “killed a 60-year-old federal race-sorting machine” that “tracked every worker by race and sex.” The EEOC did vote 2–1 on Dec.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/eeo1-reporting-ended-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/usaid-zambia-clinics.html">USAID: The Models Said Millions Could Die. The Clinic Records From Zambia Say the Dying Has Already Started.</a></h3>
+      <p class="story-sum">For a year, the USAID argument was about projections. Clinic records from Zambia say the dying has already started.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/usaid-zambia-clinics.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/eugene-lahm-commandest-what-happened-next.html">You Saw the Video. Here&#x27;s What Happened Next.</a></h3>
+      <p class="story-sum">The viral Eugene dashcam clip is from January 11, 2025 — and the accountability record that followed is the story the reposts strip out: sustained policy findings</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/eugene-lahm-commandest-what-happened-next.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 14, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/nyc-free-abortion-pills-factcheck.html">‘Free Abortion Pills for Kids 12 and Up’? Here’s What the Council Actually Voted On.</a></h3>
+      <p class="story-sum">A viral graphic says the NYC Council just voted to hand free abortion pills to kids 12 and up, no parental consent. The vote is real — Int. 953-B passed 44–7 on Dec.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/nyc-free-abortion-pills-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/dhs-fairfax-factcheck.html">DHS’s ‘Sanctuary Insanity’ Post, Checked Against DHS’s Own Press Release</a></h3>
+      <p class="story-sum">DHS branded a Fairfax man a ‘child rapist’ released by sanctuary politicians and Gov. Spanberger.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/dhs-fairfax-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/fact-check-nc-registrations-deportation-order.html">FACT-CHECK: A Real Number Rigged Into a Stolen Election, and a Fake Deportation Order Built on a Real Family&#x27;s Grief</a></h3>
+      <p class="story-sum">A real North Carolina registration number rigged into a stolen-election claim, and a fake deportation order built on a real family&#x27;s story — both checked against the record.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/fact-check-nc-registrations-deportation-order.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/milwaukee-food-drive.html">Milwaukee: The Food Drive Went On — the Mosque Attack, One Day Later</a></h3>
+      <p class="story-sum">A gunman attacked Milwaukee&#x27;s Islamic Dawah Center during Friday prayers and killed volunteer guard Dawud Alston. One day later, the mosque&#x27;s food drive went on.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/milwaukee-food-drive.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/terrogence-spy-firm.html">Terrogence: The Private Spy Firm That Fed Unvetted &quot;Terrorism&quot; Intel About Pro-Palestine Protests Into U.S. Law Enforcement</a></h3>
+      <p class="story-sum">A private Israeli spy firm fed unvetted “terrorism” intel about pro-Palestine protests into U.S. law enforcement. The documents show how.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/terrogence-spy-firm.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/tipping-workers-vs-consumers.html">The Fight at the Register Is Rigged: Workers and Customers Are Paying the Same Bill</a></h3>
+      <p class="story-sum">The argument over tip screens and &quot;tip creep&quot; pits the two people at the register against each other.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/tipping-workers-vs-consumers.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/the-real-ones-assemble.html">The Real Ones Assemble</a></h3>
+      <p class="story-sum">When everything breaks, who actually shows up? A 70-second roll call of the people who keep the world running</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/the-real-ones-assemble.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 13, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/mamdani-wife-hoax-factcheck.html">‘Mara Juwani’ Doesn’t Exist: The Mamdani-Wife Hoax, Checked</a></h3>
+      <p class="story-sum">A viral X post claims Nick Shirley exposed Mamdani’s wife ‘Mara Juwani’ living on taxpayer money and diverting charity funds.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/mamdani-wife-hoax-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 12, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/fact-check-baby-photo-nc-registrations.html">FACT-CHECK: A Baby Photo That Does Not Exist, and 1.4 Million Registrations That Do Not Mean What You Were Told</a></h3>
+      <p class="story-sum">A photo claims the baby pictured with Bill Clinton and Jeffrey Epstein is Zohran Mamdani. We traced the image — and checked the 1.4 million North Carolina registrations claim riding with it.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/fact-check-baby-photo-nc-registrations.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 12, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/aba-accreditation-fight.html">The ABA Lost Its Federal Accreditation — and Nobody Loses Anything Tomorrow</a></h3>
+      <p class="story-sum">The Education Department ended the ABA&#x27;s federal recognition as a law-school accreditor — but the appeal freezes it, students&#x27; loans are safe, and the real fight is over who decides who becomes a lawyer.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/aba-accreditation-fight.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 12, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/ojeda-north-carolina.html">The Veteran Who Beat the Money Machine&#x27;s Chairman — and What His Two Promises Can Actually Do</a></h3>
+      <p class="story-sum">Richard Ojeda beat the chairman of the Republican Party&#x27;s House campaign operation in a district drawn for Republicans</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/ojeda-north-carolina.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 11, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/nvidia-huang-diversion.html">Behind Closed Doors: Nvidia&#x27;s CEO Admits the Chips Were Diverted</a></h3>
+      <p class="story-sum">In a closed-door session, Nvidia CEO Jensen Huang acknowledged the chips were diverted — the admission at the center of the Huang hearings.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/nvidia-huang-diversion.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 11, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/musk-taxes-fifteen-states.html">FACT-CHECK: Did Elon Musk Really Pay More Taxes Than Fifteen Entire States?</a></h3>
+      <p class="story-sum">A viral chart says Elon Musk paid more federal income tax in 2021 than fifteen entire states. We checked the comparison.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/musk-taxes-fifteen-states.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 11, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/she-won-twice-texas-lomick.html">She Won Twice. Texas Says She Can&#x27;t Serve.</a></h3>
+      <p class="story-sum">Ericka Lomick won her Texas race twice. The state says she can&#x27;t serve. What the law says, who made the call, and why it matters no matter who you vote for.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/she-won-twice-texas-lomick.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/aoc-senate-run-2028.html">AOC Picks the Senate: The Dilemma Is Over, the Presidential Lane Is Open</a></h3>
+      <p class="story-sum">Alexandria Ocasio-Cortez announced she intends to run for the U.S. Senate in 2028 to succeed Chuck Schumer, passing on a presidential run.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/aoc-senate-run-2028.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/aoc-geothermal-factcheck.html">AOC’s Geothermal Bill: The “Gotcha” That Wasn’t</a></h3>
+      <p class="story-sum">A viral “fact-check” said AOC lied about passing a bill. Her bill numbers check out — the gotcha doesn&#x27;t.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/aoc-geothermal-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/gill-medicaid-factcheck.html">Gill&#x27;s 1.4 Million: A Real Number With the Wrong People Attached</a></h3>
+      <p class="story-sum">Rep. Brandon Gill&#x27;s 1.4 million number is real. Who those people actually are — and which program they&#x27;re actually on — is a different story.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/gill-medicaid-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/lbj-hampton-quotes-factcheck.html">One Quote Is Real. The Other Was Invented. The Meme Gets Them Both Wrong in Different Ways</a></h3>
+      <p class="story-sum">A viral meme puts quotes in LBJ&#x27;s and Fred Hampton&#x27;s mouths. One is real words, reworded. The other has no source at all.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/lbj-hampton-quotes-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/nurse-attacked-fired.html">She Was Attacked on the Job. Then the Hospital Fired Her.</a></h3>
+      <p class="story-sum">Aly Hayon says a patient assaulted her, she had a seizure, and the hospital fired her. 27% of nurses were physically assaulted at work in 2025.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/nurse-attacked-fired.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/megaspeed-indictment.html">The Justice Department Just Indicted a Megaspeed Middleman. It Undercuts Huang&#x27;s Testimony.</a></h3>
+      <p class="story-sum">The Justice Department says a middleman funneled Nvidia AI chips to China for Megaspeed — undercutting what Jensen Huang told Congress.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/megaspeed-indictment.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/taylor-remigration-factcheck.html">The Man the Clip Wouldn&#x27;t Name</a></h3>
+      <p class="story-sum">A viral clip hid the speaker&#x27;s name. He&#x27;s Jared Taylor, founder of American Renaissance — and the clip reordered his words and re-aimed his message.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/taylor-remigration-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="factcheck">
+      <div class="story-meta"><span class="story-cat">Fact-check</span><span class="story-date">Dec 8, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/bricks-pallet-factcheck.html">The “Pallet of Bricks” Reel: Verdict Unproven</a></h3>
+      <p class="story-sum">A viral Reel shows a pallet of bricks and claims protesters staged them. No evidence connects the pallet to any protest; the Dec 7 marches were peaceful.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/bricks-pallet-factcheck.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/st-johns-episcopal-hospital.html">46 Pregnant Patients, No Warnings: What Happened at St. John&#x27;s Episcopal Hospital in Far Rockaway</a></h3>
+      <p class="story-sum">State regulators found one doctor&#x27;s standing order sent 46 pregnant patients home with drugs that carry a potential risk to a fetus</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/st-johns-episcopal-hospital.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/schmidtknecht-inhaler.html">His inhaler went from $66.86 to $539.19. Then he died.</a></h3>
+      <p class="story-sum">His inhaler went from $66.86 to $539.19 when OptumRx dropped coverage of his Advair — more than eight times the price. Then he died.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/schmidtknecht-inhaler.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/how-a-bill-becomes-a-law.html">How Government Works: How a Bill Becomes a Law — and Why the Government Might Shut Down on Saturday</a></h3>
+      <p class="story-sum">A bill has to survive seven steps, and most never get past step two. The plain-language explainer on how a bill becomes a law</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/how-a-bill-becomes-a-law.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/how-the-right-wing-manipulates.html">How the Right Wing Manipulates</a></h3>
+      <p class="story-sum">The playbook, documented: how outrage is manufactured, who funds the megaphone, and why the same frames keep landing on the same people.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/how-the-right-wing-manipulates.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/mamdani-trump-visas.html">Mamdani asked Trump for visas. Trump said yes.</a></h3>
+      <p class="story-sum">Mamdani asked Trump for visas in a late-night post on Dec 6. Both requests were granted.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/mamdani-trump-visas.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/measles-is-back.html">Measles is back — and nurses warned us</a></h3>
+      <p class="story-sum">Front-line nurses saw this coming and said so, on the record.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/measles-is-back.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/nvidia-huang-hearings.html">Nvidia, Huang, and the hearings to watch</a></h3>
+      <p class="story-sum">The Huang hearings watch: Nvidia&#x27;s CEO, the fight over AI chips bound for China, and an attorney general saying there&#x27;s “no evidence” Nvidia broke the law.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/nvidia-huang-hearings.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/snap-34-a-day.html">SNAP: $34 a day is the maximum — most get less</a></h3>
+      <p class="story-sum">The headline number sounds generous until you do the maths: it’s the ceiling for a household of four, not the typical benefit</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/snap-34-a-day.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/safe-america-media-143-million.html">The $143 Million Company That Didn’t Exist</a></h3>
+      <p class="story-sum">$143 million in government ad money went to Safe America Media — a company incorporated on February 6, 2025.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/safe-america-media-143-million.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="news">
+      <div class="story-meta"><span class="story-cat">News & policy</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/tiktok-arch-400-million.html">The $400 Million That Was Supposed to Protect Kids Is Paying for a Triumphal Arch</a></h3>
+      <p class="story-sum">TikTok agreed to pay $400 million to settle a lawsuit over collecting children&#x27;s data without parental consent.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/tiktok-arch-400-million.html">Read the story →</a>
+    </li>
+    <li class="story-item" data-cat="explainer">
+      <div class="story-meta"><span class="story-cat">Explainer</span><span class="story-date">Dec 7, 2026</span></div>
+      <h3><a href="https://progressiveconversations.com/stories/venezuela-coup-48-hours.html">Venezuela: The Coup That Lasted 48 Hours</a></h3>
+      <p class="story-sum">The first Deep Dive: what’s actually at stake, who profits, and what the official story leaves out — with the other side stated fairly before it’s answered.</p>
+      <a class="story-link" href="https://progressiveconversations.com/stories/venezuela-coup-48-hours.html">Read the story →</a>
+    </li>
+</ul>
+<p class="noresults" id="noResults" hidden>No stories match that search. Try a different word — or browse the full list above.</p>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page updated December 15, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('.story-item'));
+  var search = document.getElementById('storySearch');
+  var count = document.getElementById('storyCount');
+  var none = document.getElementById('noResults');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip-btn'));
+  var filter = 'all';
+  function apply(){
+    var q = (search.value || '').toLowerCase().trim();
+    var shown = 0;
+    items.forEach(function(it){
+      var okCat = (filter === 'all' || it.getAttribute('data-cat') === filter);
+      var okQ = (!q || it.textContent.toLowerCase().indexOf(q) !== -1);
+      var show = okCat && okQ;
+      it.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    none.hidden = shown !== 0;
+    count.textContent = shown === items.length
+      ? 'Showing all ' + items.length + ' stories, newest first.'
+      : 'Showing ' + shown + ' of ' + items.length + ' stories, newest first.';
+  }
+  search.addEventListener('input', apply);
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filter = btn.getAttribute('data-filter');
+      chips.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      apply();
+    });
+  });
+})();
+</script>
+</body>
+</html>
