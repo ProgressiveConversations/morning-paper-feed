@@ -1,0 +1,196 @@
+# Homepage refresh note — 2026-12-12
+
+## What was stale
+
+`index.html` was hand-built at the site's Dec 7 launch and never updated by the
+daily Morning Paper runs. The runs publish edition pages (`editions/YYYY-MM-DD.html`),
+the archive (`editions/index.html`), and story pages (`stories/*.html`) every day,
+but nothing touched the homepage, so on Dec 12 it still showed:
+
+- Topbar date: "Monday, December 7, 2026"
+- Lead story: the Dec 7 Schmidtknecht inhaler story
+- "Posted today" rail: Dec 8 items
+- "Latest conversations" cards: newest dated Dec 7
+- "Recent editions — exact links": Dec 8 back to Dec 2, all linking out to beehiiv
+- "Claims, checked": none of the Dec 12 fact-checks
+
+## What changed (Dec 12, 2026)
+
+All in `index.html` only — design, structure, classes, and voice preserved.
+`sitemap.xml` needed no change (the Dec 12 stories and editions were already in it).
+
+1. **Topbar** — date updated to the current day.
+2. **Lead story** — replaced with the day's edition lead story (Dec 12: "82 to 14:
+   The Senate Passes the Stopgap — Signature Pending at Press Time"), lede drawn
+   from the story text in `editions/2026-12-12.html` (#s1), platform links replaced
+   with links to the edition page and the archive. The Capitol figure stays.
+3. **"In today's paper" rail** (formerly "Posted today") — five items from the
+   day's edition, each a one-line summary from the edition text, linking to the
+   story anchor inside the edition page (`/editions/YYYY-MM-DD.html#sN`).
+4. **Latest conversations** — all six cards replaced with the newest story pages
+   (Dec 12: AOC geothermal fact-check, Gill Medicaid fact-check, Ojeda NC-09,
+   ABA accreditation, Taylor remigration fact-check, LBJ/Hampton quotes fact-check),
+   each with the story page's real headline, date, category (`data-cat` must be one
+   of the filter values: `health`, `accountability`, `democracy`), a summary from
+   the story page's own dek/body, a checked-detail or verdict line, and a share row
+   for the story URL (same markup as the old cards).
+5. **Recent editions** — now the five most recent editions (Dec 12, 11, 10, 9, 8)
+   linking to the site's own edition pages (`/editions/YYYY-MM-DD.html`) instead of
+   beehiiv, same list markup (`ul.editions`, `span.ed-when`).
+6. **Claims, checked** — the day's new fact-checks prepended with verdict badges
+   (`v-false` / `v-true` / `v-mixed`), one-line summaries from their story pages,
+   and a "Read the check →" link to each story page.
+7. **Deep Dives** — checked; no newer Deep Dive story page existed, left as-is.
+
+Published via the standard flow (`github push-files`, index.html only), commit
+`971fe317fd461567710addb643eb21d361d84bf1` on `main`.
+
+## What the daily morning run must repeat
+
+After publishing the day's edition and story pages, regenerate these homepage
+sections in `index.html` from the new edition + newest story pages, then include
+`index.html` in the same push:
+
+1. **Topbar date** — set to the edition's day ("Saturday, December 12, 2026 · New York State").
+2. **Lead story** (`.lead`) — kicker "Lead story · The Morning Progressive · Dec N" (renamed from The Morning Paper effective the Dec 14, 2026 edition);
+   H1 = the edition's #s1 headline; first lede = 2–3 sentences from #s1's text;
+   second lede = the standing "full edition lives here" line with the story count;
+   links point to `/editions/YYYY-MM-DD.html` and `/editions/`.
+3. **Rail** (`aside.rail`) — heading "In today's paper — Dec N"; pick ~5 edition
+   stories (lead + a spread of sections), one-line summary each taken from the
+   edition text, link to `/editions/YYYY-MM-DD.html#sN`.
+4. **Latest conversations** (`#cards`) — replace all cards with the 5–6 newest
+   story pages (that day's keeper/fact-check pages first, then the newest edition
+   story pages). Headline and summary must come from the story page itself
+   (its H1 and dek/first body paragraph). Keep `data-cat` within
+   health/accountability/democracy so the filters keep working. Keep the share
+   row per card, generated for the story's URL and title.
+5. **Recent editions** (`ul.editions` in `#morning-paper`) — the five most recent
+   edition dates, newest first, linking to `/editions/YYYY-MM-DD.html` (internal —
+   never beehiiv; the internal pages always resolve).
+6. **Claims, checked** (`ul.checks` in `#fact-checks`) — prepend the day's new
+   fact-checks with their verdict badge class and a one-line summary from the
+   story page, plus a "Read the check →" link. Keep the list trimmed to ~10 items.
+7. **Deep Dives** — only touch when a new Deep Dive story page is published;
+   prepend it in the same `.dive` markup.
+8. **Do not touch** — the masthead tagline (see item 11), "Policy, debated"
+   (`#conversations`), newsletter/subscribe blocks, quotes/podcast/about/follow
+   sections, footer, `google935d5b4810cbd0d0.html`, `CNAME`.
+9. **Sitemap** — check the day's new story/edition URLs are present in
+   `sitemap.xml`; add only if missing (no duplicates).
+10. **Verify** — after the push, wait 1–3 minutes for the Pages deploy and fetch
+    https://progressiveconversations.com/ to confirm the lead and Latest
+    conversations show the new date before reporting the run complete.
+11. **Masthead tagline (standing — added Dec 13, 2026, Lindon's words)** — the
+    homepage masthead (`header.mast`) carries the tagline as a
+    `<p class="tagline"><span>One stop shop for all things progressive.</span></p>`
+    directly under the site name block (`.mast-flex`) and above the `.tag`
+    paragraph, styled by the `.mast .tagline` rules in the stylesheet (Archivo
+    800, navy, yellow underline). It is permanent front-page branding, not daily
+    content: never remove, reword, or restyle it during a refresh, and if the
+    masthead is ever rebuilt, reproduce it verbatim in the same spot.
+
+## Standing: Stories index + nav link (added Dec 15, 2026, Lindon's direction)
+
+- `stories/index.html` is the site's story archive: every story page listed
+  newest first with its real headline, a one-line summary, its date, a kind tag
+  (Fact-check / Explainer / News & policy), and its direct link. It carries a
+  search box and kind filters (small inline script; the full list renders
+  without JS). Lindon asked for it Dec 15, 2026: "Make it easy for people to
+  find stories on the website. If we can include the direct link."
+- **Daily run duty:** when the morning run publishes new story pages, prepend
+  each one to `stories/index.html` (same `.story-item` markup, correct
+  `data-cat`: `factcheck` / `explainer` / `news`), update the three counts in
+  the kicker line and filter buttons, and include `stories/index.html` in the
+  same push. Summaries come from the story page itself, same rule as the
+  homepage cards.
+- **Nav link:** the homepage `nav.main` carries
+  `<a href="stories/">Stories</a>` right after "Latest". The daily refresh does
+  not rebuild the nav — if it ever is rebuilt, keep that link.
+- `links.html` carries a "Read the Stories" entry pointing at `./stories/`,
+  right under "Read Today's Edition". Keep it.
+
+## Standing: Comics gallery + nav link (added Dec 18, 2026, Lindon's direction)
+
+- `comics.html` is the permanent comics gallery: every strip, newest first,
+  with title, standfirst, and story link. New strips get prepended there and
+  embedded in their story page.
+- **Nav link:** the homepage `nav.main` carries
+  `<a href="comics.html">Comics</a>` right after "Stories", and
+  `stories/index.html` carries the Comics link after "Stories" too. The daily
+  refresh does not rebuild the nav — if it ever is rebuilt, keep both links.
+
+## Standing: subscribe box on every story page (added Dec 14, 2026)
+
+The funnel is summary → full story in the paper → subscribe. Social replies
+land readers on `stories/*.html`, so every story page carries a subscribe box
+in TWO places: (1) directly after the `<h1>` title (above the fold), and
+(2) at the end of the story, immediately before `</main>`. New story pages
+must include it by default — builders mirror an existing story page, and all
+live story pages were retrofitted with it on Dec 14, 2026, so any page copied
+as a template already carries it. Do not strip it during edits.
+
+CSS (goes in the page `<style>`, before `</style>`):
+
+```css
+.subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+.subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+.subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+```
+
+Markup (identical in both spots):
+
+```html
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day's stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+```
+
+The subscribe URL is the site's standing beehiiv publication URL —
+`https://progressiveconversations-newsletter.beehiiv.com/` — the same one the
+homepage masthead and footers use. Never invent a different subscribe URL.
+
+## Standing: Topic hubs, Claims Checked, Series, New York, Start Here (added Dec 18, 2026, Lindon's "Do them all")
+
+- **Topic hubs** — `topics/<slug>.html` for the six core topics
+  (democracy, voting-rights, healthcare, workers-rights, housing,
+  government-accountability) plus a landing page at `topics/`. Each hub
+  is a curated shelf of existing stories (real headlines and links from
+  the stories index), the topic's comics from the gallery, and a short
+  standing intro. When the daily core-topic rotation publishes a piece,
+  add it to its topic hub in the same push. Housing's shelf is
+  intentionally thin until the rotation's housing pieces land — never
+  pad a hub with off-topic pieces.
+- **Claims, Checked** — `claims-checked.html`: every fact-check with a
+  live story, verdict first, searchable and filterable by verdict
+  (same mechanics as the stories index). When the morning run publishes
+  a new fact-check story page, prepend its card here too (claim =
+  the story's headline, verdict text from the story's own verdict box,
+  badge class v-false / v-true / v-mixed by the verdict's lead), and
+  update the four chip counts.
+- **Series pages** — `series/<slug>.html` for the nine adopted series
+  plus a landing page at `series/`. When a piece ships in a series'
+  branding (its story page kicker names the series), add it to that
+  series page in the same push. Fact Check Friday stays reserved until
+  Lindon starts it.
+- **New York hub** — `new-york.html`: PC's New York coverage (NYC +
+  Albany stories), the editions' New York section, Find Help's Capital
+  Region section, and Contact Your Reps. Add new New York stories here
+  as they publish.
+- **Start Here** — `start-here.html`: the new-reader page. Tagline
+  verbatim ("One stop shop for all things progressive"), newsletter
+  ask first, best Deep Dives, how fact-checks work, Find Help. Touch
+  it only when the Deep Dive shelf changes materially.
+- **Nav links:** the homepage `nav.main` carries Topics, Claims
+  Checked, Series, New York, and Start Here right after "Comics", and
+  `stories/index.html` carries the same five links after "Comics" in
+  its nav. The daily refresh does not rebuild the navs — if either is
+  ever rebuilt, keep these links alongside Stories and Comics.
+- All five sections are in `sitemap.xml` (added Dec 18, 2026).
+
+## Standing: og share previews (added Dec 18, 2026)
+
+Every new story page ships with a generated 1200×630 og image and the
+og-<slug> meta from the start. Full flow:
+`morning-newspaper/STANDING-og-share-previews.md`; generator:
+`share-previews/generate_og.py`. PNG uploads go through the GitHub web
+UI in a browser task (push-files is text-only) — never push a page
+whose og image does not resolve yet.
