@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Follow the Money: The Backstop Was in Writing — Progressive Conversations</title>
+<meta name="description" content="Follow the Money — a Deep Dive: On October 27, 2025, OpenAI wrote to the White House asking the government to “deploy grants, cost-sharing agreements, loans, or loan guarantees” behind AI infrastructure, and to extend the CHIPS Act tax credit to AI data centers. Nine days later its CFO asked for a federal “backstop” on stage — and within twenty-four hours the company and the White House were denying any such thing had ever been wanted. The letter was never withdrawn. This Deep Dive follows the paper: the $1.4 trillion in commitments against $13.07 billion in 2025 revenue, the circular deals, the $100 billion in partner debt, the data centers moved off the balance sheet, the roughly $29 billion already landing on power bills across the PJM states, and the government’s existing seat inside the industry — an Intel stake, Pentagon contracts, a Manhattan-Project-framed DOE mission. It argues the other side in full — industrial policy is not a bailout, five frontier labs are not Lehman, and private investors added $122 billion more in 2026 — and then answers it with the record, including the two oversight letters nobody has answered." />
+<link rel="canonical" href="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html" />
+<meta property="og:title" content="Follow the Money: The Backstop Was in Writing" />
+<meta property="og:description" content="Follow the Money — a Deep Dive: On October 27, 2025, OpenAI wrote to the White House asking the government to “deploy grants, cost-sharing agreements, loans, or loan guarantees” behind AI infrastructure, and to extend the CHIPS Act tax credit to AI data centers. Nine days later its CFO asked for a federal “backstop” on stage — and within twenty-four hours the company and the White House were denying any such thing had ever been wanted. The letter was never withdrawn. This Deep Dive follows the paper: the $1.4 trillion in commitments against $13.07 billion in 2025 revenue, the circular deals, the $100 billion in partner debt, the data centers moved off the balance sheet, the roughly $29 billion already landing on power bills across the PJM states, and the government’s existing seat inside the industry — an Intel stake, Pentagon contracts, a Manhattan-Project-framed DOE mission. It argues the other side in full — industrial policy is not a bailout, five frontier labs are not Lehman, and private investors added $122 billion more in 2026 — and then answers it with the record, including the two oversight letters nobody has answered." />
+<meta property="og:url" content="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Follow the Money: The Backstop Was in Writing" />
+<meta name="twitter:description" content="Follow the Money — a Deep Dive: On October 27, 2025, OpenAI wrote to the White House asking the government to “deploy grants, cost-sharing agreements, loans, or loan guarantees” behind AI infrastructure, and to extend the CHIPS Act tax credit to AI data centers. Nine days later its CFO asked for a federal “backstop” on stage — and within twenty-four hours the company and the White House were denying any such thing had ever been wanted. The letter was never withdrawn. This Deep Dive follows the paper: the $1.4 trillion in commitments against $13.07 billion in 2025 revenue, the circular deals, the $100 billion in partner debt, the data centers moved off the balance sheet, the roughly $29 billion already landing on power bills across the PJM states, and the government’s existing seat inside the industry — an Intel stake, Pentagon contracts, a Manhattan-Project-framed DOE mission. It argues the other side in full — industrial policy is not a bailout, five frontier labs are not Lehman, and private investors added $122 billion more in 2026 — and then answers it with the record, including the two oversight letters nobody has answered." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .verdictbox.mixed{border-color:var(--gold)}
+  .verdictbox.mixed .vt{color:var(--gold)}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Saturday, December 19, 2026 · New York City</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">Follow the Money · Deep Dive · Dec 19, 2026</div>
+<h1>Follow the Money: The Backstop Was in Writing</h1>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+<div class="share-row" role="group" aria-label="Share this story">
+  <span class="share-label">Share this story:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing.%20https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing.%20https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing&amp;body=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing.%20https://progressiveconversations.com/stories/ai-backstop-deep-dive.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Follow the Money: The Backstop Was in Writing" data-share-url="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html">Share</button>
+</div>
+<p class="body"><em>Follow the Money — a Deep Dive from Progressive Conversations. December 19, 2026. Every document in this piece is public. The central one is a letter OpenAI sent to the White House and posted on its own website, asking the federal government to “deploy grants, cost-sharing agreements, loans, or loan guarantees” behind the AI buildout. Nine days later, the company’s chief financial officer said the quiet part on a stage. Within twenty-four hours, the company and the White House were both insisting nothing of the kind had ever been wanted. The letter is still on the website. Nobody has withdrawn it. This Deep Dive follows the paper — and asks the only question that matters if the arithmetic fails: who is holding the bill?</em></p>
+<p class="body"><strong>1. The Ask, in Writing</strong></p>
+<p class="body">On October 27, 2025, OpenAI’s chief global affairs officer, Chris Lehane, wrote to Michael Kratsios, the director of the White House Office of Science and Technology Policy. The letter was the company’s formal response to a federal request for information on AI policy — eleven pages, approved for public release, and posted on OpenAI’s own servers, where it remains today. It makes two requests. First, take the Advanced Manufacturing Investment Credit — the 35 percent CHIPS Act tax credit written for semiconductor factories — and “further extend eligibility to the semiconductor manufacturing supply chain; grid components like transformers and specialized steel for their production; AI server production; and AI data centers.” Broadening it, the letter says, “will lower the effective cost of capital, derisk early investment, and unlock private capital.” Second, under the heading of countering China: “the federal government should also deploy grants, cost-sharing agreements, loans, or loan guarantees to expand industrial base capacity and resilience.” It was not the first time. The previous March, the company had written to the same office asking for “[t]ax credits, loans, and other vehicles the US government can direct” toward companies “building AI infrastructure.” The ask was a program, not a moment.</p>
+<p class="body">Notice the framing, because the whole fight turns on it. The guarantees are requested for “US manufacturing expansion” and “industrial base capacity” — not for OpenAI. The tax credit would go to “AI data centers” as a category — not to one company’s data centers. Keep that construction in mind. It is the hinge everything else swings on.</p>
+<p class="body"><strong>2. The Word Slips Out</strong></p>
+<p class="body">Nine days after the letter, on November 5, 2025, chief financial officer Sarah Friar sat down at the Wall Street Journal’s Tech Live conference and described how the buildout gets financed: an “ecosystem” of banks, private equity — and the government. “The backstop, the guarantee that allows the financing to happen,” she said, “can really drop the cost of the financing but also increase the loan-to-value.” AI, she added, is a “national strategic asset.” The interviewer pressed her: a federal backstop for chip investment? “Exactly.” A backstop is worth defining plainly, because everything after this moment was an attempt to un-define it. It is a promise that if the borrower cannot pay, someone else will. When the federal government provides it, that someone is the taxpayer. Friar was not describing charity. She was describing cheaper money: a guarantee lowers the interest rate and raises how much lenders will hand over, because the risk has been moved off their books and onto the public’s.</p>
+<p class="body"><strong>3. Seventy-Two Hours of No</strong></p>
+<p class="body">The cleanup started the same evening. On LinkedIn, Friar wrote: “I want to clarify my comments earlier today. OpenAI is not seeking a government backstop for our infrastructure commitments. I used the word ‘backstop’ and it muddied the point.” The point, she said, was that “American strength in technology will come from building real industrial capacity which requires the private sector and government playing their part.” The next day, the White House’s AI adviser, David Sacks, posted: “There will be no federal bailout for AI. The U.S. has at least 5 major frontier model companies. If one fails, others will take its place.” He added: “I don’t think anyone was actually asking for a bailout. (That would be ridiculous.)” And CEO Sam Altman published a long post of his own: “We do not have or want government guarantees for OpenAI datacenters. We believe that governments should not pick winners or losers, and that taxpayers should not bail out companies that make bad business decisions or otherwise lose in the market.” On the specific question — is OpenAI trying to become too big to fail? — he wrote: “Our answer on this is an unequivocal no. If we screw up and can’t fix it, we should fail.” He told Reuters the same day that loan guarantees had been discussed only for semiconductor factories, not data centers, and that the company had not formally applied for anything. Nobody, in that seventy-two hours, mentioned the October 27 letter. The denials were about a word a CFO had said on a stage. The letter — the program, in writing, signed and posted — sat exactly where it had always been.</p>
+<p class="body"><strong>4. The Arithmetic</strong></p>
+<p class="body">Why would a company want a backstop at all? Altman's own post supplies the number: “We are looking at commitments of about $1.4 trillion over the next 8 years.” Against that: OpenAI’s actual revenue for 2025 was $13.07 billion, according to financial statements later obtained by journalists and checked by the Financial Times. The company prefers a different figure — the annualized run rate, which passed $20 billion by the end of 2025 — and both numbers are real, but they answer different questions, and the distance between them is the story. The losses are not in dispute. OpenAI reported a net loss of $13.5 billion in the first half of 2025 alone, in documents shared with its own investors. Microsoft, which owns a large stake and books its share of OpenAI’s results, reported figures implying roughly $11.5 billion more in losses in the third quarter. On the company’s own internal projections, profitability does not arrive until 2030. Senator Elizabeth Warren did the long division in a letter to Altman this past January: even granting OpenAI every projection it has made for itself, its commitments outrun its expected revenue by up to $300 billion through 2033. A company in that position does not need to plan a bailout. It needs the option to exist. That is what “de-risking” means, translated: the risk does not disappear. It changes address.</p>
+<p class="body"><strong>5. The Circle</strong></p>
+<p class="body">Follow the money and it starts chasing its own tail. In September 2025, Nvidia announced it would invest up to $100 billion in OpenAI — as OpenAI deploys 10 gigawatts of Nvidia systems. The chipmaker is funding the customer who buys the chips. OpenAI committed to buy $300 billion of Oracle’s cloud services; Oracle borrows to build the capacity OpenAI has promised to rent. Microsoft holds roughly 27 percent of OpenAI, and OpenAI has committed to buy $250 billion of Microsoft’s cloud. The New York Times mapped the web in October 2025 under the headline “How OpenAI Uses Complex and Circular Deals to Fuel Its Multibillion-Dollar Rise.” The Wall Street Journal asked the question outright on November 2, 2025: “Is OpenAI Becoming Too Big to Fail?” And by late November, the Financial Times had counted the quiet part: OpenAI’s partners had taken on roughly $100 billion in debt to fund its ambitions — CoreWeave, the data-center company whose business is serving OpenAI, “saddled with massive debt” raised to fulfill OpenAI’s contracts. OpenAI’s own balance sheet stays comparatively clean. The leverage lives on everybody else’s books — which is exactly how one company’s bad quarter becomes a system’s bad year.</p>
+<p class="body"><strong>6. The Debt Leaves the Building</strong></p>
+<p class="body">The same engineering runs through the physical buildout. In October 2025, Meta and Blue Owl Capital closed the largest private-capital deal on record to that point: roughly $30 billion for the Hyperion data-center campus in Richland Parish, Louisiana. The borrower is not Meta. It is a special-purpose vehicle owned 80 percent by Blue Owl funds and 20 percent by Meta, which issued $27.3 billion in notes — anchored by PIMCO, the bond giant — rated A+ largely on the strength of Meta’s guarantee that the campus will hold its value. The debt does not appear on Meta’s balance sheet. Meta just rents the building. By late December 2025, the Financial Times counted more than $120 billion of data-center spending moved off tech-company balance sheets this way. Who buys private-credit paper like this? Pension funds. Insurers. Retirement accounts. The risk in the AI buildout has not been eliminated by clever structuring. It has been distributed — to people who never saw a pitch deck and would not recognize the words “residual value guarantee.” Americans have seen this film before. The asset class was different. The plumbing is the same.</p>
+<p class="body"><strong>7. The Bill Arrives Early — Through the Power Meter</strong></p>
+<p class="body">You do not have to wait for a failure to watch the downside get socialized. It is already happening, on a schedule, through the electric bill. PJM Interconnection runs the grid for thirteen states and Washington, D.C. — 67 million people. Its annual capacity auction, which pays power plants to stand ready, cleared at $28.92 per megawatt-day for 2024/25. For 2025/26 it cleared at $269.92. For 2026/27 it hit the legal cap, $329.17. Monitoring Analytics, PJM’s own independent market monitor, has done the attribution: data-center load accounted for about $9.3 billion — 63 percent — of the 2025/26 increase, and about $29.4 billion across the last four auctions. Households felt it within months: New Jersey residential bills rose roughly 17 to 20 percent in June 2025, driven chiefly by capacity costs; some Maryland households saw about $18 a month added. No bailout has been voted on. No guarantee has been signed. And the residents of the PJM states are already paying a measurable share of the buildout’s cost, every month, in the one bill nobody can opt out of. The transfer does not require a crisis. Sometimes it just requires an auction.</p>
+<p class="body"><strong>8. Already Inside</strong></p>
+<p class="body">The strangest part of the “no bailout” promise is that it describes the federal government as if it were standing outside the industry, watching. It is not. It is a shareholder: on August 22, 2025, the United States took a 9.9 percent stake in Intel — 433.3 million shares, $8.9 billion — paid for not with new money but by converting grants Intel had already been awarded under the CHIPS Act and a Pentagon program. It holds no board seat and calls the stake passive; it also holds a warrant for five percent more if Intel’s ownership of its factory business ever drops below 51 percent. It is a customer: in the summer of 2025 the Pentagon’s AI office signed prototype agreements with OpenAI, Anthropic, Google, and xAI, each with a $200 million ceiling. And it is a sponsor: on November 24, 2025, an executive order launched the Genesis Mission at the Department of Energy — framed explicitly on the Manhattan Project — pooling federal datasets, national-lab supercomputers, and industry partners; within weeks the department had committed more than $320 million and signed agreements with 24 organizations. Add fast-tracked permits, and the picture is not a government that might someday get involved. It is a partner, already in — and partners are who gets the phone call when the money runs short.</p>
+<p class="body"><strong>9. The Other Side, in Full — and the Answer</strong></p>
+<p class="body">The strongest honest case against this piece’s argument deserves to be made properly. Take Altman at his word: no application for a guarantee exists. What the company discussed with the government, he says, was loan guarantees for semiconductor factories — and factory policy is the oldest, most bipartisan industrial policy there is. The CHIPS Act passed Congress with votes from both parties because the underlying problem is real: no private lender finances a $20 billion chip plant against a competitor state that treats its champions as national projects. Sacks’s structural point is also real. There are at least five frontier AI labs. If OpenAI vanished tomorrow, the payments system would not freeze; this is not Lehman Brothers with a chat window, and “too big to fail” is, for now, a metaphor. The China argument is not nothing either — the October letter’s examples, copper and electrical steel and rare earths, are genuine chokepoints where Beijing has already squeezed. And there is a clean distinction the industry is entitled to: a grant that builds a factory in Ohio is industrial policy, and the factory is still standing if the company stumbles; a bailout is something else. Finally, the market’s own verdict: in March 2026, private investors handed OpenAI $122 billion at an $852 billion valuation — the largest private funding round in history. Through the whole of 2026, the bet has been financed by people who chose the risk. No taxpayer has been billed for OpenAI’s losses. That is all true, and any honest account has to carry it.</p>
+<p class="body">Here is what it cannot carry. The distinction doing all the work in the denials — factories, not data centers; the industry, not us — is the distinction the October 27 letter itself dissolves. The same document that asks for loan guarantees asks to extend the factory tax credit to “AI data centers” by name. And a guarantee program “for the industry” is not a program that skips its biggest borrower: as Warren’s letter puts it, Altman’s statements “do not appear to reject federal loans and guarantees for the AI industry as a whole,” and if the administration adopted the industry-wide proposals OpenAI itself put forward, “OpenAI would stand to benefit substantially.” Nor has anyone withdrawn the letter. Warren’s questions to Altman — answers requested by February 13, 2026 — ask, in so many words: “Does OpenAI stand by all statements in its October 27, 2025 letter to OSTP Director Kratsios?” No reply has been made public. The deadline passed in silence, the same silence that met her November 18, 2025 letter to Sacks asking the administration to commit that it would “not use taxpayer dollars to unduly prop up OpenAI or other AI companies.” Two letters, two non-answers — from an industry and an administration that had plenty to say when the question was put to them on a stage.</p>
+<p class="body">And the deeper point is that the bailout question was never really about a dramatic midnight vote in some future crisis. It is about exposure, assembled in advance, in plain sight: circular deals that turn one company’s promises into another company’s collateral; a hundred billion in partner debt; data centers financed off the books with pension money; capacity charges spreading the buildout’s cost across 67 million people’s power bills; a government holding equity, anchor contracts, and an unanswered guarantee request in its inbox. If the day ever comes when the arithmetic fails, the rescue argument will not need to be invented. It will recite this record: look how much is connected, look how much would break. The asymmetry tells you who understood that first. OpenAI’s average stock compensation in 2025 was about $1.5 million per employee — some $6 billion in total, per the Journal’s reporting. The upside of this bet is private, specific, and already being paid out. The downside is being diversified — across lenders, partners, pension savers, ratepayers, and, if the letter is ever granted, taxpayers. That is the classic strategy Warren named: privatize the profits, socialize the losses. The only new part is that this time, the request was posted on the company’s website.</p>
+<p class="body"><strong>10. Three Ways to See It</strong></p>
+<p class="body"><strong>How it’s supposed to work.</strong> If the federal government is going to guarantee private borrowing, that is a decision for Congress — debated in the open, scored by the CBO, voted on by people whose names are on it. It is not supposed to arrive as a paragraph in a comment letter to a science office and a one-word answer at a conference. Oversight exists to ask the questions before the exposure exists. One senator asked them, in writing, twice. The record of answers is the record: none.</p>
+<p class="body"><strong>How it ties to this administration.</strong> The same White House whose AI adviser posted “there will be no federal bailout for AI” took an equity stake in Intel, launched a Manhattan-Project-framed AI mission, fast-tracks the industry’s permits, and left the guarantee request sitting in its inbox — ungranted, but also un-rejected. The public line is a wall. The paper trail is a door, held politely open.</p>
+<p class="body"><strong>How it lands on everyone else.</strong> You do not need to own a share of any of this to be in it. Pay a power bill in the PJM states and you are already paying for the buildout. Hold a pension or an insurance policy and your savings may be holding its debt. Pay federal taxes and you are the party named in the letter — the backstop of last resort, asked in advance, in writing. The only people certain not to be holding the bag are the ones who structured it that way.</p>
+<p class="body"><strong>11. What Happens Next</strong></p>
+<p class="body">Three things to watch. The tax ask: extending the manufacturing credit to AI data centers is a live proposal in front of Congress — if those four words, “and AI data centers,” ever appear in a tax bill, that is the quiet vote this whole fight has been about, and it will not be announced as a bailout. The answers: Warren’s questions remain publicly unanswered; if OpenAI replies, or if Sacks ever answers her November letter, we will update this page. And the arithmetic: the most recent reported figures (The Information, via Reuters, December 1, 2026) have OpenAI expecting to burn roughly $45 billion in cash in 2026 against about $35 billion in revenue, with its growth rate running about a fifth below its own fourth-quarter target — even as investors discuss valuations above a trillion dollars for a public offering Altman says will not happen in 2026. The bet may still pay off. Revenue is real, and it is growing faster than almost any company in history. Nothing in this piece requires the bubble to burst. It requires only that three documents be read side by side — the letter, the transcript, and the denial — and that we notice which of them was written to last.</p>
+<p class="body"><strong>Sources</strong></p>
+<p class="body">OpenAI, letter from Chief Global Affairs Officer Chris Lehane to OSTP Director Michael Kratsios, October 27, 2025 — the AMIC extension and “grants, cost-sharing agreements, loans, or loan guarantees” passages, quoted from the letter itself (posted on OpenAI’s CDN and linked from the company’s own summary, “Sizing Up the AI Opportunity,” October 31, 2025). OpenAI’s earlier OSTP letter of March 13, 2025 (“[t]ax credits, loans, and other vehicles”) is quoted from Sen. Warren’s letter, below.<br>
+The Wall Street Journal, Tech Live, November 5, 2025 — Sarah Friar’s “backstop, the guarantee that allows the financing to happen” remarks and her “Exactly” (WSJ video; quoted in Sen. Warren’s letter, footnotes 41–42). Friar’s LinkedIn clarification, November 5, 2025 (via TechCrunch’s reporting).<br>
+Sam Altman, post on X, November 6, 2025 — “we do not have or want government guarantees for OpenAI datacenters,” the $1.4 trillion in commitments, the $20 billion run rate, the semiconductor-fab carve-out, and “If we screw up and can’t fix it, we should fail” (full text via TechCrunch, November 6, 2025). Altman’s clarification to Reuters the same day — loan guarantees discussed for chip factories, not data centers.<br>
+David Sacks, post on X, November 6, 2025 — “There will be no federal bailout for AI” (via TechCrunch).<br>
+Sen. Elizabeth Warren, letter to Sam Altman, January 28, 2026 (warren.senate.gov) — the $13.5 billion first-half loss (shareholder documents, via The Information), the $300 billion gap calculation, the partner-debt and CoreWeave record (via the Financial Times, November 28, 2025), the employee stock-compensation figures (via the Wall Street Journal, December 30, 2025), and the unanswered questions, due February 13, 2026. Her November 18, 2025 letter to Sacks and Kratsios is cited within it. Microsoft’s third-quarter figures implying ~$11.5 billion in further OpenAI losses: The Register, October 29, 2025.<br>
+OpenAI’s 2025 revenue of $13.07 billion and the $20 billion-plus annualized exit rate: financial statements obtained by Ed Zitron and checked by the Financial Times (reported June 2026); CFO Sarah Friar, “annualized revenue” post, January 18, 2026 (Reuters, January 19, 2026).<br>
+The circular deals: OpenAI–Nvidia partnership announcement, September 22, 2025 (up to $100 billion, 10 gigawatts); the $300 billion Oracle cloud commitment and Microsoft’s ~27 percent stake and $250 billion Azure commitment (OpenAI, October 28, 2025); The New York Times, “How OpenAI Uses Complex and Circular Deals to Fuel Its Multibillion-Dollar Rise,” October 31, 2025; The Wall Street Journal, “Is OpenAI Becoming Too Big to Fail?”, November 2, 2025.<br>
+Meta–Blue Owl Hyperion financing, October 2025: Meta’s joint-venture announcement (October 21, 2025) and Bloomberg’s reporting on the $27 billion debt package, the special-purpose vehicle, and PIMCO’s anchor role; the Financial Times’ count of more than $120 billion in off-balance-sheet data-center spending (late December 2025).<br>
+PJM capacity costs: Monitoring Analytics, PJM’s independent market monitor — the $28.92 / $269.92 / $329.17 clearing prices and the attribution of ~$9.3 billion (63 percent) of the 2025/26 increase and ~$29.4 billion across four auctions to data-center load; household bill impacts via Utility Dive and state consumer advocates.<br>
+The government’s existing positions: Intel’s announcement and Form 8-K, August 22, 2025 (the $8.9 billion, 9.9 percent stake, funded from CHIPS Act and Secure Enclave awards, with the 5 percent foundry warrant); Defense Department / CDAO prototype agreements with OpenAI (June 16, 2025) and Anthropic, Google, and xAI (July 14, 2025), each with a $200 million ceiling (DefenseScoop); Executive Order 14363, “Launching the Genesis Mission,” November 24, 2025 (Federal Register), and the Energy Department’s December 2025 Genesis commitments.<br>
+2026 developments: OpenAI’s $122 billion funding round at an $852 billion valuation, closed March 31, 2026 (Reuters; CNBC); reported IPO discussions at $1.2–1.4 trillion valuations and Altman’s no-IPO-in-2026 statement (Reuters, September 2026); expected 2026 cash burn of ~$45 billion against ~$35 billion in revenue (The Information, via Reuters, December 1, 2026).</p>
+
+<div class="share-row" role="group" aria-label="Share this story">
+  <span class="share-label">Share this story:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing.%20https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing.%20https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fai-backstop-deep-dive.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing&amp;body=Follow%20the%20Money%3A%20The%20Backstop%20Was%20in%20Writing.%20https://progressiveconversations.com/stories/ai-backstop-deep-dive.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Follow the Money: The Backstop Was in Writing" data-share-url="https://progressiveconversations.com/stories/ai-backstop-deep-dive.html">Share</button>
+</div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to the Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Paper on Spotify ↗</a></p>
+<p class="fine">Page updated December 19, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied ✓'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+</body>
+</html>
