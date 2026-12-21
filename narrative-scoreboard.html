@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>The Narrative Scoreboard — Progressive Conversations</title>
+<meta name="description" content="Claims get checked one at a time. Narratives run for years. The Narrative Scoreboard rolls every major fact-checker's ratings on a storyline's claims into one score — with the check count printed next to it." />
+<link rel="canonical" href="https://progressiveconversations.com/narrative-scoreboard.html" />
+<meta property="og:title" content="The Narrative Scoreboard" />
+<meta property="og:description" content="Claims get checked one at a time. Narratives run for years. This board scores the narratives — what the checkers say, how far it travelled, what readers believe." />
+<meta property="og:url" content="https://progressiveconversations.com/narrative-scoreboard.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/og-narrative-scoreboard.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Narrative Scoreboard" />
+<meta name="twitter:description" content="Claims get checked one at a time. Narratives run for years. This board scores the narratives — what the checkers say, how far it travelled, what readers believe." />
+<meta name="twitter:image" content="https://progressiveconversations.com/og-narrative-scoreboard.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a; --orange:#b45f06;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447;
+      --yellow:#f2c230; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793; --orange:#f0a35e;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900;font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  .story{max-width:860px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+  .subbox{border:1.5px solid var(--ink);border-radius:6px;padding:18px;margin:26px 0;background:var(--bg2)}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.15rem;margin:0}
+  .subbox-p{color:var(--ink2);margin:8px 0 12px}
+  .btn{display:inline-block;font-family:"Archivo",sans-serif;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:4px}
+  .btn.primary{background:var(--yellow);color:var(--yellow-ink)}
+
+  .explainer{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);padding:18px;margin:18px 0 8px}
+  .explainer h2{font-size:1.15rem;margin-bottom:8px}
+  .explainer p{margin:.45em 0;color:var(--ink2);font-size:1rem}
+  .explainer strong{color:var(--ink)}
+
+  .band-key{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px;font-family:"Archivo",sans-serif}
+  .band-key span{font-weight:700;font-size:.85rem;padding:8px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+  .band-key .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+  .dot-holds{background:var(--true)} .dot-mixed{background:var(--yellow)} .dot-mostly{background:var(--orange)} .dot-falls{background:var(--false)} .dot-thin{background:var(--muted)}
+
+  .board{display:flex;flex-direction:column;gap:22px;margin-top:20px}
+  .ncard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .ncard .head{padding:16px 18px 4px;display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+  .ncard .meta{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .ncard h3{font-size:1.35rem;font-weight:800;padding:0 18px}
+  .ncard .plain{padding:2px 18px 0;color:var(--ink2);font-size:1rem;margin:0}
+  .scores{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:14px}
+  @media(max-width:720px){.scores{grid-template-columns:1fr}}
+  .score{padding:16px 18px;border-right:1px solid var(--line)}
+  .score:last-child{border-right:0}
+  @media(max-width:720px){.score{border-right:0;border-bottom:1px solid var(--line)}.score:last-child{border-bottom:0}}
+  .score .label{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.74rem;color:var(--muted)}
+  .big-score{font-family:"Archivo",system-ui,sans-serif;font-weight:900;font-size:3rem;line-height:1;margin:8px 0 2px}
+  .band{display:inline-block;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;padding:4px 10px;border-radius:3px;white-space:nowrap;margin-top:4px}
+  .b-holds{background:var(--true);color:#fff}
+  .b-mixed{background:var(--yellow);color:var(--yellow-ink)}
+  .b-mostly{background:var(--orange);color:#fff}
+  .b-falls{background:var(--false);color:#fff}
+  .b-thin{background:var(--chip);color:var(--muted);border:1.5px dashed var(--muted)}
+  @media (prefers-color-scheme: dark){.b-holds,.b-falls,.b-mostly{color:#0c1320}}
+  .score .basis{font-size:.92rem;color:var(--ink2);margin:8px 0 0}
+  .score .sub{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:6px}
+  .thin-note{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);border:1.5px dashed var(--line);border-radius:4px;padding:8px 10px;margin-top:10px}
+  .checks{padding:4px 18px 14px;border-top:1px dashed var(--line)}
+  .checks h4{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.74rem;color:var(--muted);margin:12px 0 6px}
+  .checks ul{margin:0;padding-left:20px}
+  .checks li{font-size:.92rem;color:var(--ink2);margin:4px 0}
+  .checks .cov{font-size:.88rem;color:var(--muted)}
+  .ncard .foot{padding:12px 18px 16px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+  .ncard .moved{font-family:"Archivo",sans-serif;font-size:.85rem;color:var(--muted)}
+  .ncard .claims-link{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem}
+  .rules{margin-top:30px}
+  .rules h2{font-size:1.5rem;font-weight:900;margin-bottom:10px}
+  .rules p,.rules li{color:var(--ink2);font-size:1rem}
+  .rules ul{padding-left:22px}
+  .rules li{margin:6px 0}
+  .rules strong{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Monday, December 21, 2026 · New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/narrative-scoreboard.html">Scoreboard</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/claims-checked.html">← Claims, Checked — the individual claim reviews</a></p>
+<div class="kicker">Claims, Checked · The pilot board</div>
+<h1>The Narrative Scoreboard</h1>
+
+<div class="explainer">
+  <h2>Claims get checked one at a time. Narratives run for years. This board scores the narratives.</h2>
+  <p><strong>The Checkers’ Score</strong> — every major fact-checker’s rating on this storyline’s claims, rolled into one 0–100 score for how well the narrative holds up. The count under it is how many checks stand behind the score. A score built on three checks is thinner than one built on thirty, and the card says so — below eight rated checks, no score prints at all.</p>
+  <p><strong>The Spread</strong> — how far the narrative has travelled, counted from our own trackers: sightings, reposts, and posts still climbing. Every figure names its source and its date.</p>
+  <p><strong>The Street</strong> — our readers: have you seen this one in the wild, and do you buy it. That number measures belief, never truth. It can’t move the Checkers’ Score — and when the two disagree, that gap is the story. The reader layer opens with this pilot, so the Street starts blank rather than invented.</p>
+  <p>This is a <strong>pilot</strong>: three narratives, updated by hand once a week. <a href="#rules">How the score is built — the full rules are at the bottom of this page.</a></p>
+</div>
+
+<div class="band-key" aria-label="Score bands">
+  <span><i class="dot dot-holds"></i>75–100 · Holds Up</span>
+  <span><i class="dot dot-mixed"></i>50–74 · Mixed Record</span>
+  <span><i class="dot dot-mostly"></i>25–49 · Mostly Falls Apart</span>
+  <span><i class="dot dot-falls"></i>0–24 · Falls Apart</span>
+  <span><i class="dot dot-thin"></i>Dashed · Not enough checks yet</span>
+</div>
+
+<div class="board">
+
+  <!-- CARD 1 -->
+  <article class="ncard">
+    <div class="head"><span class="meta">Narrative · Immigration</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
+    <h3>“When they say ‘illegal,’ they mean all immigrants”</h3>
+    <p class="plain">The storyline: enforcement talk aimed at “illegals” keeps landing on people who are in the country legally — parolees, TPS holders, asylum seekers with pending cases, legal residents, naturalized citizens.</p>
+    <div class="scores">
+      <div class="score">
+        <div class="label">The Checkers’ Score</div>
+        <div class="big-score" style="color:var(--true)">94</div>
+        <span class="band b-holds">Holds Up</span>
+        <p class="basis">Seventeen rated checks of the mislabelling claims, and the checkers keep confirming the pattern: the people called “illegal” in these claims were, on the record, here legally — or the “illegal” totals were built by folding legal entrants into the count. One card on this board runs the other way from the others, and the rules below say why, in the open.</p>
+        <p class="sub">Based on 17 checks · PC, PolitiFact, Lead Stories, AP, FactCheck.org · as of Dec 21, 2026</p>
+      </div>
+      <div class="score">
+        <div class="label">The Spread</div>
+        <div class="big-score">479,551</div>
+        <p class="basis">Views on the anchor post — Libs of TikTok’s Klobuchar “admission” post, Dec. 20 — at the moment we replied under it. It was still climbing.</p>
+        <p class="sub">Figure from our tracked-accounts log, Dec 21, 2026</p>
+      </div>
+      <div class="score">
+        <div class="label">The Street</div>
+        <div class="big-score">—</div>
+        <p class="basis">Reader answers open with the pilot. Seen it / buy it percentages land here once this narrative’s claims pass 25 reader answers — the count and the date will print with them.</p>
+        <p class="sub">No reader numbers yet — nothing invented to fill the box</p>
+      </div>
+    </div>
+    <div class="checks">
+      <h4>The checks behind this score</h4>
+      <ul>
+        <li><strong>PolitiFact</strong> — Vance, VP debate: Springfield’s immigrants are “illegal immigrants.” Rated <strong>False</strong> (they are here legally under parole/TPS). Oct 2024.</li>
+        <li><strong>PolitiFact</strong> — Vance: CBP One users are “illegal migrants.” Rated <strong>Mostly False</strong>. Oct 2024. <a href="https://www.poynter.org/fact-checking/2024/fact-check-jd-vance-tim-walz-vp-debate/">Read it →</a></li>
+        <li><strong>PolitiFact</strong> — “300,000 illegal immigrants used an app to get a free flight.” Rated <strong>False</strong> — parolees “are not ‘illegal aliens.’ They enter legally.” Mar 2024. <a href="https://www.cfpublic.org/politics/2024-03-21/migrants-parole-program-flights">Read it →</a></li>
+        <li><strong>Lead Stories</strong> — “Biden has secretly flown 320,000 illegal immigrants” into 43 U.S. cities. <strong>Not true</strong> — CHNV parole entrants, announced, vetted, self-funded. Mar 2024. <a href="https://leadstories.com/hoax-alert/2024/03/fact-check-biden-has-not-secretly-flown-320000-illegal-immigrants-from-latin-american-airports-to-us-cities.html">Read it →</a></li>
+        <li><strong>AP Fact Check</strong> — “300,000 unvetted migrants secretly flown in.” <strong>Unfounded</strong> — vetted and authorized under parole. Mar 2024.</li>
+        <li><strong>PolitiFact / KFF Health News</strong> — Vance: Democrats want “hundreds of billions” in health care “to illegal aliens” (the proposal restored access for legal immigrants). Rated <strong>False</strong>. Oct 2025. <a href="https://kffhealthnews.org/health-care-costs/fact-check-immigrants-federal-health-care-shutdown-jd-vance-false/">Read it →</a></li>
+        <li><strong>AP Fact Check</strong> — “Democrats shut down the government to give free health care to immigrants who entered illegally.” <strong>False</strong>. Oct 2025.</li>
+        <li><strong>PolitiFact</strong> — Vance: “20, 25 million illegal aliens” are here. Rated <strong>False</strong> — encounters are not admissions; millions were expelled. Oct 2024.</li>
+        <li><strong>PolitiFact</strong> — Vance: “30 million illegal immigrants” are driving housing costs. Rated <strong>Mostly False</strong>. Nov 2025.</li>
+        <li><strong>PolitiFact</strong> — “Over 10 million people have come across the border” under Biden. Rated <strong>False</strong>. 2024.</li>
+        <li><strong>FactCheck.org</strong> — Trump: “30,000 illegal aliens” dropped in Springfield. They were “<strong>falsely</strong>” described — Haitian immigrants are here legally. Oct 2024. <a href="https://www.factcheck.org/2024/10/factchecking-harris-and-trumps-fox-news-appearances/">Read it →</a></li>
+        <li><strong>FactCheck.org</strong> — the “secret flights” of “illegal migrants.” The ~357,000 were vetted and authorized under humanitarian parole; “the program is not a secret.” Mar 2024. <a href="https://www.factcheck.org/2024/03/the-humanitarian-parole-program-for-cubans-haitians-nicaraguans-and-venezuelans/">Read it →</a></li>
+        <li><strong>FactCheck.org</strong> — Trump: Democrats want “$1.5 trillion for health care for illegal aliens.” <strong>Falsely claims</strong> — the money was for lawfully present immigrants. Nov 2025. <a href="https://www.factcheck.org/2025/11/trump-falsely-claims-democrats-want-1-5-trillion-for-illegal-aliens/">Read it →</a></li>
+        <li><strong>FactCheck.org</strong> — Vance: “25 million illegal aliens” let in. “A <strong>grossly exaggerated</strong> figure.” Oct 2024. <a href="https://www.factcheck.org/2024/10/factchecking-the-vice-presidential-debate-2/">Read it →</a></li>
+        <li><strong>FactCheck.org</strong> — Vance’s “20 million / 30 million illegal immigrants taking houses.” <strong>Misleading claims</strong> — the figures are exaggerations. Dec 2025. <a href="https://www.factcheck.org/2025/12/vances-misleading-claims-on-housing-prices-and-illegal-immigration/">Read it →</a></li>
+        <li><strong>Progressive Conversations</strong> — Hegseth: Biden let 25 million people “invade.” <strong>False</strong> — CBO’s net border-surge increase is ~6.4 million; Pew’s entire unauthorized population is 14 million. <a href="https://progressiveconversations.com/stories/hegseth-25-million-factcheck.html">Read our check →</a></li>
+        <li><strong>Progressive Conversations</strong> — Libs of TikTok: Klobuchar “admitted” Somalis without residency status work as police and airport staff. <strong>Mixed / misleading</strong> — the admission was invented; officers must be citizens or federally work-authorized. <a href="https://progressiveconversations.com/stories/klobuchar-somali-police-factcheck.html">Read our check →</a></li>
+      </ul>
+      <p class="cov">Covered, not scored: PolitiFact’s Mamdani denaturalization investigation (Nov 2025) found “no credible evidence” he lied on his citizenship application — a finding, but no rating, so it doesn’t count toward the score. Snopes has pieces in this family whose ratings we have not yet verified first-hand; they join the pool only when we have read them ourselves.</p>
+    </div>
+    <div class="foot">
+      <span class="moved">Last moved: Dec 21, 2026 — the Klobuchar instance was checked the same day the anchor post passed 479,551 views</span>
+      <a class="claims-link" href="https://progressiveconversations.com/claims-checked.html">All our claim reviews →</a>
+    </div>
+  </article>
+
+  <!-- CARD 2 -->
+  <article class="ncard">
+    <div class="head"><span class="meta">Narrative · Minnesota / Collective blame</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
+    <h3>One person’s crime, charged to a whole community</h3>
+    <p class="plain">The storyline: fraud or violence by individuals gets billed to everyone who shares their background — funding cut for everybody who did nothing wrong.</p>
+    <div class="scores">
+      <div class="score">
+        <div class="label">The Checkers’ Score</div>
+        <div class="big-score" style="color:var(--muted)">—</div>
+        <span class="band b-thin">Not enough checks yet</span>
+        <p class="basis">The fraud underneath is real, and it is being prosecuted person by person. What the checkers have rated so far points one way — our “ties” check, the AI montage rated false by us and by Lead Stories, a Pants on Fire for “92% don’t work,” an AP debunk of a staged Craigslist ad, a Snopes False for a $35 million donations chart. That is six rated checks: two short of the minimum we print a score at. And on the storyline’s centre — the “ties” claims against Ellison, Omar and Walz, and the claim that fraud money funded al-Shabaab — no checker in scope has issued a rating at all. On those, ours is the only check. The absence is part of the record, so the card shows it instead of papering over it.</p>
+        <div class="thin-note">Thin board: 6 rated checks · 5 outlets (PC, Lead Stories, PolitiFact, AP, Snopes). The score stays blank until at least 8 land.</div>
+      </div>
+      <div class="score">
+        <div class="label">The Spread</div>
+        <div class="big-score">16</div>
+        <p class="basis">Verified sightings logged for the AI-montage variant alone — one fabricated video, sixteen stops and counting, including a re-captioned copy in Australia with 70,000+ views.</p>
+        <p class="sub">Figure from our AI-montage sightings log, as of Dec 21, 2026</p>
+      </div>
+      <div class="score">
+        <div class="label">The Street</div>
+        <div class="big-score">—</div>
+        <p class="basis">Reader answers open with the pilot. Seen it / buy it percentages land here once this narrative’s claims pass 25 reader answers — the count and the date will print with them.</p>
+        <p class="sub">No reader numbers yet — nothing invented to fill the box</p>
+      </div>
+    </div>
+    <div class="checks">
+      <h4>The checks behind this card</h4>
+      <ul>
+        <li><strong>Progressive Conversations</strong> — the Minnesota fraud “ties” to Ellison, Omar and Walz. <strong>Mixed / misleading</strong> — real fraud, real investigations; the “ties” are guilt by association. <a href="https://progressiveconversations.com/stories/minnesota-fraud-ties-factcheck.html">Read our check →</a></li>
+        <li><strong>Progressive Conversations</strong> — the Judged4life montage, presented as real Somali fraud defendants being sentenced. <strong>False</strong> — AI-generated footage, invented cases.</li>
+        <li><strong>Lead Stories</strong> — the same montage. “<strong>No, that’s not true</strong>: these videos are AI-generated ragebait.” (Their check confirms the video is AI-generated; it does not grade individual fraud schemes.) Mar 2026. <a href="https://leadstories.com/hoax-alert/2026/03/fact-check-fake-ai-montage-does-not-shows-real-convictions-or-repos-related-to-somali-fraud-scheme-minnesota.html">Read it →</a></li>
+        <li><strong>PolitiFact</strong> — Trump: “92% of Somalis in Minnesota don’t work.” Rated <strong>Pants on Fire</strong> — about 72% are in the labor force, a higher rate than Minnesotans overall. Feb 2026.</li>
+        <li><strong>AP Fact Check</strong> — a Craigslist ad seeking child actors as “proof” of Somali daycare fraud. <strong>False</strong> — the ad was bait for a prank show. Jan 2026.</li>
+        <li><strong>Snopes</strong> — Minnesota day cares “donated $35 million to political campaigns.” Rated <strong>False</strong> — the figure was total child-care assistance funding, not donations; the original poster admitted it. Jan 2026.</li>
+      </ul>
+      <p class="cov">Covered, not scored: FactCheck.org examined Trump’s Dec. 2, 2025 attack on Somalis (“billions” stolen, “88%” on welfare) and found the White House provided no evidence for either figure — FactCheck.org doesn’t issue ratings, so it counts as coverage. AAP FactCheck also concluded the montage is AI-generated; AAP isn’t in our published scoring mapping yet, so it is listed here, not scored. Snopes examined the Nick Shirley daycare video and left it formally unrated.</p>
+    </div>
+    <div class="foot">
+      <span class="moved">Last moved: Dec 21, 2026 — eight new montage sightings logged in one monitor run</span>
+      <a class="claims-link" href="https://progressiveconversations.com/claims-checked.html">All our claim reviews →</a>
+    </div>
+  </article>
+
+  <!-- CARD 3 -->
+  <article class="ncard">
+    <div class="head"><span class="meta">Narrative · “Shadow welfare”</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
+    <h3>The “free everything” stack</h3>
+    <p class="plain">The storyline: a secret shadow welfare system hands immigrants free housing, phones, tuition, insurance and cash — hidden from taxpayers.</p>
+    <div class="scores">
+      <div class="score">
+        <div class="label">The Checkers’ Score</div>
+        <div class="big-score" style="color:var(--muted)">—</div>
+        <span class="band b-thin">Not enough checks yet</span>
+        <p class="basis">Start with the finding: as of today, no fact-checker we track has rated Christopher Rufo’s composite itself — not the “shadow welfare system,” not the $10 billion total, not the “$100,000 per family” figure. Our check of the stack is the only direct rating it has: one real number (the $10 billion is Medi-Cal, in the budget, in the statute books) wearing an invented menu — the “free” items are discounts, in-state rates, or programs with strict eligibility. Three rated checks touch the stack’s components. That is five short of a score.</p>
+        <div class="thin-note">Thin board: 3 rated checks · 3 outlets (PC, PolitiFact, Lead Stories). The score stays blank until at least 8 land.</div>
+      </div>
+      <div class="score">
+        <div class="label">The Spread</div>
+        <div class="big-score">567,260</div>
+        <p class="basis">Plays on the Instagram Reel amplifying Rufo’s investigation — the stack travels as one screenshot-friendly list.</p>
+        <p class="sub">Figure from our check of the Reel, Dec 20, 2026</p>
+      </div>
+      <div class="score">
+        <div class="label">The Street</div>
+        <div class="big-score">—</div>
+        <p class="basis">Reader answers open with the pilot. Seen it / buy it percentages land here once this narrative’s claims pass 25 reader answers — the count and the date will print with them.</p>
+        <p class="sub">No reader numbers yet — nothing invented to fill the box</p>
+      </div>
+    </div>
+    <div class="checks">
+      <h4>The checks behind this card</h4>
+      <ul>
+        <li><strong>Progressive Conversations</strong> — Rufo’s composite, claim by claim. <strong>Mixed / misleading</strong> — a real number, an invented menu; the “shadow” is statutes and a state-published guide. <a href="https://progressiveconversations.com/stories/rufo-shadow-welfare-factcheck.html">Read our check →</a></li>
+        <li><strong>PolitiFact</strong> — DeSantis: California gives immigrants here illegally “benefits… unemployment checks.” Rated <strong>Half True</strong> — the same check walks the stack’s components (CAPI, Medi-Cal, food assistance, in-state tuition) one by one. Jun 2023. <a href="https://www.cfpublic.org/politics/2023-06-09/politifact-florida-desantis-claim-immigrant-benefits-california">Read it →</a></li>
+        <li><strong>Lead Stories</strong> — California gives interest-free home loans exclusively to people who came illegally, bypassing citizens. “<strong>No, that’s not true</strong>.” Mar 2024. <a href="https://leadstories.com/hoax-alert/2024/03/fact-check-california-bill-ab-1840-would-not-give-interest-free-home-loans-to-undocumented-does-to-eligible-us-citizens.html">Read it →</a></li>
+      </ul>
+      <p class="cov">Covered, not scored: no rated check was found — by us or anyone in scope — for the “free phones” (California LifeLine is a discount), the “free car insurance” (a discount policy drivers buy), or standalone CAPI and food-assistance claims. Snopes has engaged one Rufo California report (on Medi-Cal gender care) and found it missing context; we are verifying its rating first-hand before it counts here. FactCheck.org’s 2019 college-claims piece covers the tuition component’s ancestor claim, with a nuanced conclusion that doesn’t reduce to a rating.</p>
+    </div>
+    <div class="foot">
+      <span class="moved">Last moved: Dec 20, 2026 — our check of the stack published; the amplifying Reel at 567,260 plays</span>
+      <a class="claims-link" href="https://progressiveconversations.com/claims-checked.html">All our claim reviews →</a>
+    </div>
+  </article>
+
+</div>
+
+<section class="rules" id="rules">
+  <h2>How the score is built — the full rules</h2>
+  <p>A score that rolls every major checker into one number is only worth printing if the way it’s built can be defended in public, line by line. Here is the whole method. Nothing about it is hidden, and the claim list under each card is the audit trail.</p>
+  <ul>
+    <li><strong>The ladder.</strong> Every checker rates differently, so each rating is mapped to one rung on a shared five-step ladder: True = 100 · Mostly True = 75 · Mixed / Half True = 50 · Mostly False or misleading, where the claim’s conclusion fails = 25 · False = 0. PolitiFact’s Pants on Fire = 0 — it is False with volume; the ladder has no negative rung, and inventing one would punish a claim twice for one check. The Checkers’ Score is the plain average of the rung values across all scored checks. Our own checks sit in the same pool, unweighted, next to everyone else’s.</li>
+    <li><strong>Every check counts once.</strong> A claim checked by three outlets contributes three checks. A claim important enough to draw three checkers should weigh more than one nobody else touched.</li>
+    <li><strong>Some outlets don’t rate — we don’t fake it.</strong> FactCheck.org writes analyses, not verdicts; one of its pieces counts toward a score only when its own conclusion is unambiguous, and otherwise it is listed as “covered, no rating” — visible on the card, never in the average. The same rule covers AP and Reuters pieces and Snopes’ “Unproven.” Coverage is always shown; it just isn’t scored.</li>
+    <li><strong>The minimum.</strong> A narrative needs at least <strong>8 scored checks from at least 2 outlets</strong> before a number prints. Below that, the card shows the dashed “Not enough checks yet” state with the real count — the thinness is the information. Two of the three pilot cards are in that state today, and we’d rather show that than print a number we wouldn’t let anyone else publish.</li>
+    <li><strong>Splits stay splits.</strong> If a narrative’s checks span three or more rungs, the card shows a split bar — the share at the false end, the middle, and the true end — under the score, instead of averaging the fight away. If our verdict and the other checkers’ verdicts point in opposite directions on the same claim, both print side by side.</li>
+    <li><strong>The pattern card runs the other way — in the open.</strong> “When they say ‘illegal,’ they mean all immigrants” is a claim <em>about</em> other claims. Its score is built from the checkers’ rulings on the mislabelling claims themselves: when a checker rates “these people are illegal” False, the narrative’s reading of that instance is confirmed, and the check counts at the rung of the narrative’s position. The verbatim claim-side rating for every one of those checks is listed on the card, so anyone can re-run it either way.</li>
+    <li><strong>The Spread</strong> comes only from our own tracking — sighting logs, the false-story travel tracker, repost-monitor counts, and anchor-post reach recorded at check time. Each figure names its source and date on the card. There are no estimates.</li>
+    <li><strong>The Street</strong> is the Claims, Checked reader layer: seen it / buy it. It measures belief and spread, never truth; no percentage prints below 25 reader answers, and every percentage carries its answer count and as-of date. Nothing a reader does can move the Checkers’ Score — the only way to move that number is to publish a check.</li>
+    <li><strong>The scale is not rigged.</strong> A narrative whose claims hold up scores high, including storylines our readers dislike — the first card on this board is the proof of concept. Own-side narratives are eligible on the same rules, and the first time this board red-cards a friendly storyline is the day it becomes believable.</li>
+    <li><strong>Updates.</strong> Weekly, by hand, at pilot scale. Each pass adds new checks, refreshes the Spread from the logs, and moves a card’s “last moved” line only when something actually moved. A card with no movement for 60 days gets an “inactive” stamp; it is never deleted. A narrative’s death is data too.</li>
+  </ul>
+  <p class="fine">Pilot board, launched December 21, 2026. Scores and counts as of December 21, 2026. Found a rated check on one of these storylines that we missed? <a href="https://progressiveconversations.com/submit-a-fact-check.html">Send it in</a> — a check we missed is a correction we want.</p>
+</section>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 21, 2026.</p>
+</div></footer>
+</body>
+</html>
