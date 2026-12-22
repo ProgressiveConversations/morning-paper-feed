@@ -181,7 +181,11 @@ the element, so copy it from there:
 
 - **Topic hubs** — `topics/<slug>.html` for the six core topics
   (democracy, voting-rights, healthcare, workers-rights, housing,
-  government-accountability) plus a landing page at `topics/`. Each hub
+  government-accountability) plus the five wider-ring topics
+  (economic-inequality, taxation, corporate-influence,
+  government-transparency, social-justice — added Dec 22, 2026,
+  Lindon's direction, so all eleven rotation topics have a page),
+  plus a landing page at `topics/`. Each hub
   is a curated shelf of existing stories (real headlines and links from
   the stories index), the topic's comics from the gallery, and a short
   standing intro. When the daily core-topic rotation publishes a piece,

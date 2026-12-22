@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Government Transparency — Progressive Conversations</title>
+<meta name="description" content="Progressive Conversations coverage of government transparency — the files, the redactions, the court fights over both, and what officials would rather you didn’t read." />
+<link rel="canonical" href="https://progressiveconversations.com/topics/government-transparency.html" />
+<meta property="og:title" content="Government Transparency" />
+<meta property="og:description" content="Progressive Conversations coverage of government transparency — the files, the redactions, the court fights over both, and what officials would rather you didn’t read." />
+<meta property="og:url" content="https://progressiveconversations.com/topics/government-transparency.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Government Transparency" />
+<meta name="twitter:description" content="Progressive Conversations coverage of government transparency — the files, the redactions, the court fights over both, and what officials would rather you didn’t read." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .front{padding:26px 0 6px}
+  .front-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:28px;align-items:start}
+  @media(max-width:860px){.front-grid{grid-template-columns:1fr}}
+  .lead h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:900;margin-top:8px}
+  .lead h1 em{font-style:normal;color:var(--navy)}
+  .lead .lede{font-size:1.18rem;color:var(--ink2);margin-top:14px}
+  .lead figure{margin:18px 0 0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .lead figure img{width:100%;height:min(44vh,440px);object-fit:cover}
+  .lead figcaption{font-family:"Archivo",sans-serif;font-size:.78rem;color:var(--muted);padding:8px 2px 0}
+  .rail{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);padding:18px}
+  .rail h2{font-size:1.15rem}
+  .rail ul{list-style:none;margin:12px 0 0;padding:0}
+  .rail li{padding:11px 0;border-top:1px solid var(--line);font-size:1rem}
+  .rail li:first-child{border-top:0;padding-top:2px}
+  .rail .when{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+  .rail p{margin:2px 0 4px;color:var(--ink2)}
+  .plat-links{font-family:"Archivo",sans-serif;font-size:.85rem;font-weight:700}
+  .plat-links a{margin-right:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+  .sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;margin-top:6px}
+  .sec-sub{color:var(--ink2);max-width:780px;margin-top:8px}
+
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 18px}
+  .filters button{font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:40px}
+  .filters button[aria-pressed="true"]{background:var(--navy-deep);color:#fff;border-color:var(--navy-deep)}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .card img{width:100%;height:210px;object-fit:cover}
+  .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card .meta{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .card h3{font-size:1.28rem;font-weight:800}
+  .card p{margin:0;color:var(--ink2);font-size:1rem}
+  .card .fact{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:.95rem;color:var(--muted)}
+  .card .fact strong{color:var(--ink)}
+  .card[hidden]{display:none}
+
+  .paper{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .paper-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;align-items:center}
+  @media(max-width:820px){.paper-grid{grid-template-columns:1fr}}
+  .paper img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:var(--radius)}
+  .paper h2{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:900;margin-top:6px}
+  .paper ul{padding-left:1.15em;margin:.7em 0}
+  .paper li{margin:.4em 0}
+  .sub-note{font-family:"Archivo",sans-serif;font-size:.85rem;color:var(--muted);margin-top:10px}
+
+  .dives{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+  @media(max-width:900px){.dives{grid-template-columns:1fr}}
+  .dive{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:var(--radius);padding:18px;background:var(--card)}
+  .dive .meta{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .dive h3{font-size:1.2rem;font-weight:800;margin-top:6px}
+  .dive p{color:var(--ink2);font-size:1rem;margin:.55em 0 0}
+  .checks{list-style:none;padding:0;margin:18px 0 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .checks li{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+  .checks li:last-child{border-bottom:0}
+  @media(max-width:560px){.checks li{flex-direction:column;gap:8px}}
+  .verdict-badge{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;padding:4px 10px;border-radius:3px;white-space:nowrap;margin-top:3px}
+  .v-false{background:var(--false);color:#fff}
+  .v-true{background:var(--true);color:#fff}
+  .v-mixed{background:var(--yellow);color:var(--yellow-ink)}
+  @media (prefers-color-scheme: dark){.v-false,.v-true{color:#0c1320}}
+  .checks h3{font-size:1.08rem;font-weight:800}
+  .checks p{margin:3px 0 0;color:var(--ink2);font-size:.98rem}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  @media(max-width:860px){.two-col{grid-template-columns:1fr}}
+  .series{list-style:none;padding:0;margin:14px 0 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .series li{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;background:var(--card);border-bottom:1px solid var(--line);font-family:"Archivo",sans-serif;font-size:.95rem;align-items:baseline;flex-wrap:wrap}
+  .series li:last-child{border-bottom:0}
+  .series .who{font-weight:800}
+  .series .when{color:var(--muted)}
+  .series li.quote{display:block}
+  .series .quote-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+  .series blockquote{margin:6px 0 8px;font-family:"Newsreader",Georgia,serif;font-size:1.05rem;line-height:1.45;color:var(--ink2)}
+  .editions{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  @media(max-width:560px){.editions{grid-template-columns:1fr}}
+  .editions a{display:block;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:10px 12px;font-family:"Archivo",sans-serif;font-weight:700;font-size:.9rem;text-decoration:none}
+  .editions a:hover{border-color:var(--navy)}
+  .editions .ed-when{display:block;font-family:"Archivo Narrow",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+  .panel{background:var(--navy-deep);color:#e8eff9;border-radius:var(--radius);padding:22px}
+  .panel h3{font-size:1.35rem;font-weight:900;color:#fff}
+  .panel .kicker{color:var(--yellow)}
+  .panel p{color:#c9d8ee;margin:.6em 0 0}
+  .panel .btn{border-color:#e8eff9;color:#fff}
+  .panel .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .calendar{display:grid;grid-template-columns:1fr;gap:14px;margin-top:10px}
+  .cal{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--card)}
+  .cal .date{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;color:var(--gold)}
+  .cal h3{font-size:1.05rem;font-weight:800;margin-top:4px}
+  .cal p{margin:.4em 0 0;color:var(--ink2);font-size:.97rem}
+
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+  .follow-list{list-style:none;padding:0;margin:14px 0 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .follow-list li{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;background:var(--card);border-bottom:1px solid var(--line);font-family:"Archivo",sans-serif;font-size:.95rem;align-items:center;flex-wrap:wrap}
+  .follow-list li:last-child{border-bottom:0}
+  .follow-list .plat{font-weight:800}
+  .follow-list .handle{color:var(--muted)}
+  .principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  @media(max-width:520px){.principles{grid-template-columns:1fr}}
+  .principles div{background:var(--bg2);border-radius:var(--radius);padding:14px 16px}
+  .principles h3{font-size:1rem}
+  .principles p{margin:.35em 0 0;color:var(--ink2);font-size:.97rem}
+
+  footer{border-top:3px solid var(--ink);padding:26px 0 40px;margin-top:10px}
+  footer .cols{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+  @media(max-width:820px){footer .cols{grid-template-columns:1fr}}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  .shelf-tools{margin:18px 0 6px}
+  .story-search{width:100%;font-family:"Archivo",sans-serif;font-size:1rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+  .hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:18px}
+  @media(max-width:820px){.hub-grid{grid-template-columns:1fr}}
+  .comic-strip{margin:18px 0}
+  .comic-strip img{width:100%;border:1px solid var(--line);border-radius:var(--radius)}
+  .comic-strip figcaption{font-family:"Archivo",sans-serif;font-size:.85rem;color:var(--muted);margin-top:6px}
+
+  /* ===== 2026-12-22 redesign — CNN structure, NPR cleanliness =====
+     PC identity only: navy #051E47 / yellow #F5E642 / white. Thin rules
+     instead of boxes and shadows; text-forward; section fronts ruled in
+     navy. Appended overrides — the base rules above are untouched, and
+     every class/id the daily homepage refresh relies on is unchanged. */
+  :root{
+    --navy:#051E47; --navy-deep:#03102A; --yellow:#F5E642; --yellow-ink:#051E47;
+    --gold:#051E47; --line:#D9DEE7; --bg2:#F7F8FA; --shadow:none; --radius:3px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --navy:#A9C2EC; --gold:#A9C2EC; --navy-deep:#03102A; --yellow:#F5E642;
+      --yellow-ink:#051E47; --line:#2A3850; --bg2:#121C2E; --shadow:none;
+    }
+    .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  }
+  .kicker{color:var(--navy)}
+  header.mast{padding:26px 0 14px}
+  nav.main{border-top:3px solid var(--navy)}
+  nav.main a{border-radius:0}
+  .btn{border-color:var(--navy);color:var(--navy);border-radius:0}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:#051E47}
+  /* Front page: dominant lead + ruled latest rail */
+  .front{padding:28px 0 8px}
+  .front-grid{gap:34px}
+  .lead h1{font-size:clamp(2.05rem,5vw,3.35rem)}
+  .lead figure{border-radius:0;box-shadow:none}
+  .lead figcaption{border-top:1px solid var(--line);padding-top:7px}
+  .rail{background:transparent;border:0;border-top:3px solid var(--navy);border-radius:0;padding:2px 0 0}
+  /* Section fronts */
+  section{padding:34px 0}
+  .sec-head{border-top:3px solid var(--navy);padding-top:16px;margin-bottom:10px}
+  .sec-head h2{color:var(--navy)}
+  /* Story cards: no boxes — image, headline, hairline */
+  .cards{gap:26px}
+  @media(min-width:1025px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:transparent;border:0;border-radius:0;overflow:visible}
+  .card img{border-radius:0}
+  .card .body{padding:13px 0 16px}
+  .card .fact{border-top:1px solid var(--line)}
+  .filters button{border-radius:0}
+  /* Paper band + edition list as ruled rows */
+  .paper{background:var(--bg)}
+  .paper img{border-radius:0}
+  .editions a{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0}
+  /* Deep dives, checks, series, follow lists: ruled rows, no boxes */
+  .dive{background:transparent;border:0;border-top:3px solid var(--navy);border-radius:0;padding:15px 0 0}
+  .checks{border:0;border-radius:0;overflow:visible}
+  .checks li{background:transparent;padding:16px 0}
+  .series{border:0;border-radius:0;overflow:visible}
+  .series li{background:transparent;padding:13px 0}
+  .follow-list{border:0;border-radius:0;overflow:visible}
+  .follow-list li{background:transparent;padding:13px 0}
+  .cal{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0}
+  .panel{border-radius:0}
+  .share-row{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}
+  .share-btn{border-radius:0}
+  .principles div{border-radius:0}
+  .subbox{border-radius:0;box-shadow:none}
+  .verdict-badge{border-radius:2px}
+  footer{border-top:3px solid var(--navy)}
+  footer.site{border-top:3px solid var(--navy)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Friday, December 18, 2026 · New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a>
+  <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">Topic · Government Transparency</div>
+<h1>Government Transparency</h1>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+<p class="dek">Transparency is where “trust us” meets the paper trail. This shelf collects our coverage of the records fights: what gets released, what gets withheld, what gets stamped “duplicate” — and the laws, lawsuits, and deadlines that pry the rest loose. If it’s a public record, it belongs to the public.</p>
+<h2 style="margin:26px 0 4px">The stories</h2><div class="cards">
+<article class="card"><div class="body">
+<p class="meta">News &amp; policy · Dec 20, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-doj-court-fight-dec20.html">The Epstein Law Is Three Days Old. DOJ Is Already Looking for a Court Fight — and the Survivors Are Suing From Both Directions.</a></h3>
+<p>Congress overrode the President’s veto of the Epstein Files Transparency Act II on December 17 — the House 415–5, the Senate 98–1 — and the law took effect. Since then, the Justice Department has released roughly 3.5 million of the more than 6 million pages it has identified, with about 200,000 pages withheld or redacted — and the court fights have already started.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">News &amp; policy · Dec 20, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/fd302-withheld-pages.html">The Pages That Weren't There: 53 Missing Pages, a 'Duplicate' Stamp, and the Notes the Justice Department Is Still in Court to Keep Sealed</a></h3>
+<p>NPR counted the serial numbers and found 53 pages missing from a release declared complete — including three FBI interview summaries the Justice Department later said were incorrectly coded as duplicates. The agents' handwritten notes behind them are still sealed, and Phang v. Blanche is fighting over them now. The allegation recorded in one summary is uncorroborated and denied; the missing pages are admitted.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">Deep Dive · Dec 19, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-then-and-now-deep-dive.html">Then and Now: The Epstein Promises, Under Oath</a></h3>
+<p>Every quote checked against the source it came from: the official House Judiciary Committee transcript, the Senate Judiciary Committee’s hearing record, C-SPAN’s transcript of the Attorney General’s testimony, and the broadcasts themselves. What was promised about the Epstein files — and what the record shows now.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">News &amp; policy · Dec 19, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/nusseibeh-epstein-un-race.html">What the Epstein Emails Show About the Woman Who Could Run the UN</a></h3>
+<p>In October 2010, an aide’s email put Jeffrey Epstein on the guest list for a private desert forum co-hosted with the UAE foreign ministry — his own plane, a helicopter ride and villa accommodations arranged. The circle was Lana Nusseibeh’s, now a leading candidate to run the UN. What the emails show is access, arranged as a matter of routine.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">Explainer · Deep Dive · Dec 17, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-binders-deep-dive.html">The Files Were the Photo: How a Binder of Old Pages Became the Template for the Entire Epstein Fight</a></h3>
+<p>February 27, 2025: the Attorney General handed about fifteen influencers binders stamped “The Most Transparent Administration In History” — holding roughly 200 pages the public had been able to read for years. The backlash came from the President’s own side first; that night she accused the FBI’s New York office of hiding thousands of pages, and within days its chief was told to retire, with no evidence ever made public. The day reconstructed, the administration’s case argued in full, and the record it has to answer.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">Explainer · Dec 17, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/how-declassification-works.html">Who Decides What You Get to See? How Declassification Actually Works</a></h3>
+<p>Every fight over secret files runs through one rulebook: Executive Order 13526. Three levels of secrecy, 1,661 officials who can create a secret, 49 million derivative stamps in a single year, a 25-year clock that frees most records on its own — and the one route that skips the machine entirely, Congress passing a law, the route that just overrode a veto 415–5 and 98–1 to force the Epstein files out. The whole machine, in plain English.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">Explainer · Deep Dive · Dec 17, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-veto-defenses-deep-dive.html">Who Defended the Epstein Veto? Almost Nobody.</a></h3>
+<p>Minutes before midnight on December 16, President Trump vetoed the Epstein Files Transparency Act II — a bill his own party’s Congress had passed 419–4 in the House and unanimously in the Senate. Then he and his administration defended the veto for twelve hours, and something unusual happened: almost nobody else did.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">News &amp; policy · Dec 17, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-coverup-timeline.html">The Alleged Cover-Up: From the Bondi Binders to the Veto Override</a></h3>
+<p>In February 2025, Attorney General Pam Bondi said Jeffrey Epstein’s client list was “sitting on my desk right now to review.” By July, her own Justice Department said no such list existed and that “no further disclosure would be appropriate or warranted.” Congress answered with a discharge petition, a 218th signature that took months, and finally a veto override.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">Explainer · Read the Fine Print · Dec 16, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-act2-penalties.html">Can Blanche or Patel Actually Go to Prison Over the Epstein Files?</a></h3>
+<p>The Epstein Files Transparency Act II became law on Dec. 16 — unsigned. Its penalties clause names the Attorney General’s and FBI Director’s offices, not the men — and it creates no new crime, routing concealment and false certification into the existing false-statement, obstruction, and records statutes with their intent requirements intact. The working remedy for withheld pages is a lawsuit. Here’s the clause, word for word, and what it actually does.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">News &amp; policy · Dec 16, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/ice-death-reviews-deadline.html">ICE’s Death Reviews Are Due at 5 p.m. Today — and $3.6 Billion of Prisons Are Already Bought</a></h3>
+<p>Reps. Raskin and Jayapal demanded every completed ICE mortality report since January 20, 2025 by 5 p.m. today, December 16. ICE has bought at least seven detention facilities from CoreCivic and GEO Group for over $3.6 billion; about 65,000 people are detained, about 70% with no criminal conviction.</p>
+</div></article>
+<article class="card"><div class="body">
+<p class="meta">Explainer · Dec 14, 2026</p>
+<h3><a class="card-link" href="https://progressiveconversations.com/stories/epstein-act-2-explained.html">The New Epstein Law, Explained in Plain English</a></h3>
+<p>Congress passed a second Epstein files law almost unanimously. President Trump hasn&#x27;t signed it — and he doesn&#x27;t have to.</p>
+</div></article>
+</div>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 22, 2026.</p>
+</div></footer>
+</body>
+</html>
