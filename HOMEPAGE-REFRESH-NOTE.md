@@ -148,6 +148,35 @@ The subscribe URL is the site's standing beehiiv publication URL —
 `https://progressiveconversations-newsletter.beehiiv.com/` — the same one the
 homepage masthead and footers use. Never invent a different subscribe URL.
 
+## Standing: primary-source links inside the verdict box (added Dec 22, 2026, Lindon's direction)
+
+Every fact-check story page opens with a `.verdictbox`. From Dec 22, 2026 the
+box also carries the check's key primary sources — the reader should reach the
+receipts from the verdict, not only from the Sources list at the bottom.
+Builders mirror the newest story page, and the template-of-record
+(`stories/vaccine-schedule-how-it-works.html`, Dec 22, 2026) already carries
+the element, so copy it from there:
+
+- Markup — the last paragraph inside `.verdictbox`, after the verdict text:
+
+```html
+<p class="vsrc"><strong>Primary sources:</strong> <a href="URL" target="_blank" rel="noopener">Source name — what it is</a> · <a href="URL" target="_blank" rel="noopener">…</a></p>
+```
+
+- CSS — in the page `<style>`, with the other `.verdictbox` rules:
+
+```css
+.verdictbox .vsrc{font-size:.93rem;border-top:1px solid rgba(0,0,0,.14);padding-top:9px}
+```
+
+- Rules: 2–4 links, primary sources only (the bill/record itself, the
+  official release, the court ruling, the agency page, the dataset) — the
+  same sources cited in the page's own Sources section, with their real,
+  verified URLs. Labels name the source as cited at the bottom; add no new
+  claims. Retrofitted Dec 22, 2026 onto the vaccine-schedule,
+  Slotkin-court-term-limits, and Mukhtar Mai checks; older pages are NOT
+  retrofitted — the standard applies to new checks as they publish.
+
 ## Standing: Topic hubs, Claims Checked, Series, New York, Start Here (added Dec 18, 2026, Lindon's "Do them all")
 
 - **Topic hubs** — `topics/<slug>.html` for the six core topics
@@ -185,6 +214,65 @@ homepage masthead and footers use. Never invent a different subscribe URL.
   its nav. The daily refresh does not rebuild the navs — if either is
   ever rebuilt, keep these links alongside Stories and Comics.
 - All five sections are in `sitemap.xml` (added Dec 18, 2026).
+
+## Standing: 2026-12-22 redesign — CNN structure, NPR cleanliness (Lindon's direction)
+
+Lindon approved a hybrid redesign Dec 22, 2026: CNN's front-page structure
+(dominant lead, ruled section fronts, latest rail) with NPR's cleanliness
+(white space, hairlines instead of boxes/shadows), in PC identity only.
+
+- **Palette (exact):** navy `#051E47`, yellow `#F5E642`, white. The old
+  `#16345f` navy and `#f2b705` gold-yellow are retired on the redesigned
+  pages. No CNN red, no black-red breaking styling, no CNN/NPR trade dress.
+  The only non-palette colors left are the semantic verdict badges
+  (`.v-false` red / `.v-true` green), which are data, shared site-wide.
+- **How it was applied:** no markup changed. Each redesigned page got ONE
+  appended override block at the end of its existing `<style>`, marked
+  `/* ===== 2026-12-22 redesign — CNN structure, NPR cleanliness ===== */`.
+  It redefines the `:root` tokens (`--navy`, `--navy-deep`, `--yellow`,
+  `--yellow-ink`, `--gold`, `--line`, `--bg2`, `--shadow:none`,
+  `--radius:3px`, plus a dark-mode `:root`) and restyles components:
+  masthead/nav rules in navy, `.lead` headline larger, `.rail` as a ruled
+  list (no box), `.sec-head` with a 3px navy top rule, `.card`s de-boxed
+  (image + headline + hairline, 3-across on wide screens), `.checks` /
+  `.series` / `.follow-list` / `.editions a` as ruled rows, `.dive` with a
+  navy top rule, square corners throughout.
+- **Daily refresh impact: none.** Every anchor the refresh procedure above
+  relies on is unchanged — `.topbar` date, `.lead`, `aside.rail`, `#cards`
+  (+ `data-cat`), `ul.editions`, `ul.checks`, `.dive`, `nav.main`, and the
+  masthead tagline markup. Refresh content exactly as before; do not remove
+  the override block, and if a page is ever rebuilt, re-append it.
+- **Pages redesigned:** `index.html`; the hub family that shares one
+  stylesheet (`new-york.html`, `start-here.html`, `stories/index.html`,
+  `topics/` all, `series/` all); `claims-checked.html`; `comics.html`.
+- **Second pass (not yet done):** `stories/*.html` and `editions/*.html`
+  still carry the old palette — they are built by mirroring recent pages,
+  so restyle the newest story page and the newest edition page as the new
+  templates when Lindon calls for it, plus `movement.html`, `find-help.html`,
+  `narrative-scoreboard.html` and the small utility pages.
+
+## Standing: narrative-lookup pointer + three signup CTAs on the homepage (added Dec 22, 2026, Lindon's direction)
+
+- **Lookup pointer.** The `#fact-checks` section of `index.html` carries a
+  `.lookup-pointer` paragraph between the `.sec-sub` line and `ul.checks`:
+
+  ```html
+  <p class="lookup-pointer">Seen a claim going around? <a href="narrative-scoreboard.html#lookup">Look up the narrative →</a> — the storylines we’re tracking, checked against the record. Don’t see the one you heard? <a href="submit-a-narrative.html">Submit a narrative →</a></p>
+  ```
+
+  It sits OUTSIDE `ul.checks`, so the daily refresh (which only prepends
+  into `ul.checks`) never overwrites it. Do not remove it during a refresh;
+  if the fact-checks section is ever rebuilt, reinsert it verbatim in the
+  same spot. Its CSS rule lives in the 2026-12-22 redesign override block
+  (`.lookup-pointer` + `.lookup-pointer a`) — keep it with the block.
+- **Exactly three signup CTAs.** The homepage's beehiiv signup asks are:
+  (1) the nav Subscribe button, (2) the lead's "Get The Morning Progressive"
+  button, (3) the `#morning-paper` section's "Subscribe on beehiiv" button.
+  The Follow-list "Newsletter" row and the footer's "Subscribe to The
+  Morning Progressive" link were removed Dec 22, 2026 as duplicates — do
+  not re-add them, and do not add further signup CTAs to the homepage.
+  (Story pages keep their own two subscribe boxes per the standing rule
+  above; this count is homepage-only.)
 
 ## Standing: og share previews (added Dec 18, 2026)
 
