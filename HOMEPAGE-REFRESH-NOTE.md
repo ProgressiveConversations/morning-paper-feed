@@ -339,3 +339,14 @@ og-<slug> meta from the start. Full flow:
 `share-previews/generate_og.py`. PNG uploads go through the GitHub web
 UI in a browser task (push-files is text-only) — never push a page
 whose og image does not resolve yet.
+
+## Standing: IndexNow (added Dec 22, 2026)
+
+The site is wired into IndexNow so Bing/Yandex hear about new pages at
+publish time. After any publish that adds or changes pages (morning run,
+standalone story pushes), submit the live URLs with
+`~/workspace/progressive-conversations/indexnow/submit.sh <urls>` —
+200/202 = accepted. The key file
+(`0c56a8983a87728c664059c5f1e99261f562c445f0f7ed6671b1e91a27650466.txt` at
+the site root) must never be deleted or renamed; full details in
+`~/workspace/progressive-conversations/indexnow/README.md`.
