@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Submit a Narrative — Progressive Conversations</title>
+<meta name="description" content="Keep seeing the same storyline everywhere — from the left, the right, or the center? Send it to Progressive Conversations with a link. We track it, check it against the record, and the checked ones feed the Narrative Scoreboard." />
+<link rel="canonical" href="https://progressiveconversations.com/submit-a-narrative.html" />
+<meta property="og:title" content="Submit a Narrative" />
+<meta property="og:description" content="A storyline you keep seeing, from any political perspective? Send it with a link. We track narratives, check them against the record, and feed the checked ones to the Narrative Scoreboard." />
+<meta property="og:url" content="https://progressiveconversations.com/submit-a-narrative.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447;
+      --yellow:#f2c230; --gold:#e3bc55; --chip:#1a2740;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900;font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  .story{max-width:680px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.15rem;color:var(--ink2);margin-top:14px}
+  .story p.body{color:var(--ink2);font-size:1.02rem}
+  .story p.body strong{color:var(--ink)}
+  .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 22px 20px;margin-top:22px}
+  label{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:.95rem;margin:0 0 6px}
+  label small{display:block;font-weight:400;color:var(--muted);font-size:.85rem;margin-top:2px;line-height:1.45;font-family:"Newsreader",Georgia,serif}
+  input[type="text"],input[type="url"],input[type="email"],textarea,select{
+    width:100%;box-sizing:border-box;font:inherit;font-size:1rem;
+    padding:11px 12px;border:1.5px solid var(--line);border-radius:6px;margin:0 0 18px;background:var(--bg);color:var(--ink);
+  }
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--yellow);border-color:var(--navy)}
+  textarea{min-height:96px;resize:vertical}
+  .checkline{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.95rem;margin:2px 0 18px;color:var(--ink2)}
+  .checkline input{margin-top:5px;width:18px;height:18px;flex:none}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  button{background:var(--yellow);color:var(--yellow-ink);border:none;font-family:"Archivo",sans-serif;font-weight:800;font-size:1.05rem;padding:13px 22px;border-radius:4px;cursor:pointer;width:100%}
+  button:hover{filter:brightness(1.06)}
+  button:disabled{opacity:.55;cursor:wait}
+  .fineprint{color:var(--muted);font-size:.82rem;line-height:1.5;margin:14px 0 0;font-family:"Archivo",sans-serif}
+  #done{display:none;background:var(--bg2);border:1.5px solid var(--true,#1c6b3a);border-radius:var(--radius);padding:22px;margin-top:22px;line-height:1.6;font-size:1rem}
+  #error{display:none;background:var(--bg2);border:1.5px solid #b42318;border-radius:var(--radius);padding:18px 22px;margin-top:22px;line-height:1.55;font-size:.98rem}
+  .how{margin-top:30px}
+  .how h2{font-size:1.3rem;font-weight:900;margin:0 0 10px}
+  .how ol{color:var(--ink2);line-height:1.65;font-size:1rem;padding-left:22px;margin:0}
+  .how ol strong{color:var(--ink)}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+  .subbox{border:1.5px solid var(--ink);border-radius:6px;padding:18px;margin:26px 0;background:var(--bg2)}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.15rem;margin:0}
+  .subbox-p{color:var(--ink2);margin:8px 0 12px}
+  .btn{display:inline-block;font-family:"Archivo",sans-serif;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:4px}
+  .btn.primary{background:var(--yellow);color:var(--yellow-ink)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/narrative-scoreboard.html">Scoreboard</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/narrative-scoreboard.html">← The Narrative Scoreboard</a></p>
+<div class="kicker">Narrative tracking · Open to everyone</div>
+<h1>Submit a narrative</h1>
+<p class="dek">Claims get checked one at a time. Narratives — the storylines underneath them — run for years, and they run on every side.</p>
+<p class="body">Keep seeing the same storyline everywhere? A frame that shows up in post after post — <strong>from the left, the right, or the center</strong> — send it here. We track narratives from <strong>every political perspective</strong>, and every side gets the same standard: multiple independent sources, primary records first, and a plain verdict — holds up, mixed, or falls apart — whether the storyline flatters our side or not.</p>
+<p class="body">We log what you send, check it against the record, and the ones that hold up to checking feed <a href="https://progressiveconversations.com/narrative-scoreboard.html">the Narrative Scoreboard</a>. Two ground rules, up front: <strong>submitting doesn’t guarantee coverage</strong>, and <strong>nothing is published from a submission without verification</strong> — a link is required, because a narrative we can’t look at is a narrative we can’t track.</p>
+<p class="body">Already wondering about one? <a href="https://progressiveconversations.com/narrative-scoreboard.html#lookup">Look it up first</a> — we may be tracking it already. One single claim instead of a storyline? <a href="https://progressiveconversations.com/submit-a-fact-check.html">Submit a fact-check</a>.</p>
+
+  <form id="narr-form" novalidate>
+    <label for="narrative">The narrative, in your words *
+      <small>The storyline as you keep hearing it — a sentence or two is plenty. “Everybody’s saying X about Y” is exactly the shape we’re after.</small>
+    </label>
+    <textarea id="narrative" name="narrative" required placeholder="e.g. “They keep saying the election was stolen at the registration desk — millions registered with no ID.”"></textarea>
+
+    <label for="link">Link to where you saw it *
+      <small>A post, video, article, or clip. No link, no tracking — we have to be able to look at the thing itself.</small>
+    </label>
+    <input type="url" id="link" name="link" required placeholder="https://…">
+
+    <label for="where">Where did you see it?</label>
+    <select id="where" name="where_seen">
+      <option value="">Choose one (optional)</option>
+      <option>X / Twitter</option>
+      <option>Facebook</option>
+      <option>Instagram</option>
+      <option>TikTok</option>
+      <option>Threads</option>
+      <option>Bluesky</option>
+      <option>YouTube</option>
+      <option>Truth Social</option>
+      <option>News site</option>
+      <option>Podcast</option>
+      <option>Somewhere else</option>
+    </select>
+
+    <label for="name">Your name
+      <small>Optional — only so we know who sent it.</small>
+    </label>
+    <input type="text" id="name" name="name" autocomplete="name">
+
+    <label for="email">Your email
+      <small>Optional — only used if we need a follow-up or to tell you the check is published. Never shared, never added to any list.</small>
+    </label>
+    <input type="email" id="email" name="email" autocomplete="email">
+
+    <label class="checkline"><input type="checkbox" id="mayquote" name="may_quote" value="yes"> <span>Progressive Conversations may quote my submission anonymously (your words, no name attached).</span></label>
+
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+    <button type="submit" id="send">Send it for tracking</button>
+    <p class="fineprint">* Required. Submissions go to the Progressive Conversations inbox. We read everything; we track what we can look at and verify. If this form ever fails you, email the narrative and its link straight to <a href="mailto:lindonmmatthew@gmail.com?subject=Narrative%20submission%20—%20progressiveconversations.com">lindonmmatthew@gmail.com</a> — same inbox, same treatment.</p>
+  </form>
+
+  <div id="done" role="status"><strong>Got it — thank you.</strong><br>Your narrative is in the tracking queue. We check submissions against the record before anything is built or published from them, so this takes a little time. Watch <a href="https://progressiveconversations.com/narrative-scoreboard.html">the Narrative Scoreboard</a> and the Morning Paper for what the record shows.</div>
+  <div id="error" role="alert">That didn’t go through — please check your connection and try once more. If it keeps failing, email the narrative and its link to <a href="mailto:lindonmmatthew@gmail.com?subject=Narrative%20submission%20—%20progressiveconversations.com">lindonmmatthew@gmail.com</a> instead — same inbox.</div>
+
+  <div class="how">
+    <h2>How a submission becomes a tracked narrative</h2>
+    <ol>
+      <li><strong>We look at the thing itself.</strong> Your link takes us to the original post, video, or article — not somebody’s summary of it.</li>
+      <li><strong>We match it against what we already track.</strong> If it’s a storyline already on the board, your sighting adds to its record. If it’s new, it opens a new line in the trackers.</li>
+      <li><strong>We verify.</strong> Multiple independent sources, primary documents first — the same bar for every perspective. Wikipedia alone is never enough.</li>
+      <li><strong>The checked ones feed the Scoreboard.</strong> Verdicts publish with their sources, on the website. Nothing goes out on a submission’s say-so.</li>
+    </ol>
+  </div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Run by Lindon Matthew, LPN, Albany, NY.</p>
+</div></footer>
+<script>
+  document.getElementById('narr-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var form = e.target, btn = document.getElementById('send');
+    var narrative = document.getElementById('narrative').value.trim();
+    var link = document.getElementById('link').value.trim();
+    if (!narrative) { document.getElementById('narrative').focus(); return; }
+    if (!link) { document.getElementById('link').focus(); return; }
+    if (form.querySelector('[name="_honey"]').value) { return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    var data = {
+      narrative: narrative,
+      link: link,
+      where_seen: document.getElementById('where').value,
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      may_quote_anonymously: document.getElementById('mayquote').checked ? 'yes' : 'no',
+      _subject: 'Narrative submission — progressiveconversations.com',
+      _template: 'table'
+    };
+    fetch('https://formsubmit.co/ajax/lindonmmatthew@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function (r) {
+      if (!r.ok) { throw new Error('send failed'); }
+      form.style.display = 'none';
+      document.getElementById('done').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = 'Send it for tracking';
+      document.getElementById('error').style.display = 'block';
+    });
+  });
+</script>
+</body>
+</html>
