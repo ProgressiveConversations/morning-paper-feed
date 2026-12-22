@@ -278,6 +278,59 @@ Lindon approved a hybrid redesign Dec 22, 2026: CNN's front-page structure
   (Story pages keep their own two subscribe boxes per the standing rule
   above; this count is homepage-only.)
 
+## Standing: PWA — installable web app (added Dec 22, 2026, Lindon's direction)
+
+The site is an installable web app (PWA). The pieces, all at the site root:
+
+- `manifest.webmanifest` — name "Progressive Conversations", short_name
+  "Progressive Conv.", tagline as the description, `display: standalone`,
+  theme `#051E47`, background white.
+- `sw.js` — service worker. Pages are NETWORK-FIRST (a reader must never be
+  served a stale paper as today's; cache is only the offline fallback),
+  static assets are stale-while-revalidate out of versioned caches
+  (`pc-shell/pc-pages/pc-assets-v1`). To force a clean reset on a future
+  deploy, bump the `VERSION` constant in `sw.js` — old caches are deleted
+  on activate. Nothing in the daily pipeline touches `sw.js`.
+- `offline.html` — the offline fallback page (navy/yellow/white, tagline
+  verbatim, retry button, 988 / 2-1-1 help line).
+- Icons — `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`,
+  `apple-touch-icon.png`, generated from the square profile logo
+  (`~/workspace/progressive-conversations/logo/pc-logo-square.png`,
+  1600×1600 master; the maskable is the logo at 80% centered on `#051E47`).
+  If the logo ever changes, regenerate all four at the same sizes.
+  NOTE: push-files is text-only — icon PNGs upload through the GitHub web
+  UI in a browser task, same as og images.
+
+Every page must carry these THREE head tags plus the registration script
+so the app stays installable and the worker registers wherever a reader
+lands. Head (before `</head>`):
+
+```html
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+```
+
+Script (before `</body>`):
+
+```html
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+```
+
+Wired Dec 22, 2026 into: the homepage, links, start-here, find-help,
+movement, narrative-scoreboard, claims-checked, comics, new-york, both
+submit pages, `stories/index.html`, the editions archive + newest edition,
+all of `topics/` and `series/`, and the template-of-record story page
+(`stories/vaccine-schedule-how-it-works.html`) plus the newest story page.
+New story/edition pages inherit the snippet by mirroring recent pages —
+builders: do not strip it, and if a mirrored page predates the PWA, add
+the snippet. The tags sit in `<head>` and before `</body>` — outside every
+region the daily refresh regenerates (topbar, `.lead`, rail, `#cards`,
+editions/checks lists, `.dive`) — so refreshes neither remove nor
+duplicate them. `links.html` also carries the "Put Progressive
+Conversations on your home screen" install instructions block; keep it.
+
 ## Standing: og share previews (added Dec 18, 2026)
 
 Every new story page ships with a generated 1200×630 og image and the

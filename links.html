@@ -17,15 +17,31 @@
   a.link.primary { background: #F5E642; color: #0E284C; font-size: 18px; padding: 18px; border: 3px solid #fff; }
   a.link.primary small { color: #43587a; font-size: 14px; }
   a.link.primary:hover { background: #fff; }
+  .install { border: 2px solid #F5E642; border-radius: 12px; padding: 16px 18px; margin: 0 0 24px; text-align: left; }
+  .install h2 { font-size: 18px; margin: 0 0 8px; color: #F5E642; }
+  .install p { color: #cdd9ea; font-size: 14px; line-height: 1.55; margin: 0 0 8px; }
+  .install p:last-child { margin-bottom: 0; }
+  .install strong { color: #fff; }
   footer { margin-top: 28px; color: #8ba0bd; font-size: 13px; line-height: 1.5; }
   footer a { color: #F5E642; }
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
 </head>
 <body>
 <main>
   <h1>Progressive Conversations</h1>
   <p class="tag">WHAT CONCENTRATED POWER DOES TO ORDINARY PEOPLE — AND WHAT THEY DID ABOUT IT</p>
   <p class="intro">The Morning Progressive, every day at 5 a.m. ET. Fact-checked, sourced, and in plain language.</p>
+
+  <div class="install">
+    <h2>Put Progressive Conversations on your home screen</h2>
+    <p><strong>Android:</strong> open progressiveconversations.com in Chrome, tap the menu (⋮), then <em>Install app</em> or <em>Add to Home screen</em>.</p>
+    <p><strong>iPhone:</strong> open progressiveconversations.com in Safari, tap the Share button, then <em>Add to Home Screen</em>.</p>
+    <p>It opens full-screen like an app — the paper, the fact-checks, and Find Help, one tap away. No app store, nothing to buy.</p>
+  </div>
 
   <a class="link primary" href="https://progressiveconversations-newsletter.beehiiv.com/">Subscribe to The Morning Progressive — Free<small>The full story in your inbox every morning: the day's stories, fact-checks and voices</small></a>
   <a class="link" href="./find-help.html">Find Help Near You<small>Food pantries, shelter, diapers, help with bills, free legal aid — the official nationwide finders, plus the Albany-area list</small></a>
@@ -54,5 +70,6 @@
 
   <footer>Run by Lindon Matthew, LPN, Albany, NY.<br>Questions or tips: <a href="https://progressiveconversations-newsletter.beehiiv.com/">subscribe to The Morning Progressive</a>.</footer>
 </main>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
 </body>
 </html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>You're Offline — Progressive Conversations</title>
+<meta name="description" content="Progressive Conversations needs a connection to load the latest paper. Here's what to do while you're offline." />
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+<style>
+  :root{
+    --bg:#ffffff; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --navy:#051E47; --navy-deep:#03102A; --yellow:#F5E642; --yellow-ink:#051E47;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",system-ui,sans-serif;font-size:.82rem}
+  .topbar .wrap{padding-top:8px;padding-bottom:8px}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:28px 0 10px;border-bottom:3px solid var(--navy)}
+  .mast .name{font-family:"Archivo",system-ui,sans-serif;font-weight:900;font-size:1.9rem;letter-spacing:-.02em;color:var(--navy)}
+  .mast .tagline{font-family:"Archivo",system-ui,sans-serif;font-weight:800;color:var(--navy);margin:6px 0 0}
+  .mast .tagline span{border-bottom:3px solid var(--yellow)}
+  main{padding:34px 0 10px}
+  .kicker{font-family:"Archivo",system-ui,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--muted);margin:0 0 10px}
+  h1{font-size:2.3rem;color:var(--navy);margin-bottom:14px}
+  p{margin:0 0 16px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+  button,.btn{display:inline-block;font-family:"Archivo",system-ui,sans-serif;font-weight:800;font-size:1rem;
+    padding:12px 20px;border-radius:3px;border:2px solid var(--navy);cursor:pointer;text-decoration:none}
+  button{background:var(--yellow);color:var(--yellow-ink);border-color:var(--navy)}
+  .btn{background:#fff;color:var(--navy)}
+  .help{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;color:var(--ink2);font-size:.98rem}
+  .help strong{color:var(--navy)}
+  footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><strong>Progressive Conversations</strong> · The Morning Progressive, daily at 5 a.m. ET</div></div>
+<header class="mast"><div class="wrap">
+  <div class="name">Progressive Conversations</div>
+  <p class="tagline"><span>One stop shop for all things progressive.</span></p>
+</div></header>
+<main><div class="wrap">
+  <p class="kicker">No connection</p>
+  <h1>You're offline.</h1>
+  <p>The paper lives on the web, so we can't pull today's edition without a connection. Check your signal or Wi-Fi, then try again — the latest stories, fact-checks, and Deep Dives will be right here.</p>
+  <p>Pages you've already read on this device may still open from the menu in your browser history.</p>
+  <div class="actions">
+    <button type="button" onclick="window.location.reload()">Try again</button>
+    <a class="btn" href="/">Go to the homepage</a>
+  </div>
+  <div class="help">
+    <p><strong>Need help right now?</strong> If you or someone with you is in crisis, call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline, free, 24/7). For food, shelter, and local assistance, dial <strong>2-1-1</strong>. When you're back online, our <a href="/find-help.html">Find Help</a> page has the full nationwide directory.</p>
+  </div>
+</div></main>
+<footer><div class="wrap">Progressive Conversations · Run by Lindon Matthew, LPN, Albany, NY.</div></footer>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>

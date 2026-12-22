@@ -37,6 +37,10 @@
   footer { margin-top: 34px; color: #8ba0bd; font-size: 13px; line-height: 1.5; }
   footer a { color: #F5E642; }
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
 </head>
 <body>
 <main>
@@ -134,5 +138,6 @@
     });
   });
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
 </body>
 </html>

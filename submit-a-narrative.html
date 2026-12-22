@@ -82,6 +82,10 @@
   .btn{display:inline-block;font-family:"Archivo",sans-serif;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:4px}
   .btn.primary{background:var(--yellow);color:var(--yellow-ink)}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
@@ -199,5 +203,6 @@
     });
   });
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
 </body>
 </html>
