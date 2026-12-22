@@ -232,6 +232,69 @@
   .comic-strip{margin:18px 0}
   .comic-strip img{width:100%;border:1px solid var(--line);border-radius:var(--radius)}
   .comic-strip figcaption{font-family:"Archivo",sans-serif;font-size:.85rem;color:var(--muted);margin-top:6px}
+
+  /* ===== 2026-12-22 redesign — CNN structure, NPR cleanliness =====
+     PC identity only: navy #051E47 / yellow #F5E642 / white. Thin rules
+     instead of boxes and shadows; text-forward; section fronts ruled in
+     navy. Appended overrides — the base rules above are untouched, and
+     every class/id the daily homepage refresh relies on is unchanged. */
+  :root{
+    --navy:#051E47; --navy-deep:#03102A; --yellow:#F5E642; --yellow-ink:#051E47;
+    --gold:#051E47; --line:#D9DEE7; --bg2:#F7F8FA; --shadow:none; --radius:3px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --navy:#A9C2EC; --gold:#A9C2EC; --navy-deep:#03102A; --yellow:#F5E642;
+      --yellow-ink:#051E47; --line:#2A3850; --bg2:#121C2E; --shadow:none;
+    }
+    .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  }
+  .kicker{color:var(--navy)}
+  header.mast{padding:26px 0 14px}
+  nav.main{border-top:3px solid var(--navy)}
+  nav.main a{border-radius:0}
+  .btn{border-color:var(--navy);color:var(--navy);border-radius:0}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:#051E47}
+  /* Front page: dominant lead + ruled latest rail */
+  .front{padding:28px 0 8px}
+  .front-grid{gap:34px}
+  .lead h1{font-size:clamp(2.05rem,5vw,3.35rem)}
+  .lead figure{border-radius:0;box-shadow:none}
+  .lead figcaption{border-top:1px solid var(--line);padding-top:7px}
+  .rail{background:transparent;border:0;border-top:3px solid var(--navy);border-radius:0;padding:2px 0 0}
+  /* Section fronts */
+  section{padding:34px 0}
+  .sec-head{border-top:3px solid var(--navy);padding-top:16px;margin-bottom:10px}
+  .sec-head h2{color:var(--navy)}
+  /* Story cards: no boxes — image, headline, hairline */
+  .cards{gap:26px}
+  @media(min-width:1025px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:transparent;border:0;border-radius:0;overflow:visible}
+  .card img{border-radius:0}
+  .card .body{padding:13px 0 16px}
+  .card .fact{border-top:1px solid var(--line)}
+  .filters button{border-radius:0}
+  /* Paper band + edition list as ruled rows */
+  .paper{background:var(--bg)}
+  .paper img{border-radius:0}
+  .editions a{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0}
+  /* Deep dives, checks, series, follow lists: ruled rows, no boxes */
+  .dive{background:transparent;border:0;border-top:3px solid var(--navy);border-radius:0;padding:15px 0 0}
+  .checks{border:0;border-radius:0;overflow:visible}
+  .checks li{background:transparent;padding:16px 0}
+  .series{border:0;border-radius:0;overflow:visible}
+  .series li{background:transparent;padding:13px 0}
+  .follow-list{border:0;border-radius:0;overflow:visible}
+  .follow-list li{background:transparent;padding:13px 0}
+  .cal{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0}
+  .panel{border-radius:0}
+  .share-row{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}
+  .share-btn{border-radius:0}
+  .principles div{border-radius:0}
+  .subbox{border-radius:0;box-shadow:none}
+  .verdict-badge{border-radius:2px}
+  footer{border-top:3px solid var(--navy)}
+  footer.site{border-top:3px solid var(--navy)}
 </style>
 </head>
 <body>
