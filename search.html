@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Search — Progressive Conversations</title>
+<meta name="description" content="Search every Progressive Conversations story, fact-check, Morning Progressive edition, tracked narrative, movement entry, directory listing, and help resource." />
+<link rel="canonical" href="https://progressiveconversations.com/search.html" />
+<meta property="og:title" content="Search — Progressive Conversations" />
+<meta property="og:description" content="Search every Progressive Conversations story, fact-check, Morning Progressive edition, tracked narrative, movement entry, directory listing, and help resource." />
+<meta property="og:url" content="https://progressiveconversations.com/search.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Search — Progressive Conversations" />
+<meta name="twitter:description" content="Search every Progressive Conversations story, fact-check, Morning Progressive edition, tracked narrative, movement entry, directory listing, and help resource." />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900;font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.06rem;margin:10px 0 0}
+  .mast .tagline span{background:var(--yellow);color:#051E47;font-weight:700;padding:1px 7px}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+  main.page{max-width:860px;margin:0 auto;padding:28px 20px 8px}
+  main.page h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  main.page .dek{font-size:1.15rem;color:var(--ink2);margin-top:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.95rem;text-decoration:none;padding:10px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:#051E47}
+  .subbox{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);padding:16px 18px;margin:20px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.05rem;margin:0}
+  .subbox-p{color:var(--ink2);font-size:.98rem;margin:.4em 0 .8em}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  footer.site p{color:var(--ink2)}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+  /* Search + directory components */
+  .searchbox{border:1.5px solid var(--ink);border-radius:var(--radius);padding:20px;background:var(--card);margin:22px 0 6px}
+  .searchbox label{font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;display:block;margin-bottom:8px}
+  .searchrow{display:flex;gap:10px}
+  .searchrow input{flex:1;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);min-width:0}
+  .searchrow input:focus{outline:2px solid var(--yellow);border-color:var(--navy)}
+  @media(max-width:560px){.searchrow{flex-direction:column}}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+  .chip-btn{font-family:'Archivo',sans-serif;font-weight:700;font-size:.88rem;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+  .chip-btn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .count-line{font-family:"Archivo",sans-serif;font-size:.85rem;color:var(--muted);margin:10px 0 4px}
+  .result-group{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.02rem;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:26px 0 2px;border-top:3px solid var(--navy);padding-top:12px}
+  .sr-item{border-top:1px solid var(--line);padding:13px 0}
+  .sr-item:first-of-type{border-top:0}
+  .sr-meta{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:var(--gold);margin-bottom:2px}
+  .sr-item h3{font-size:1.12rem;font-weight:800}
+  .sr-item h3 a{text-decoration:none}
+  .sr-item h3 a:hover{text-decoration:underline}
+  .sr-item p{font-size:.97rem;color:var(--ink2);margin:.3em 0}
+  .sr-site{font-family:"Archivo",sans-serif;font-size:.85rem}
+  .verdict-badge{display:inline-block;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.74rem;padding:3px 9px;border-radius:3px;white-space:nowrap;margin-left:8px;vertical-align:2px}
+  .v-false{background:var(--false);color:#fff}
+  .v-true{background:var(--true);color:#fff}
+  .v-mixed{background:var(--yellow);color:#051E47}
+  .sr-none{color:var(--muted);font-size:1rem;padding:12px 0 2px}
+  .dir-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+  @media(max-width:700px){.dir-grid{grid-template-columns:1fr}}
+  .dir-card{border-top:1px solid var(--line);padding:15px 0 17px}
+  .dir-card h3{font-size:1.15rem;font-weight:800}
+  .dir-tag{display:inline-block;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem;color:var(--navy);border:1.5px solid var(--navy);border-radius:3px;padding:2px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+  .dir-card p{font-size:.98rem;color:var(--ink2);margin:.4em 0 .55em}
+  .dir-card .site{font-family:"Archivo",sans-serif;font-weight:700;font-size:.9rem}
+  /* ===== 2026-12-22 redesign — CNN structure, NPR cleanliness =====
+     PC identity only: navy #051E47 / yellow #F5E642 / white. */
+  :root{
+    --navy:#051E47; --navy-deep:#03102A; --yellow:#F5E642; --yellow-ink:#051E47;
+    --gold:#051E47; --line:#D9DEE7; --bg2:#F7F8FA; --shadow:none; --radius:3px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --navy:#A9C2EC; --gold:#051E47; --navy-deep:#03102A; --yellow:#F5E642;
+      --yellow-ink:#051E47; --line:#2A3850; --bg2:#121C2E; --shadow:none;
+    }
+    .dir-tag{color:var(--navy);border-color:var(--navy)}
+    .chip-btn[aria-pressed="true"]{background:var(--navy);color:#03102A}
+  }
+  .kicker{color:var(--navy)}
+  header.mast{padding:26px 0 14px}
+  nav.main{border-top:3px solid var(--navy)}
+  nav.main a{border-radius:0}
+  .btn{border-color:var(--navy);color:var(--navy);border-radius:0}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:#051E47}
+  .searchbox{border-radius:0}
+  .subbox{border-radius:0;box-shadow:none}
+  .verdict-badge{border-radius:2px}
+  footer.site{border-top:3px solid var(--navy)}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 23, 2026 · New York State</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap">
+  <div>
+    <div class="kicker">Independent political commentary</div>
+    <div class="name">Progressive <span>Conversations</span></div>
+  </div>
+  <p class="tagline"><span>One stop shop for all things progressive.</span></p>
+  <p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+  <p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok <strong>@progressiveconversations</strong></p>
+</div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a><a href="https://progressiveconversations.com/search.html">Search</a>
+  <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+
+<main class="page">
+<p><a href="https://progressiveconversations.com/">&larr; Back to progressiveconversations.com</a></p>
+<div class="kicker">Search</div>
+<h1>Search Progressive Conversations</h1>
+<p class="dek">Every story, fact-check, edition of The Morning Progressive, tracked narrative, movement entry, directory listing, and help resource on this site — one box. Fact-check results carry their verdict.</p>
+<div class="searchbox">
+  <form id="searchform" role="search">
+    <label for="q">What are you looking for?</label>
+    <div class="searchrow">
+      <input id="q" name="q" type="search" placeholder="Try “Medicaid”, “Somalia”, “Mamdani”, “vaccine”…" autocomplete="off" />
+      <button class="btn primary" type="submit">Search</button>
+    </div>
+  </form>
+  <div class="chips" id="chips" aria-label="Filter by type"></div>
+  <p class="count-line" id="count">Loading the index…</p>
+  <div id="results" aria-live="polite"></div>
+</div>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+<p>Looking for a group, a union, or help near you instead? Try <a href="directory.html">The Movement Directory</a> — the allied organizations and resources we track, in one searchable list. Heard a claim or a storyline going around? Check <a href="claims-checked.html">Claims, Checked</a> and the <a href="narrative-scoreboard.html#lookup">Narrative Scoreboard lookup</a>.</p>
+</main>
+<script>
+(function(){
+  var q=document.getElementById('q'), box=document.getElementById('results'),
+      count=document.getElementById('count'), chips=document.getElementById('chips'),
+      INDEX=[], typeFilter='all', TYPES=['Fact-check','Story','Claim','Narrative','Directory','Movement','Resource','Edition','Topic','Series','Page'],
+      PLURAL={'Fact-check':'Fact-checks','Story':'Stories','Claim':'Claims','Narrative':'Narratives','Directory':'Directory','Movement':'Movement','Resource':'Resources','Edition':'Editions','Topic':'Topics','Series':'Series','Page':'Pages'};
+  function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function norm(s){return String(s||'').toLowerCase();}
+  function vclass(v){
+    var t=norm(v);
+    if(/(^|\b)(false|no evidence|unproven|fabricated|invented|manufactured)/.test(t)) return 'v-false';
+    if(/half true/.test(t)) return 'v-mixed';
+    if(/(true|real)/.test(t) && !/(misleading|mixed|bent)/.test(t)) return 'v-true';
+    return 'v-mixed';
+  }
+  function score(r, tokens, phrase){
+    var title=norm(r.t), keys=norm(r.k), desc=norm(r.d), hay=title+' '+keys+' '+desc, s=0;
+    for(var i=0;i<tokens.length;i++){
+      var tok=tokens[i];
+      if(hay.indexOf(tok)===-1) return -1;
+      if(title.indexOf(tok)!==-1) s+=10;
+      if(keys.indexOf(tok)!==-1) s+=4;
+      if(desc.indexOf(tok)!==-1) s+=2;
+    }
+    if(phrase && title.indexOf(phrase)!==-1) s+=25;
+    if(phrase && keys.indexOf(phrase)!==-1) s+=8;
+    return s;
+  }
+  function render(){
+    var term=q.value.trim(), tokens=term.toLowerCase().split(/\s+/).filter(Boolean),
+        phrase=tokens.join(' ');
+    if(!tokens.length){
+      count.textContent='Type above to search '+INDEX.length+' stories, fact-checks, editions, narratives, directory entries and resources.';
+      box.innerHTML='';
+      return;
+    }
+    var hits=[];
+    for(var i=0;i<INDEX.length;i++){
+      var r=INDEX[i];
+      if(typeFilter!=='all' && r.y!==typeFilter) continue;
+      var s=score(r,tokens,phrase);
+      if(s>=0) hits.push({r:r,s:s});
+    }
+    hits.sort(function(a,b){
+      var ta=TYPES.indexOf(a.r.y), tb=TYPES.indexOf(b.r.y);
+      if(ta!==tb) return ta-tb;
+      return b.s-a.s;
+    });
+    if(!hits.length){
+      count.textContent='0 results for “'+term+'”';
+      box.innerHTML='<p class="sr-none">Nothing on the site matches that yet. Try a name, a topic, or a shorter phrase — or <a href="submit-a-fact-check.html">submit it as a fact-check</a> and we’ll take it from there.</p>';
+      return;
+    }
+    count.textContent=hits.length+(hits.length===1?' result':' results')+' for “'+term+'”';
+    var html='', lastType=null;
+    for(var j=0;j<hits.length;j++){
+      var rec=hits[j].r;
+      if(rec.y!==lastType){ html+='<h2 class="result-group">'+esc(PLURAL[rec.y]||rec.y)+'</h2>'; lastType=rec.y; }
+      html+='<div class="sr-item"><div class="sr-meta">'+esc(rec.y)+(rec.v?'':'')+'</div><h3><a href="'+esc(rec.u)+'">'+esc(rec.t)+'</a>';
+      if(rec.v) html+='<span class="verdict-badge '+vclass(rec.v)+'">'+esc(rec.v)+'</span>';
+      html+='</h3>';
+      if(rec.d) html+='<p>'+esc(rec.d)+'</p>';
+      if(rec.s) html+='<p class="sr-site">Visit: <a href="'+esc(rec.s)+'" target="_blank" rel="noopener">'+esc(rec.s.replace(/^https?:\/\//,'').replace(/\/$/,''))+' ↗</a></p>';
+      html+='</div>';
+    }
+    box.innerHTML=html;
+  }
+  function buildChips(){
+    var present={}, html='<button class="chip-btn" type="button" data-type="all" aria-pressed="true">Everything</button>';
+    for(var i=0;i<INDEX.length;i++) present[INDEX[i].y]=1;
+    for(var j=0;j<TYPES.length;j++){
+      if(present[TYPES[j]]) html+='<button class="chip-btn" type="button" data-type="'+TYPES[j]+'" aria-pressed="false">'+(PLURAL[TYPES[j]]||TYPES[j])+'</button>';
+    }
+    chips.innerHTML=html;
+    chips.addEventListener('click',function(e){
+      var b=e.target.closest('.chip-btn'); if(!b) return;
+      typeFilter=b.getAttribute('data-type');
+      var all=chips.querySelectorAll('.chip-btn');
+      for(var k=0;k<all.length;k++) all[k].setAttribute('aria-pressed', all[k]===b?'true':'false');
+      render();
+    });
+  }
+  q.addEventListener('input',render);
+  document.getElementById('searchform').addEventListener('submit',function(e){e.preventDefault();render();});
+  fetch('search-index.json').then(function(r){return r.json();}).then(function(data){
+    INDEX=data.records||[];
+    buildChips();
+    var params=new URLSearchParams(location.search), start=params.get('q')||'';
+    if(start){ q.value=start; }
+    render();
+  }).catch(function(){
+    count.textContent='The search index could not be loaded. Browse the site from the menu above, or try again in a moment.';
+  });
+})();
+</script>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 23, 2026. The search index is regenerated from the site itself — see the note on this page’s source.</p>
+</div></footer>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
