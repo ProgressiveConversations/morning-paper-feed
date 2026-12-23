@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Your Rights at a Protest — Know Your Rights — Progressive Conversations</title>
+<meta name="description" content="Where you can protest, when you need a permit, filming the police, what a dispersal order must include, arrest basics — plus de-escalation, from ACLU guidance and established peacekeeper training." />
+<link rel="canonical" href="https://progressiveconversations.com/rights-protest.html" />
+<meta property="og:title" content="Your Rights at a Protest" />
+<meta property="og:description" content="Permits, filming police, dispersal orders, and how de-escalation actually works — plain language, checked against the ACLU and the NLG." />
+<meta property="og:url" content="https://progressiveconversations.com/rights-protest.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Your Rights at a Protest" />
+<meta name="twitter:description" content="Permits, filming police, dispersal orders, and how de-escalation actually works — plain language, checked against the ACLU and the NLG." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.15rem;font-weight:700;color:var(--ink);margin:10px 0 0}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:6px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .verdictbox.mixed{border-color:var(--gold)}
+  .verdictbox.mixed .vt{color:var(--gold)}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  /* Directory entries */
+  .story h2.sec{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin:34px 0 4px}
+  .story p.secintro{color:var(--ink2);margin-top:8px}
+  .entry{border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:16px}
+  .entry h3{font-size:1.18rem;font-weight:800;margin:0 0 6px}
+  .entry p{margin:6px 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry p strong{color:var(--ink)}
+  .entry .btn{margin-top:10px}
+  .entry .phone{font-family:"Archivo",sans-serif;font-weight:800;color:var(--ink)}
+  .startbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0;color:#fff}
+  .startbox .sb-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.45rem;line-height:1.15;margin:0 0 8px;color:#fff}
+  .startbox p{color:#d7e1f0;margin:0 0 10px;font-size:1.05rem;line-height:1.55}
+  .startbox .big{font-family:"Archivo",sans-serif;font-weight:900;font-size:2rem;color:var(--yellow);letter-spacing:.01em}
+  .startbox a{color:var(--yellow)}
+  .crisisbox{border:1.5px solid var(--false);border-radius:6px;padding:16px 20px;margin-top:22px;background:var(--bg2)}
+  .crisisbox .ct{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .crisisbox ul{margin:10px 0 2px;padding-left:20px}
+  .crisisbox li{margin:6px 0;color:var(--ink2)}
+  .crisisbox li strong{color:var(--ink)}
+  .localbox{border:2px solid var(--navy);border-radius:var(--radius);background:var(--bg2);padding:20px 22px;margin-top:18px}
+  @media (prefers-color-scheme: dark){.localbox{border-color:var(--navy)}}
+  .localbox h3{font-size:1.25rem;font-weight:900;margin:0 0 4px}
+  .localbox .stamp{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin:0 0 6px}
+  .localbox .entry{background:var(--card)}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+<style>
+  .story ul.blist{margin:10px 0 6px;padding-left:22px}
+  .story ul.blist li{margin:7px 0;color:var(--ink2)}
+  .story ul.blist li strong{color:var(--ink)}
+  .story ol.blist{margin:10px 0 6px;padding-left:22px}
+  .story ol.blist li{margin:7px 0;color:var(--ink2)}
+  .story ol.blist li strong{color:var(--ink)}
+  .legalbox{border:1.5px solid var(--navy);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .legalbox p{margin:0;color:var(--ink2)}
+  .legalbox p strong{color:var(--ink)}
+  .story p.srcs{font-size:.95rem;color:var(--ink2)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 23, 2026 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline">One stop shop for all things progressive.</p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="./#latest">Latest</a><a href="stories/">Stories</a><a href="./#morning-paper">The Morning Progressive</a><a href="./#deep-dives">Deep Dives</a><a href="./#fact-checks">Fact-checks</a><a href="./#quotes">Quotes &amp; video</a><a href="./#podcast">Podcast</a><a href="./#about">About</a><a href="./#follow">Follow</a>
+  <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
+  <a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/search.html">Search</a><a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="know-your-rights.html">← Back to Know Your Rights</a></p>
+<div class="kicker">Know Your Rights · Protest</div>
+<h1>Your Rights at a Protest</h1>
+<p class="dek">The First Amendment protects your right to assemble and speak out. Police can put narrow limits on how a protest happens — but not on what it says. Here’s where you’re strongest, what a permit actually covers, what an order to disperse has to include, and how to handle the moment if police stop you. Plus: how de-escalation works, from the people trained to do it.</p>
+
+<div class="legalbox">
+  <p><strong>General information, not legal advice — for your situation, talk to a lawyer or your local legal aid office.</strong> Find free legal help through <a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org</a>. Sources for everything below are listed at the bottom of this page.</p>
+</div>
+
+<h2 class="sec">Where your rights are strongest</h2>
+<ul class="blist">
+  <li><strong>Streets, sidewalks, and parks</strong> — the “traditional public forums” — are where your free-speech rights are strongest. You can likely also speak out on other public property, like plazas in front of government buildings, as long as you’re not blocking access or interfering with what the property is for.</li>
+  <li><strong>Private property is the owner’s call.</strong> Owners set the rules for speech on their property; the government can’t restrict speech on your own property, or on private property with the owner’s consent.</li>
+  <li><strong>Counterprotesters have rights too.</strong> Police must treat protesters and counterprotesters equally. Police can keep opposing groups apart, but they should keep them within sight and sound of each other.</li>
+</ul>
+
+<h2 class="sec">Do you need a permit?</h2>
+<ul class="blist">
+  <li><strong>Not to march on streets or sidewalks,</strong> as long as marchers don’t obstruct car or pedestrian traffic. Without a permit, officers can ask you to move to the side to let others pass or for safety.</li>
+  <li><strong>Permits may be required</strong> for a march or parade that needs traffic blocked or streets closed, a large rally using sound-amplifying equipment, or a rally over a certain size in most parks and plazas.</li>
+  <li><strong>A permit can’t be denied because the event is controversial</strong> or the views unpopular. If a permit has a fee, the rules should allow a waiver for people who can’t afford it.</li>
+  <li><strong>Breaking news changes the math:</strong> police can’t use advance-application procedures to stop a protest responding to breaking news. And route or sound restrictions that aren’t needed for traffic or safety — or that seriously interfere with reaching your audience — can violate the First Amendment.</li>
+</ul>
+
+<h2 class="sec">Filming and photographing the police</h2>
+<ul class="blist">
+  <li><strong>When you’re lawfully in any public space, you have the right to photograph anything in plain view</strong> — including federal buildings and the police. On private property, the owner can set photography rules.</li>
+  <li><strong>Police may not confiscate or demand to view your photos or video without a warrant</strong> if you’re not under arrest. If you are arrested, they may take your phone — but they still need a warrant to search what’s on it.</li>
+  <li><strong>The government may never delete your photographs or videos. Under any circumstances.</strong></li>
+  <li><strong>One wrinkle:</strong> video is fully protected as a visual record, but the <em>audio</em> portion can run into state wiretapping laws, which vary. If you’re stopped for filming, stay calm, don’t physically resist, ask if you’re free to leave — and if you’re detained, ask what crime you’re suspected of and say that photographing is a First Amendment right, not reasonable suspicion of one.</li>
+</ul>
+
+<h2 class="sec">If police order the crowd to disperse</h2>
+<ul class="blist">
+  <li><strong>Shutting down a protest is supposed to be law enforcement’s last resort.</strong> Police may not break up a gathering unless there is a clear and present danger of riot, disorder, interference with traffic, or another immediate threat to public safety.</li>
+  <li><strong>A lawful dispersal order comes with pieces you can check:</strong> a reasonable opportunity to comply, enough time to leave, a clear and unobstructed exit path, and clear, detailed notice — how much time you have, what happens if you stay, and which way to go — before anyone can be arrested for failing to disperse.</li>
+  <li><strong>If you hear the order, use the exit.</strong> You can document and challenge an unlawful order later; the street is not where that argument gets won.</li>
+</ul>
+
+<h2 class="sec">If you’re stopped or arrested</h2>
+<ul class="blist">
+  <li><strong>Stay calm, keep your hands visible,</strong> and don’t argue, resist, or obstruct — even if you believe your rights are being violated.</li>
+  <li><strong>Ask: “Am I free to leave?”</strong> If the officer says yes, walk away calmly.</li>
+  <li><strong>If you’re under arrest, you have the right to ask why.</strong> Then say you wish to remain silent and ask for a lawyer immediately. Don’t say anything or sign anything without one.</li>
+  <li><strong>You have the right to make a local phone call.</strong> If you’re calling your lawyer, police are not allowed to listen.</li>
+  <li><strong>You never have to consent to a search</strong> of yourself or your belongings — and consenting can hurt you later in court. Police may pat down your clothing if they suspect a weapon, and may search you after an arrest.</li>
+  <li><strong>If your rights were violated,</strong> write down everything as soon as you can — badge and patrol car numbers, the agency, witness contacts — photograph any injuries, and file a written complaint with the agency’s internal affairs division or civilian complaint board.</li>
+</ul>
+
+<h2 class="sec">De-escalation: cooling a moment down</h2>
+<p class="secintro">Most big actions have people whose whole job is this: marshals and peacekeepers. Their work is not policing the protest — it’s lowering the temperature so nobody gets hurt and the action can go on. This section follows established marshal and peacekeeper training used in the movement for years.</p>
+<ul class="blist">
+  <li><strong>Start with yourself.</strong> Don’t panic. A calm person is contagious; so is a panicked one. Slow down before you step in.</li>
+  <li><strong>Body language first.</strong> Keep a comfortable distance. Use non-threatening body language — hands open and visible, around waist level, one foot back rather than squaring up chest-to-chest.</li>
+  <li><strong>Listen more than you talk.</strong> Active listening: nod, and mirror back what the person is saying — “I can tell you’re frustrated.” Let them vent. Express concern, and say it more than one way.</li>
+  <li><strong>Create distance instead of winning arguments.</strong> A standard move is to keep the march moving past a counter-protester rather than stopping to engage. Distance de-escalates; debate usually doesn’t.</li>
+  <li><strong>Talk to the aggressor directly.</strong> Name the behavior, calmly and out loud — that you won’t let anyone get hurt, that people are recording. Keep it about safety, not about who’s right.</li>
+  <li><strong>Know what the role is — and isn’t.</strong> De-escalation teams hold a buffer between protesters and counter-protesters or police, pace the front of the march, watch the perimeter, pass information along, and keep the group together. They don’t do the police’s job, and they don’t police other protesters.</li>
+</ul>
+<h3 style="margin-top:22px">When to step away</h3>
+<ul class="blist">
+  <li><strong>De-escalation has limits, and using them is part of the job.</strong> If a situation turns physical, or words stop working, step back, put distance between people, and get help. Nobody is required to stay in a dangerous spot — yours included.</li>
+  <li><strong>Find the legal observers.</strong> National Lawyers Guild legal observers — the people in the neon green hats — attend actions to watch and document police conduct: arrests, use of force, denials of access. Their notes, photos, and video exist for criminal and civil cases later, and their presence alone can deter violations. They work alongside the action’s jail-support and legal hotline teams.</li>
+  <li><strong>Know the difference:</strong> legal observers do <em>not</em> give legal or tactical advice on the ground, negotiate with police, or act as marshals or security — observing is the whole job, and it’s what keeps their documentation credible. Route legal questions to the action’s legal hotline, safety problems to the marshals, and injuries to the medics. If someone is in immediate danger, call <strong>911</strong>.</li>
+  <li><strong>Before the action:</strong> organizers can request legal observers from the local National Lawyers Guild chapter in advance — ideally about a week ahead — and write the chapter’s jail-support number somewhere it won’t get lost. On your arm works.</li>
+</ul>
+
+<h2 class="sec">Sources</h2>
+<p class="srcs">ACLU, <a href="https://www.aclu.org/know-your-rights/protesters-rights" target="_blank" rel="noopener">Know Your Rights: Protesters’ Rights</a> · Caroline Murray, <a href="https://static1.squarespace.com/static/603e8ef9ab5053283c730d2e/t/60bbd69bd140b41e8db13961/1622922907666/Marshal+_+Peacekeeper+Training+Guide+2020.pdf" target="_blank" rel="noopener">Non-Violent Direct Action: Marshal &amp; Peacekeeper Training Guide</a> (Innovative Organizing, 2020) · National Lawyers Guild, <a href="https://michigannlg.org/legal-observer-program/" target="_blank" rel="noopener">Legal Observer Program</a> (NLG Detroit &amp; Michigan) and <a href="https://www.nlg-seattle.org/activist-resources/legal-observer" target="_blank" rel="noopener">Legal Observer</a> (NLG Seattle) · Free legal help: <a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org</a></p>
+
+<p class="body checked"><strong>General information, not legal advice — for your situation, talk to a lawyer or your local legal aid office.</strong> Last verified <strong>December 23, 2026</strong>, against the sources above.</p>
+
+<div class="share-row" role="group" aria-label="Share this page">
+  <span class="share-label">Share this page — somebody needs it:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Frights-protest.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Your%20Rights%20at%20a%20Protest%20%E2%80%94%20Know%20Your%20Rights&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Frights-protest.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Your%20Rights%20at%20a%20Protest%20https%3A%2F%2Fprogressiveconversations.com%2Frights-protest.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Your%20Rights%20at%20a%20Protest%20https%3A%2F%2Fprogressiveconversations.com%2Frights-protest.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Your%20Rights%20at%20a%20Protest&amp;body=Your%20Rights%20at%20a%20Protest%20https://progressiveconversations.com/rights-protest.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/rights-protest.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/rights-protest.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/rights-protest.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Your Rights at a Protest — Progressive Conversations" data-share-url="https://progressiveconversations.com/rights-protest.html">Share</button>
+</div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 23, 2026. Guides checked December 23, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>

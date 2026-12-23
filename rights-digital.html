@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Digital Security Basics for Organizers and Activists — Know Your Rights — Progressive Conversations</title>
+<meta name="description" content="Signal instead of texting, password managers, two-factor authentication done right, spotting phishing, what to do if an account is taken over, and your phone at a protest. Built on the Electronic Frontier Foundation’s Surveillance Self-Defense guides." />
+<link rel="canonical" href="https://progressiveconversations.com/rights-digital.html" />
+<meta property="og:title" content="Digital Security Basics for Organizers and Activists" />
+<meta property="og:description" content="Encrypted messaging, real passwords, two-factor that works, spotting phishes, and the one phone setting to change before an action. EFF-sourced." />
+<meta property="og:url" content="https://progressiveconversations.com/rights-digital.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Digital Security Basics for Organizers and Activists" />
+<meta name="twitter:description" content="Encrypted messaging, real passwords, two-factor that works, spotting phishes, and the one phone setting to change before an action. EFF-sourced." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.15rem;font-weight:700;color:var(--ink);margin:10px 0 0}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:6px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .verdictbox.mixed{border-color:var(--gold)}
+  .verdictbox.mixed .vt{color:var(--gold)}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  /* Directory entries */
+  .story h2.sec{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin:34px 0 4px}
+  .story p.secintro{color:var(--ink2);margin-top:8px}
+  .entry{border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:16px}
+  .entry h3{font-size:1.18rem;font-weight:800;margin:0 0 6px}
+  .entry p{margin:6px 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry p strong{color:var(--ink)}
+  .entry .btn{margin-top:10px}
+  .entry .phone{font-family:"Archivo",sans-serif;font-weight:800;color:var(--ink)}
+  .startbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0;color:#fff}
+  .startbox .sb-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.45rem;line-height:1.15;margin:0 0 8px;color:#fff}
+  .startbox p{color:#d7e1f0;margin:0 0 10px;font-size:1.05rem;line-height:1.55}
+  .startbox .big{font-family:"Archivo",sans-serif;font-weight:900;font-size:2rem;color:var(--yellow);letter-spacing:.01em}
+  .startbox a{color:var(--yellow)}
+  .crisisbox{border:1.5px solid var(--false);border-radius:6px;padding:16px 20px;margin-top:22px;background:var(--bg2)}
+  .crisisbox .ct{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .crisisbox ul{margin:10px 0 2px;padding-left:20px}
+  .crisisbox li{margin:6px 0;color:var(--ink2)}
+  .crisisbox li strong{color:var(--ink)}
+  .localbox{border:2px solid var(--navy);border-radius:var(--radius);background:var(--bg2);padding:20px 22px;margin-top:18px}
+  @media (prefers-color-scheme: dark){.localbox{border-color:var(--navy)}}
+  .localbox h3{font-size:1.25rem;font-weight:900;margin:0 0 4px}
+  .localbox .stamp{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin:0 0 6px}
+  .localbox .entry{background:var(--card)}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+<style>
+  .story ul.blist{margin:10px 0 6px;padding-left:22px}
+  .story ul.blist li{margin:7px 0;color:var(--ink2)}
+  .story ul.blist li strong{color:var(--ink)}
+  .story ol.blist{margin:10px 0 6px;padding-left:22px}
+  .story ol.blist li{margin:7px 0;color:var(--ink2)}
+  .story ol.blist li strong{color:var(--ink)}
+  .legalbox{border:1.5px solid var(--navy);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .legalbox p{margin:0;color:var(--ink2)}
+  .legalbox p strong{color:var(--ink)}
+  .story p.srcs{font-size:.95rem;color:var(--ink2)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 23, 2026 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline">One stop shop for all things progressive.</p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="./#latest">Latest</a><a href="stories/">Stories</a><a href="./#morning-paper">The Morning Progressive</a><a href="./#deep-dives">Deep Dives</a><a href="./#fact-checks">Fact-checks</a><a href="./#quotes">Quotes &amp; video</a><a href="./#podcast">Podcast</a><a href="./#about">About</a><a href="./#follow">Follow</a>
+  <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
+  <a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/search.html">Search</a><a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="know-your-rights.html">← Back to Know Your Rights</a></p>
+<div class="kicker">Know Your Rights · Digital Security</div>
+<h1>Digital Security Basics for Organizers and Activists</h1>
+<p class="dek">Organizing runs on phones and group chats now — which means your messages, your member lists, and your accounts are part of the work, and part of the risk. None of this takes an IT department. It’s a handful of settings and habits, drawn from the Electronic Frontier Foundation’s Surveillance Self-Defense guides, the standard reference in this space.</p>
+
+<div class="legalbox">
+  <p><strong>General information, not legal advice — for your situation, talk to a lawyer or your local legal aid office.</strong> Security depends on your own situation and risks; EFF’s guides, linked throughout, go deeper than we can here. Free legal help: <a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org</a>.</p>
+</div>
+
+<h2 class="sec">Message on Signal, not by text</h2>
+<ul class="blist">
+  <li><strong>Regular text messages (SMS) are not encrypted at all,</strong> and ordinary phone calls are not end-to-end encrypted — the phone company can read and record them. If a conversation matters, have it in person or on an end-to-end encrypted app.</li>
+  <li><strong>Signal is the default recommendation</strong> (EFF’s and ours): free, end-to-end encrypted for messages and voice and video calls, and built to keep almost nothing about you. Signal has certified to courts that the only data it holds on a user is the date the account was created and the last date it connected — no message content, no contact lists, no group members.</li>
+  <li><strong>Use the settings, not just the app:</strong> set <strong>disappearing messages</strong> for sensitive chats; turn on <strong>registration lock</strong> so your number can’t be re-registered on someone else’s phone without your PIN; use a <strong>Signal username</strong> so you can connect with people without handing out your phone number; and for genuinely sensitive contacts, <strong>verify safety numbers</strong> to confirm you’re talking to the right person.</li>
+  <li><strong>Know the limit:</strong> end-to-end encryption protects the <em>content</em> of a conversation — not the <em>metadata</em>: who talked to whom, and when. Metadata can be revealing all by itself, and it’s a reason to keep sensitive lists and plans out of any app you don’t control.</li>
+  <li><strong>Not all “encrypted” apps are equal:</strong> some popular services don’t offer end-to-end encryption by default, or only offer it when you deliberately turn it on. Check before you trust one with anything sensitive — EFF’s <a href="https://ssd.eff.org/module/communicating-others" target="_blank" rel="noopener">Communicating With Others</a> guide walks through the differences.</li>
+</ul>
+
+<h2 class="sec">Protect the list</h2>
+<p class="secintro">A member or attendee list is some of the most sensitive data an organizer holds — it’s other people’s safety, not just yours.</p>
+<ul class="blist">
+  <li><strong>Guard the accounts the list lives in.</strong> Whatever holds your lists — email, a spreadsheet, a group chat — gets the strongest password you have and two-factor authentication (next section). One weak organizer account can expose everybody on the list.</li>
+  <li><strong>Keep devices encrypted.</strong> Modern iPhones and Android phones encrypt their storage — protected by your passcode. That encryption is what stands between a lost or confiscated phone and everything on it, lists included.</li>
+  <li><strong>Collect less.</strong> The data you never gathered can’t be leaked, seized, or subpoenaed out of you. Before a sign-up sheet or form asks for a detail, ask whether the work actually needs it.</li>
+  <li><strong>Back up what you can’t afford to lose</strong> — a lost or confiscated phone shouldn’t take the organization’s records with it. EFF’s protest guide covers backup options, including end-to-end encrypted backup settings.</li>
+</ul>
+
+<h2 class="sec">Passwords and two-factor, done right</h2>
+<ul class="blist">
+  <li><strong>One unique password per account, remembered by a password manager.</strong> Reused passwords are how one site’s data breach becomes every account you own. A password manager creates and remembers a strong, random password for each site — you remember one good passphrase.</li>
+  <li><strong>Turn on two-factor authentication (2FA) everywhere it’s offered.</strong> Even if someone gets your password, they can’t get in without the second factor.</li>
+  <li><strong>The kind of 2FA matters.</strong> EFF’s ranking, strongest first: <strong>passkeys and security keys</strong> (effectively phishing-proof) → <strong>authenticator app codes</strong> → <strong>SMS text codes</strong>. Text codes are the weakest — they can be intercepted, and attackers can steal your number itself through “SIM swapping” by tricking your carrier. SMS still beats nothing, but wherever a site offers an authenticator app or a passkey, choose that instead.</li>
+  <li><strong>Start with email.</strong> Most services reset passwords through your inbox, so whoever owns your email can take everything else. Email gets 2FA first; then the accounts that back up your files; then social and messaging.</li>
+  <li><strong>Save your backup codes</strong> somewhere safe when a service offers them — they’re your way back in if you lose your phone.</li>
+</ul>
+
+<h2 class="sec">Spot the phish</h2>
+<ul class="blist">
+  <li><strong>Phishing is a fake message built to make you click, open, or log in</strong> — a link to a copycat login page, an attachment carrying malware, an urgent warning that something’s wrong with your account. It works over email, text, and chat apps, and targeted versions (“spearphishing”) use things the attacker already knows about you.</li>
+  <li><strong>Check the address bar before you type a password.</strong> Lookalike domains — one letter off, a letter swapped for a lookalike character — are the oldest trick in the book. A familiar logo on the page proves nothing; anybody can copy one.</li>
+  <li><strong>Let your password manager be the tripwire:</strong> it knows which site each password belongs to and won’t auto-fill on a fake. If it refuses to fill, stop and look at where you actually are. When in doubt, don’t click the link in the message — open the site yourself, the way you normally would.</li>
+  <li><strong>Verify through a different channel.</strong> An odd request from a friend, a bank, or “IT support”? Ask them somewhere else before you act. Real organizations do not email you asking for your password or asking you to disable security features — and an insistent, frightening tone is itself a tell.</li>
+  <li><strong>Keep your software updated.</strong> Phishing attachments often rely on known bugs; updates are how those holes get closed.</li>
+</ul>
+
+<h2 class="sec">If an account gets taken over</h2>
+<ol class="blist">
+  <li><strong>Act fast, from a device you trust.</strong> If you can still get in, change the password immediately — a strong, unique one, from your password manager.</li>
+  <li><strong>Sign out every other session</strong> and review the account’s logged-in devices; remove anything you don’t recognize. Check that the recovery email and phone number on the account are still yours.</li>
+  <li><strong>Turn on (or reset) two-factor authentication</strong> — authenticator app or passkey, not SMS — so the stolen password alone stops working.</li>
+  <li><strong>Warn your people through a different channel.</strong> An attacker holding your account can impersonate you to your whole list. Tell your group, from a separate app or in person, that the account was compromised and to ignore requests coming from it.</li>
+  <li><strong>Then widen the circle:</strong> any account that shared that password gets a new one (this is why the password manager matters), and if the account touched money or member data, tell the people affected. If crimes were committed in your name, a police report and a lawyer may matter — legal aid can advise.</li>
+</ol>
+
+<h2 class="sec">Your phone at an action</h2>
+<ul class="blist">
+  <li><strong>Use a strong passcode — and consider turning off face and fingerprint unlock before you go.</strong> EFF’s reasoning, stated carefully because the law here is genuinely unsettled: an officer can physically compel a finger or a face more easily than a memorized code, and under current U.S. law — which EFF notes is still in flux — a memorized passcode <em>generally</em> has stronger Fifth Amendment protection against compelled unlocking than biometrics do. Turning biometrics off is a setting, and EFF’s <a href="https://ssd.eff.org/module/attending-protest" target="_blank" rel="noopener">Attending a Protest</a> guide shows where it lives on iPhone and Android.</li>
+  <li><strong>Make the passcode a real one:</strong> EFF suggests 8–12 random characters you can remember and type. A strong passcode is what makes the phone’s encryption worth anything if the phone is confiscated, lost, or stolen.</li>
+  <li><strong>Back up before you go,</strong> run your software updates, and think about whether your everyday phone — with your whole digital life on it — is the device you want in your pocket. A cheap second phone with little personal data on it is a legitimate option; EFF covers the trade-offs.</li>
+  <li><strong>You can take photos and video from the lock screen</strong> without unlocking the phone on both iPhone and Android.</li>
+  <li><strong>Think before you post other people.</strong> Identifiable faces in protest photos can be used to track people down. Get consent when you can; when you can’t, obscure faces before posting.</li>
+  <li><strong>Remember the phone itself reports where it is</strong> through the cell towers it connects to. If your location is the sensitive fact, connectivity settings — or leaving the phone behind — are the honest tools. Our <a href="rights-protest.html">protest guide</a> covers the legal side of filming and police encounters.</li>
+</ul>
+
+<h2 class="sec">Sources</h2>
+<p class="srcs">Electronic Frontier Foundation, Surveillance Self-Defense: <a href="https://ssd.eff.org/" target="_blank" rel="noopener">Surveillance Self-Defense home</a> · <a href="https://ssd.eff.org/module/communicating-others" target="_blank" rel="noopener">Communicating With Others</a> · <a href="https://ssd.eff.org/module/how-to-use-signal" target="_blank" rel="noopener">How to: Use Signal</a> · <a href="https://ssd.eff.org/module/how-enable-two-factor-authentication" target="_blank" rel="noopener">How to: Enable Two-factor Authentication</a> · <a href="https://ssd.eff.org/module/how-avoid-phishing-attacks" target="_blank" rel="noopener">How to: Avoid Phishing Attacks</a> · <a href="https://ssd.eff.org/module/attending-protest" target="_blank" rel="noopener">Attending a Protest</a> · Free legal help: <a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org</a></p>
+
+<p class="body checked"><strong>General information, not legal advice — for your situation, talk to a lawyer or your local legal aid office.</strong> Last verified <strong>December 23, 2026</strong>, against the sources above. Apps and settings change with updates — EFF keeps its guides current, and they’re the ones to follow for step-by-step instructions.</p>
+
+<div class="share-row" role="group" aria-label="Share this page">
+  <span class="share-label">Share this page — somebody needs it:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Frights-digital.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Digital%20Security%20Basics%20for%20Organizers%20and%20Activists%20%E2%80%94%20Know%20Your%20Rights&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Frights-digital.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Digital%20Security%20Basics%20for%20Organizers%20and%20Activists%20https%3A%2F%2Fprogressiveconversations.com%2Frights-digital.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Digital%20Security%20Basics%20for%20Organizers%20and%20Activists%20https%3A%2F%2Fprogressiveconversations.com%2Frights-digital.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Digital%20Security%20Basics%20for%20Organizers%20and%20Activists&amp;body=Digital%20Security%20Basics%20for%20Organizers%20and%20Activists%20https://progressiveconversations.com/rights-digital.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/rights-digital.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/rights-digital.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/rights-digital.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Digital Security Basics for Organizers and Activists — Progressive Conversations" data-share-url="https://progressiveconversations.com/rights-digital.html">Share</button>
+</div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 23, 2026. Guides checked December 23, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
