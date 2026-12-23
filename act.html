@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Act — Deadlines, Votes, and Actions That Matter — Progressive Conversations</title>
+<meta name="description" content="The go-do-something page: open public comment deadlines, elections, gatherings, and fights that need people. Every date is verified against an official source before it's listed." />
+<link rel="canonical" href="https://progressiveconversations.com/act.html" />
+<meta property="og:title" content="Act — Deadlines, Votes, and Actions That Matter" />
+<meta property="og:description" content="Open comment deadlines, elections, gatherings, and fights that need people — every date verified against an official source before it's listed." />
+<meta property="og:url" content="https://progressiveconversations.com/act.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Act — Deadlines, Votes, and Actions That Matter" />
+<meta name="twitter:description" content="Open comment deadlines, elections, gatherings, and fights that need people — every date verified against an official source before it's listed." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.15rem;font-weight:700;color:var(--ink);margin:10px 0 0}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:6px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  /* Act calendar entries */
+  .story h2.sec{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin:34px 0 4px}
+  .story p.secintro{color:var(--ink2);margin-top:8px}
+  .entry{border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:16px}
+  .entry h3{font-size:1.18rem;font-weight:800;margin:0 0 6px}
+  .entry p{margin:6px 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry p strong{color:var(--ink)}
+  .entry .btn{margin-top:10px}
+  .entry .when{font-family:"Archivo",sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+  .cal{list-style:none;margin:6px 0 0;padding:0}
+  .cal li{padding:12px 0;border-top:1px solid var(--line)}
+  .cal li:first-child{border-top:none;padding-top:4px}
+  .cal .d{display:block;font-family:"Archivo",sans-serif;font-weight:800;color:var(--gold);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 2px}
+  .cal .w{font-weight:700;color:var(--ink)}
+  .cal p{margin:2px 0 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .cal a{font-weight:700}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 23, 2026 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline">One stop shop for all things progressive.</p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="./#latest">Latest</a><a href="stories/">Stories</a><a href="./#morning-paper">The Morning Progressive</a><a href="./#deep-dives">Deep Dives</a><a href="./#fact-checks">Fact-checks</a><a href="./#quotes">Quotes &amp; video</a><a href="./#podcast">Podcast</a><a href="./#about">About</a><a href="./#follow">Follow</a>
+  <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
+  <a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/search.html">Search</a><a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">Act · The Action Calendar</div>
+<h1>Act</h1>
+<p class="dek">Reading the news is step one. This page is step two: the comment deadlines you can still meet, the votes coming up, the gatherings worth showing up to, and the fights that need people — each with the link that takes you straight to the action.</p>
+<p class="body checked">Every item on this page is verified against an official source — the organizer, the agency, the elections office — before it's listed. If a date isn't fixed yet, it says so. Last updated <strong>Wednesday, December 23, 2026</strong>.</p>
+
+<h2 class="sec">Do this now</h2>
+<p class="secintro">Open windows — things you can act on today, before a deadline closes or a moment passes.</p>
+
+<div class="entry">
+  <p class="when">Comment deadline — Monday, February 22, 2027</p>
+  <h3>Tell HHS what you think of the child care rule</h3>
+  <p>The Department of Health and Human Services has proposed rewriting the Child Care and Development Fund — the federal money that helps working families pay for child care. The headline piece is a new, optional <strong>“parent-based child care”</strong> category: states could pay one married parent to stay home with their own child while a spouse works at least 35 hours a week. Single parents and unmarried households are left out, there's no new money in the fund, and the same rule adds a citizenship requirement and a 12-month eligibility cap. It's a proposal only — nothing is payable — and the public comment period is where that gets argued out. The rule's own text sets the deadline: <strong>February 22, 2027</strong> (most coverage says February 20; the document controls). Comments go through Regulations.gov, docket <strong>ACF-2026-0695</strong>.</p>
+  <a class="btn primary" href="https://www.regulations.gov/commenton/ACF-2026-0695-0001" target="_blank" rel="noopener">File a comment on Regulations.gov ↗</a>
+  <p>Read it first: <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf" target="_blank" rel="noopener">the proposed rule in the Federal Register</a> · <a href="https://www.regulations.gov/docket/ACF-2026-0695" target="_blank" rel="noopener">the full docket</a></p>
+</div>
+
+<div class="entry">
+  <p class="when">Proposals due — Friday, January 15, 2027</p>
+  <h3>Pitch a session at the campus-democracy conferences</h3>
+  <p>Two national gatherings of the campus civic-engagement world — AASCU's <strong>American Democracy Project Conference</strong> (June 5–6, 2027, Los Angeles) and Campus Compact's <strong>Compact27</strong> (June 7–9, 2027, Los Angeles) — are taking session proposals now, and both calls close <strong>January 15, 2027</strong>. If you run student voter engagement, civic learning, or community partnerships on a campus, this is the door in — and it closes three weeks from now.</p>
+  <a class="btn navy" href="https://aascu.org/events/2027-american-democracy-project-conference/" target="_blank" rel="noopener">American Democracy Project Conference ↗</a>
+  <p>And its partner meeting: <a href="https://compact.org/current-programs/annual-conference" target="_blank" rel="noopener">Campus Compact — Compact27</a></p>
+</div>
+
+<div class="entry">
+  <p class="when">Today — Wednesday, December 23 to Thursday, December 24, 2026</p>
+  <h3>Kaiser nurses: the return-to-work window is open now</h3>
+  <p>The two-day Kaiser Permanente strike by about 25,000 California nurses ended this morning, December 23. Kaiser has told its Northern California CNA nurses it will run a <strong>24-hour return-to-work transition — 7 a.m. Wednesday, December 23 to 7 a.m. Thursday, December 24, Pacific</strong>: if your shift starts in that window, don't report unless you're notified in advance; everyone else returns at their first full shift at or after 7 a.m. December 24. No settlement has been announced — see the contract fights under <strong>Ongoing</strong>, below.</p>
+  <p>Source: <a href="https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai" target="_blank" rel="noopener">National Nurses United, Dec 18, 2026</a>, and Kaiser Permanente's own transition notice to its Northern California CNA nurses.</p>
+</div>
+
+<h2 class="sec">Coming up</h2>
+<p class="secintro">The dated calendar — votes, deadlines, gatherings, and report days, in the order they land. Every date is checked against its official source; where a date depends on something that hasn't happened yet, it says so.</p>
+
+<div class="entry">
+  <ul class="cal">
+    <li><span class="d">Sunday, January 3, 2027</span><span class="w">The 120th Congress convenes.</span><p>The members elected in November — including Senator Abdul El-Sayed and Rep.-elect Richard Ojeda — are sworn in at noon, and the new Congress's first fights begin. <a href="https://www.everycrsreport.com/files/2026-11-16_IF11028_72bb266876a3e789cc901efa1f1cd6be26965e88.html" target="_blank" rel="noopener">Source: Congressional Research Service</a></p></li>
+    <li><span class="d">Tuesday, January 5, 2027 — 5:00 p.m.</span><span class="w">Wisconsin candidate filing deadline.</span><p>Last day for spring-election candidates — including for the open state Supreme Court seat — to file nomination papers with the Wisconsin Elections Commission. The field set this day decides whether a February primary is needed at all. <a href="https://www.co.portage.wi.gov/DocumentCenter/View/7648/Type-A-Notice_Spring-Election-2027---Portage-County" target="_blank" rel="noopener">Source: Wisconsin Elections Commission notice</a></p></li>
+    <li><span class="d">Wednesday, January 6, 2027</span><span class="w">New York State Senate opens its 2027 session.</span><p>Shelley Mayer, chosen unanimously by Senate Democrats on December 4 to succeed the late Andrea Stewart-Cousins, is formally voted in as majority leader — a new hand on the gavel for every state fight this year. <a href="https://www.lohud.com/story/news/2026/12/10/andrea-stewart-cousins-memorial-service-livestream-dec-10/93171641007/" target="_blank" rel="noopener">Source: lohud</a></p></li>
+    <li><span class="d">Expected window: January 2027 — not a fixed date</span><span class="w">Governor Hochul expected to call the District 35 special election.</span><p>Her proclamation will set the date for filling Andrea Stewart-Cousins' vacant Yonkers–Westchester Senate seat; the vote is expected to follow in February. Watch for the call — the date gets set when she issues it. <a href="https://www.lohud.com/story/news/2026/12/10/andrea-stewart-cousins-memorial-service-livestream-dec-10/93171641007/" target="_blank" rel="noopener">Source: lohud</a></p></li>
+    <li><span class="d">Saturday–Sunday, January 16–17, 2027</span><span class="w">Women's March “We Are the Mandate” nationwide weekend of action.</span><p>Ten years into the movement, Women's March holds local Women's Street Assemblies across the country — built to close with a first action and a next meeting date, turning turnout into standing local organization. The flagship assembly is in Austin, Texas on Sunday, January 17 (1:00–5:00 p.m. CST), gathering at the Texas State Capitol, with the exact location still to be announced. Verified local assemblies: Seneca Falls, New York — “Women~Forever Forward,” Saturday, January 16, 1:00–3:00 p.m. EST (city only; check the event page for the gathering point closer to the date). Ventura, California — “Ventura County Women's March 2027: The Road Ahead!,” Saturday, January 16, 10:00 a.m.–2:00 p.m. PST, Plaza Park. Louisville, Kentucky — “KY Feminist Assembly,” Sunday, January 17, 2:00–4:00 p.m. EST (address provided on RSVP). <a href="https://act.womensmarch.com/survey/Jan2027Pledge" target="_blank" rel="noopener">Source: Women's March</a> · <a href="https://act.womensmarch.com/signup/Austin2027/" target="_blank" rel="noopener">Austin flagship signup</a> · <a href="https://action.womensmarch.com/events/women-forever-forward" target="_blank" rel="noopener">Seneca Falls</a> · <a href="https://action.womensmarch.com/events/ventura-county-women-s-march-2027-the-road-ahead" target="_blank" rel="noopener">Ventura</a> · <a href="https://action.womensmarch.com/events/ky-feminist-assembly" target="_blank" rel="noopener">Louisville</a></p></li>
+    <li><span class="d">Sunday, January 31, 2027</span><span class="w">FEC year-end reports due.</span><p>Every federal committee reports its money through December 31, 2026 — the first full look at who funded the new cycle's committees. Habibi PAC's first report is already public: $133,112 raised in its first weeks, all from individual contributions. Look up the committees behind the candidates asking for your vote. <a href="https://www.fec.gov/updates/week-of-december-7-11-2026/" target="_blank" rel="noopener">Source: Federal Election Commission</a></p></li>
+    <li><span class="d">Tuesday, February 16, 2027 — only if needed</span><span class="w">Wisconsin spring primary.</span><p>Held only if three or more candidates file for the Supreme Court seat by January 5; so far Appeals Judge Pedro Colón is the only announced candidate, so there may be no primary at all. If it happens, the top two advance to April 6. <a href="https://www.co.portage.wi.gov/DocumentCenter/View/7648/Type-A-Notice_Spring-Election-2027---Portage-County" target="_blank" rel="noopener">Source: Wisconsin Elections Commission notice</a></p></li>
+    <li><span class="d">Saturday, February 20, 2027</span><span class="w">FEC monthly filers' first reports of 2027 due.</span><p>Committees that file monthly report on the 20th all year — the steady drumbeat that makes new PAC money visible in near-real time. <a href="https://www.fec.gov/help-candidates-and-committees/filing-pac-reports/nonconnected-committee-non-election-monthly-filers/" target="_blank" rel="noopener">Source: Federal Election Commission</a></p></li>
+    <li><span class="d">Tuesday, March 9, 2027</span><span class="w">Pennsylvania nomination petitions due.</span><p>The last day to circulate and file nomination petitions for the May 18 municipal primary — the deadline that decides which local candidates (school board, council, county offices) make the ballot at all. Thinking of running? This is the date that matters. <a href="https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf" target="_blank" rel="noopener">Source: PA Department of State</a></p></li>
+    <li><span class="d">Tuesday, April 6, 2027</span><span class="w">Wisconsin Supreme Court election.</span><p>An open seat and a ten-year term. Liberals already hold the court 5–2, guaranteed until at least 2030; a win by Appeals Judge Pedro Colón, currently the only announced candidate, would extend that to 6–1 — the kind of race that decides abortion, labor, and voting cases for a decade. Local offices are on the same ballot. <a href="https://www.co.portage.wi.gov/DocumentCenter/View/7648/Type-A-Notice_Spring-Election-2027---Portage-County" target="_blank" rel="noopener">Source: Wisconsin Elections Commission notice</a></p></li>
+    <li><span class="d">Tuesday, April 6, 2027</span><span class="w">Washington, D.C. special election — including the $25 wage vote.</span><p>D.C. voters fill the Ward 4 and at-large Council seats — and decide Initiative 87, the measure raising D.C.'s minimum wage to $25 by July 2029 and phasing out the tipped wage by July 2031. The Board of Elections certified it for this ballot on December 16, 2026, with 24,392 verified signatures against 22,471 required. <a href="https://dcboe.org/ballot-measures/current-measures" target="_blank" rel="noopener">Source: D.C. Board of Elections</a> · <a href="https://dcboe.org/news" target="_blank" rel="noopener">Election notices</a></p></li>
+    <li><span class="d">Thursday, April 15, 2027</span><span class="w">FEC April Quarterly reports due.</span><p>First-quarter 2027 fundraising becomes public — the first read on which of the new cycle's committees are actually raising and moving money. <a href="https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/year-end-report-notice-presidential-committees-2026/" target="_blank" rel="noopener">Source: FEC 2027 reporting schedule</a></p></li>
+    <li><span class="d">Tuesday, May 18, 2027</span><span class="w">Pennsylvania municipal primary.</span><p>School directors, borough and city councils, township and county offices across all 67 counties — the local bench the movement runs on is chosen in low-turnout primaries like this one. <a href="https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf" target="_blank" rel="noopener">Source: PA Department of State</a></p></li>
+    <li><span class="d">Saturday–Sunday, June 5–6, 2027</span><span class="w">American Democracy Project Conference — Los Angeles.</span><p>AASCU's campus-democracy convening: the faculty, staff, students, and community partners who run voter engagement and civic learning at public universities, meeting five months before the November 2027 elections. Session proposals are due January 15, 2027 — see <strong>Do this now</strong>, above. <a href="https://aascu.org/events/2027-american-democracy-project-conference/" target="_blank" rel="noopener">Source: AASCU</a></p></li>
+    <li><span class="d">Monday–Wednesday, June 7–9, 2027</span><span class="w">Compact27: Hope in Motion — Los Angeles.</span><p>Campus Compact's annual conference — the largest national gathering on higher education's civic and community engagement mission — at the InterContinental Downtown LA. Paired with the ADP conference just before it, a five-day Los Angeles run of the campus-democracy world. <a href="https://compact.org/current-programs/annual-conference" target="_blank" rel="noopener">Source: Campus Compact</a></p></li>
+    <li><span class="d">Tuesday, June 15, 2027</span><span class="w">Virginia primary, where parties hold one.</span><p>Every seat in the General Assembly is up this year — all 40 state Senate seats and all 100 House of Delegates seats — with the general election on November 2, 2027. Primaries are held where a party chooses that method and a race is contested. <a href="https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf" target="_blank" rel="noopener">Source: Virginia Department of Elections</a></p></li>
+    <li><span class="d">Thursday–Saturday, July 8–10, 2027</span><span class="w">Netroots Nation 2027 — Denver.</span><p>The progressive movement's largest annual gathering: three days of strategy, training, and organizing at the Colorado Convention Center. <a href="https://www.netrootsnation.org/faq/" target="_blank" rel="noopener">Source: Netroots Nation</a></p></li>
+  </ul>
+</div>
+
+<h2 class="sec">Ongoing</h2>
+<p class="secintro">No single date — fights already in motion that need sustained support, not just a day on the calendar.</p>
+
+<div class="entry">
+  <h3>Saint Francis Hospital nurses are taking their union to a vote</h3>
+  <p>About 1,000 registered nurses at Saint Francis Hospital in Hartford, Connecticut filed a petition with the National Labor Relations Board on <strong>December 22, 2026</strong> for a union election, in a joint Massachusetts Nurses Association / National Nurses United effort — a proposed unit of about 950 nurses. Management declined to recognize the union voluntarily, so the NLRB will set the election's date and logistics. When that date lands, it goes on the calendar above. <a href="https://www.prnewswire.com/news-releases/saint-francis-hospital-nurses-to-gain-powerful-voice-for-their-practice-and-patients-by-filing-for-union-election-to-join-mna-302973858.html" target="_blank" rel="noopener">Source: Massachusetts Nurses Association, Dec 22, 2026</a></p>
+</div>
+
+<div class="entry">
+  <h3>The California nurses' contract fights aren't settled</h3>
+  <p>Two strikes ended on December 23 — the two-day Kaiser Permanente walkout over contract language on artificial intelligence, and the one-day Sutter Health strike for patient-safety protections — with <strong>no settlement announced</strong> in either. The contracts are still open, and the fights continue at the bargaining table. <a href="https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai" target="_blank" rel="noopener">Source: National Nurses United</a></p>
+</div>
+
+<div class="entry">
+  <h3>Rochester hospital workers are still without a contract</h3>
+  <p>About 2,000 University of Rochester workers — 1199SEIU members at Strong Memorial Hospital and Golisano Children's Hospital, alongside SEIU Local 200United campus workers — struck for 24 hours on December 16–17, 2026 over wages, health insurance co-pays, and keeping the contract's anti-discrimination language. The strike ended without a new contract; the unions have been negotiating since August and have an unfair labor practice charge pending at the NLRB. <a href="https://www.1199seiu.org/unions-at-university-of-rochester-issue-10-day-notice-for-unfair-labor-practice-strike-starting-12-16-over-non-competitive-wages-higher-health-insurance-co-pays-and-efforts-to-remove-anti-discrimina/" target="_blank" rel="noopener">Source: 1199SEIU strike notice, Dec 8, 2026</a></p>
+</div>
+
+<p class="body checked">This page was checked on <strong>December 23, 2026</strong>. Dates move — strikes settle, elections get called, deadlines get extended. We re-check listings against their official sources and update this page; if an item here has changed, the source link above is the authority. Know an action we're missing? <a href="submit-an-issue.html">Tell us</a> and we'll verify it the same way we verify everything else. For the organizations behind these fights, see <a href="movement.html">The Movement, Building</a>.</p>
+
+<div class="share-row" role="group" aria-label="Share this page">
+  <span class="share-label">Share this page — somebody's waiting for a deadline:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Fact.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Act%20%E2%80%94%20deadlines%2C%20votes%2C%20and%20actions%20that%20matter&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Fact.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Act%20%E2%80%94%20deadlines%2C%20votes%2C%20and%20actions%20that%20matter%20https%3A%2F%2Fprogressiveconversations.com%2Fact.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Act%20%E2%80%94%20deadlines%2C%20votes%2C%20and%20actions%20that%20matter%20https%3A%2F%2Fprogressiveconversations.com%2Fact.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Act%20%E2%80%94%20Progressive%20Conversations&amp;body=Act%20%E2%80%94%20deadlines%2C%20votes%2C%20and%20actions%20that%20matter%20https://progressiveconversations.com/act.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/act.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/act.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/act.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Act — Progressive Conversations" data-share-url="https://progressiveconversations.com/act.html">Share</button>
+</div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 23, 2026. Listings checked December 23, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
