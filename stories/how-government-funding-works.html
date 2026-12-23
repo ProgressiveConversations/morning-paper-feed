@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>How Does the Government Actually Pay for Anything? — Progressive Conversations</title>
+<meta name="description" content="Where federal money comes from, why a program being law is not the same as it having money, who actually sends the payments, and how borrowing, the debt ceiling, continuing resolutions and shutdowns really work — the whole machine in plain English, with the fiscal 2025 numbers from CBO and the Treasury." />
+<link rel="canonical" href="https://progressiveconversations.com/stories/how-government-funding-works.html" />
+<meta property="og:title" content="How Does the Government Actually Pay for Anything?" />
+<meta property="og:description" content="Where federal money comes from, why a program being law is not the same as it having money, who actually sends the payments, and how borrowing, the debt ceiling, continuing resolutions and shutdowns really work — the whole machine in plain English, with the fiscal 2025 numbers from CBO and the Treasury." />
+<meta property="og:url" content="https://progressiveconversations.com/stories/how-government-funding-works.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How Does the Government Actually Pay for Anything?" />
+<meta name="twitter:description" content="Where federal money comes from, why a program being law is not the same as it having money, who actually sends the payments, and how borrowing, the debt ceiling, continuing resolutions and shutdowns really work — the whole machine in plain English, with the fiscal 2025 numbers from CBO and the Treasury." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .verdictbox .vsrc{font-size:.93rem;border-top:1px solid rgba(0,0,0,.14);padding-top:9px}
+  .verdictbox.mixed{border-color:var(--gold)}
+  .verdictbox.mixed .vt{color:var(--gold)}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 16, 2026 · New York City</span><span>The Morning Paper — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">Read the Fine Print · Explainer · Dec 22</div>
+<h1>How Does the Government Actually Pay for Anything?</h1>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+<div class="share-row"><span class="share-label">Share this story</span><button class="share-btn copy" type="button" data-copy="https://progressiveconversations.com/stories/how-government-funding-works.html">⧉ Copy link</button><a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fhow-government-funding-works.html" target="_blank" rel="noopener">Facebook</a><a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fhow-government-funding-works.html" target="_blank" rel="noopener">X</a><a class="share-btn" href="https://bsky.app/intent/compose?text=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fhow-government-funding-works.html" target="_blank" rel="noopener">Bluesky</a><button class="share-btn native" type="button">More…</button></div>
+
+<p>Somebody pays for all of it — the roads, the benefit checks, the soldiers, the national parks. But ask how the money actually moves and most of us hit a wall of jargon: authorizations, appropriations, budget authority, outlays. Underneath the vocabulary, the machine is simple. Money comes in. Congress argues about where it goes. Borrowing covers the rest. This is the whole machine, in plain English — where the money comes from, the two-step Congress has to take before a dollar can move, who actually sends the payments, and what happens when the money or the permission runs out.</p>
+<div class="verdictbox mixed"><span class="vt">The short answer: taxes come in, laws point them, borrowing covers the gap</span><p>The federal government is funded three ways: taxes that come in, laws that say what the money is for, and borrowing that covers the difference. A program existing in law is not the same as a program having money — Congress has to <em>authorize</em> a program and then separately <em>appropriate</em> money for it. Most spending never gets an annual vote at all: it runs on standing law, automatically. When spending beats revenue, the Treasury borrows the difference by auctioning IOUs to the public. And the whole system sits on one constitutional rule: no money leaves the Treasury without a law allowing it.</p><p class="vsrc"><strong>Primary sources:</strong> <a href="https://www.cbo.gov/system/files/2025-11/61307-MBR-FY25-final.pdf" target="_blank" rel="noopener">CBO — Monthly Budget Review: Summary for Fiscal Year 2025</a> · <a href="https://www.cbo.gov/system/files/2026-01/61916-budget-accuracy.pdf" target="_blank" rel="noopener">CBO — The Accuracy of CBO’s Budget Projections for Fiscal Year 2025</a> · <a href="https://home.treasury.gov/system/files/266/13.-BFS-FY-2027-CJ.pdf" target="_blank" rel="noopener">Treasury, Bureau of the Fiscal Service — FY 2027 Congressional Budget Justification</a> · <a href="https://fiscal.treasury.gov/financing" target="_blank" rel="noopener">Bureau of the Fiscal Service — Financing (auctions)</a> · <a href="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny" target="_blank" rel="noopener">Treasury Fiscal Data — Debt to the Penny</a></p></div>
+<h2>Where the money comes from</h2>
+<p>Almost every dollar starts as a tax. In fiscal year 2025 — the government’s year that ended September 30, 2025 — Washington took in about $5.24 trillion. The breakdown, from the Treasury’s own books as tallied by the <a href="https://www.cbo.gov/system/files/2025-11/61307-MBR-FY25-final.pdf" target="_blank" rel="noopener">Congressional Budget Office</a>:</p>
+<p><strong>Individual income tax: $2.66 trillion — about 51 cents of every dollar.</strong> Most of it never touches the taxpayer’s hands; employers withhold it from paychecks and send it straight in.</p>
+<p><strong>Payroll taxes: $1.75 trillion — about 33 cents of every dollar.</strong> These are the Social Security and Medicare deductions on your pay stub, paid by workers and matched by employers, and earmarked for those programs’ trust funds.</p>
+<p><strong>Corporate income tax: $452 billion — about 9 cents of every dollar.</strong></p>
+<p><strong>Customs duties (tariffs): $195 billion</strong>, plus about $183 billion of everything else — excise taxes, estate taxes, Federal Reserve earnings, fees and fines.</p>
+<p>Two things worth noticing. First, people pay the overwhelming majority: income and payroll taxes on individuals together supplied about 84 percent of all federal revenue. Second, this money is not saved up in advance like a household piggy bank. It flows in and out all year, every day — and it has not covered the spending in any year since 2001.</p>
+<h2>Step one and step two: authorization, then appropriation</h2>
+<p>Here is the part that trips up almost everyone, including plenty of people who cover Congress for a living. A law creating a program does not give that program any money. Congress works in two separate steps, usually through two separate sets of committees (the <a href="https://www.crfb.org/papers/appropriations-101-2" target="_blank" rel="noopener">Committee for a Responsible Federal Budget’s Appropriations 101</a> lays out the same two-step):</p>
+<p><strong>Step one: authorization.</strong> An authorization law creates, continues, or changes a program and sets its rules — who is eligible, what the agency may do, and often a ceiling on what may be spent. When Congress passes a law saying the country will have national parks, or a space agency, or a food-safety inspection system, that is an authorization. By itself, it spends nothing.</p>
+<p><strong>Step two: appropriation.</strong> An appropriations law is the one that actually provides the money — the legal permission, called <em>budget authority</em>, for an agency to commit and spend federal funds. This is not a technicality; it is in the Constitution: “No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law” (Article I, Section 9).</p>
+<p>For the parts of government funded year by year, the appropriations step is supposed to happen in <strong>twelve regular appropriations bills</strong>, one for each pair of House and Senate Appropriations subcommittees — Defense; Homeland Security; Agriculture; Energy and Water; Labor, Health and Human Services and Education; and seven more. In practice the twelve bills are often bundled into one giant <em>omnibus</em> package or smaller <em>minibus</em> packages, and in recent decades they are rarely all finished on time. But the structure matters: an agency can have a program on the books for decades and still get nothing in a given year if the appropriations bill doesn’t fund it. Authorization is permission. Appropriation is money.</p>
+<h2>The twist: most spending is never voted on each year</h2>
+<p>If the twelve bills were the whole budget, Congress would vote on every dollar. It doesn’t — not even close. Federal spending comes in three flavors, per <a href="https://www.cbo.gov/system/files/2026-01/61916-budget-accuracy.pdf" target="_blank" rel="noopener">CBO’s final fiscal 2025 figures</a>:</p>
+<p><strong>Mandatory spending — about 59 percent of all outlays in fiscal 2025 (about $4.17 trillion).</strong> Social Security ($1.58 trillion), Medicare ($988 billion), Medicaid ($668 billion), veterans’ benefits, federal retirement, food assistance and similar programs. These run on <em>standing law</em>: the statute itself says who qualifies and what they’re owed, and the money goes out automatically, year after year, with no annual vote. To change this spending, Congress has to change the underlying law itself — which is why “cutting spending” by targeting the annual bills can’t touch most of the budget.</p>
+<p><strong>Discretionary spending — about 27 percent (about $1.87 trillion).</strong> This is what the twelve appropriations bills fund: the military ($893 billion of it in 2025), the FBI and federal courts, national parks, air traffic control, embassies, scientific research. This — barely a quarter of the money — is the entire subject of the annual budget fight, the shutdown threats, and most of the news coverage.</p>
+<p><strong>Net interest — about 14 percent ($970 billion in fiscal 2025).</strong> Interest owed on debt already issued. It is not voted on and cannot be turned off without defaulting; it just gets paid. In 2025, interest alone cost more than the entire defense budget.</p>
+<p>So when you hear that Congress is fighting over “the budget,” it is fighting over roughly a quarter of it. The rest runs on laws passed years or decades ago, plus the interest bill on all the borrowing that came before.</p>
+<h2>How a bill actually gets paid</h2>
+<p>Say the money has been appropriated. How does a dollar physically get from the government to, say, a Social Security recipient or a road contractor?</p>
+<p>The payer is the Treasury Department — specifically its <strong>Bureau of the Fiscal Service</strong>, the government’s central disbursing office. The flow works like this: an agency (the Social Security Administration, the Army Corps of Engineers) certifies a payment — this person or company is owed this much, under this law and this appropriation. The Fiscal Service then sends it, drawing on the government’s own account, the Treasury General Account at the Federal Reserve. In fiscal 2025 the Fiscal Service <a href="https://home.treasury.gov/system/files/266/13.-BFS-FY-2027-CJ.pdf" target="_blank" rel="noopener">disbursed 88.1 percent of all federal payments — 1.33 billion payments totaling $6.02 trillion</a> — and about 97 percent of them went out electronically, by direct deposit or transfer rather than paper check. (The rest of federal payments are made by a handful of agencies with their own disbursing authority, mainly the military.)</p>
+<p>It is, in other words, a very large checking operation. The account is real, the payments are real, and every one of them traces back to an appropriation or a standing law. Which raises the obvious question: what happens when the account needs more than taxes put in?</p>
+<h2>The gap: deficit, borrowing, and debt</h2>
+<p>In fiscal 2025 the government took in $5.24 trillion and spent $7.01 trillion. The difference — <strong>a deficit of $1.78 trillion for that one year</strong> — has to come from somewhere. It comes from borrowing.</p>
+<p>The Treasury borrows by selling IOUs at public auction, run by the Fiscal Service on a regular, pre-announced schedule — <a href="https://fiscal.treasury.gov/financing" target="_blank" rel="noopener">in 2024 there were 440 auctions issuing about $28.5 trillion in securities</a>, most of it refinancing debt that was coming due. The IOUs come in three main sizes:</p>
+<p><strong>Treasury bills</strong> — a few weeks to one year. <strong>Treasury notes</strong> — two to ten years. <strong>Treasury bonds</strong> — twenty and thirty years. (There are also inflation-protected securities, TIPS, and floating-rate notes.) Buyers bid at auction; everyone who wins gets the same rate. The buyers are pension funds, banks, mutual and money-market funds, insurance companies, foreign governments and central banks — and ordinary individuals, who can buy the same securities directly from the Treasury through TreasuryDirect. When you hear “the government borrowed,” this auction is literally what happened: somebody lent the United States money and took an IOU in return.</p>
+<p>Add up every IOU still outstanding and you get the <strong>national debt</strong>. The deficit is one year’s gap; the debt is the running total. As of December 17, 2026, total federal debt stood at <strong>$40.86 trillion</strong> (<a href="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny" target="_blank" rel="noopener">Treasury Fiscal Data, Debt to the Penny</a>). It comes in two parts: about <strong>$33.08 trillion held by the public</strong> — the investors, funds, banks, the Federal Reserve and foreign holders who bought at auction — and about <strong>$7.78 trillion in intragovernmental holdings</strong>, debt one part of the government owes another, mostly the Social Security and federal retirement trust funds, which are required to invest their surpluses in special Treasury securities.</p>
+<p>And the debt sends a bill of its own. Interest on it is now one of the largest single items in the budget — $970 billion in fiscal 2025, more than national defense — paid to the bondholders, automatically, before almost anything else.</p>
+<h2>The debt ceiling: a cap on paying, not on spending</h2>
+<p>Now for the trap built into the system. Separate from all of the above, federal law sets a <strong>debt limit</strong> (31 U.S.C. § 3101) — a ceiling on the total amount the Treasury is allowed to owe. Critically, the ceiling is <em>not</em> permission to spend. By the time borrowing bumps into it, Congress has already passed the tax laws that determine what comes in and the spending laws that determine what goes out. The ceiling is a cap on <em>paying for what has already been approved</em> — the equivalent of running up a credit card bill and then voting on whether to pay it.</p>
+<p>If the ceiling isn’t raised and the Treasury exhausts its cash and its accounting workarounds, the government cannot pay all of its bills on time — not just bondholders, but benefit recipients, contractors, and everyone else in the payment queue. That is why economists across the spectrum treat a breach as a self-inflicted crisis: the argument is never about new spending. It’s about whether the United States honors commitments its own laws already made.</p>
+<h2>Missing the deadline: continuing resolutions and shutdowns</h2>
+<p>The fiscal year starts <strong>October 1</strong>. If the twelve appropriations bills (or an omnibus carrying them) aren’t law by then, the discretionary quarter of the government has no money. Congress then has two options:</p>
+<p><strong>A continuing resolution (CR)</strong> keeps the lights on at the previous year’s funding levels and rules for a set period — weeks or months — while the real bills get finished. It is autopilot: no new priorities, no adjustments, agencies frozen mid-stride. CRs have become the norm rather than the exception; some years the government runs on them for half the year or more.</p>
+<p><strong>Or nothing passes at all — and parts of the government shut down.</strong> This is not a metaphor or a negotiating tactic; it follows from a law passed in 1884, the <strong>Antideficiency Act</strong> (now 31 U.S.C. § 1341), which flatly prohibits any federal agency from spending or committing money that has not been appropriated. No appropriation, no legal authority to operate — so unfunded agencies send workers home without pay and close their doors, as national parks did in the shutdown of October 2013, until Congress acts. Note what a shutdown does <em>not</em> stop: mandatory spending. Social Security checks keep flowing in a shutdown, because that money was never waiting on the twelve bills in the first place.</p>
+<h2>The machine, whole</h2>
+<p>Taxes come in — half from the income tax on people’s paychecks, a third from the payroll taxes on the same stub. Congress argues, mostly over the quarter of spending it votes on each year. The Treasury’s check-writer sends the payments, 1.3 billion of them a year. Borrowing covers the gap, at auction, and the interest on all that borrowing is now a bigger line item than defense. The debt ceiling caps the paying, not the spending. And a law from 1884 makes sure that when the permission lapses, the doors actually close.</p>
+<p>If only about a quarter of the budget is really up for debate each year — why does the fight always sound like it’s about every dollar?</p>
+<h2>Sources</h2>
+<ul>
+<li>Congressional Budget Office — <a href="https://www.cbo.gov/system/files/2025-11/61307-MBR-FY25-final.pdf" target="_blank" rel="noopener">Monthly Budget Review: Summary for Fiscal Year 2025</a> (Nov. 10, 2025; receipts by source, totals, deficit — built on the Treasury’s Monthly Treasury Statement).</li>
+<li>Congressional Budget Office — <a href="https://www.cbo.gov/system/files/2026-01/61916-budget-accuracy.pdf" target="_blank" rel="noopener">The Accuracy of CBO’s Budget Projections for Fiscal Year 2025</a> (Jan. 2026; actual outlays by category — mandatory, discretionary, net interest).</li>
+<li>U.S. Department of the Treasury, Bureau of the Fiscal Service — <a href="https://home.treasury.gov/system/files/266/13.-BFS-FY-2027-CJ.pdf" target="_blank" rel="noopener">FY 2027 Congressional Budget Justification</a> (88.1% of federal payments disbursed; 1.33 billion payments; $6.02 trillion; 96.96% electronic, FY2025).</li>
+<li>Bureau of the Fiscal Service — <a href="https://fiscal.treasury.gov/financing" target="_blank" rel="noopener">Financing</a> (marketable securities and the auction program; 440 auctions and about $28.5 trillion issued in 2024).</li>
+<li>U.S. Treasury, Fiscal Data — <a href="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny" target="_blank" rel="noopener">Debt to the Penny</a> (total debt $40.86T; held by the public $33.08T; intragovernmental $7.78T — Dec. 17, 2026).</li>
+<li>Committee for a Responsible Federal Budget — <a href="https://www.crfb.org/papers/appropriations-101-2" target="_blank" rel="noopener">Appropriations 101</a> (authorization vs. appropriation; the twelve bills; continuing resolutions).</li>
+<li>U.S. Constitution, Article I, Section 9; 31 U.S.C. § 1341 (Antideficiency Act); 31 U.S.C. § 3101 (debt limit).</li>
+</ul>
+<div class="share-row"><span class="share-label">Share this story</span><button class="share-btn copy" type="button" data-copy="https://progressiveconversations.com/stories/how-government-funding-works.html">⧉ Copy link</button><a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fhow-government-funding-works.html" target="_blank" rel="noopener">Facebook</a><a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fhow-government-funding-works.html" target="_blank" rel="noopener">X</a><a class="share-btn" href="https://bsky.app/intent/compose?text=https%3A%2F%2Fprogressiveconversations.com%2Fstories%2Fhow-government-funding-works.html" target="_blank" rel="noopener">Bluesky</a><button class="share-btn native" type="button">More…</button></div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to the Morning Paper ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Paper on Spotify ↗</a></p>
+<p class="fine">Page updated December 16, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
