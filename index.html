@@ -275,6 +275,15 @@
   .lookup-pointer a{color:var(--navy);font-weight:800;text-decoration:none;border-bottom:3px solid var(--yellow);padding-bottom:1px}
   footer{border-top:3px solid var(--navy)}
   footer.site{border-top:3px solid var(--navy)}
+  .searchband{border-bottom:1px solid var(--line);padding:18px 0 16px;background:var(--bg2)}
+  .searchband-form label{font-family:"Archivo",sans-serif;font-weight:800;font-size:1rem;display:block;margin-bottom:8px;color:var(--navy)}
+  .searchband-row{display:flex;gap:10px;max-width:720px}
+  .searchband-row input{flex:1;box-sizing:border-box;font:inherit;font-size:1.02rem;padding:11px 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);min-width:0}
+  .searchband-row input:focus{outline:2px solid var(--yellow);border-color:var(--navy)}
+  .searchband-row button{font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;padding:11px 20px;border:1.5px solid var(--yellow);border-radius:0;background:var(--yellow);color:#051E47;cursor:pointer}
+  .searchband-note{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--ink2);margin:10px 0 0}
+  .searchband-note a{color:var(--navy);font-weight:800;text-decoration:none;border-bottom:3px solid var(--yellow);padding-bottom:1px}
+  @media(max-width:560px){.searchband-row{flex-direction:column}}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#051E47">
@@ -302,8 +311,16 @@
 <nav class="main" aria-label="Site sections"><div class="wrap">
   <a href="#latest">Latest</a><a href="stories/">Stories</a><a href="comics.html">Comics</a><a href="topics/">Topics</a><a href="claims-checked.html">Claims, Checked</a><a href="series/">Series</a><a href="new-york.html">New York</a><a href="start-here.html">Start Here</a><a href="#morning-paper">The Morning Progressive</a><a href="#deep-dives">Deep Dives</a><a href="#fact-checks">Fact-checks</a><a href="#quotes">Quotes &amp; video</a><a href="#podcast">Podcast</a><a href="#about">About</a><a href="#follow">Follow</a>
   <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
+  <a href="directory.html">Directory</a><a href="search.html">Search</a>
   <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
 </div></nav>
+<div class="searchband"><div class="wrap">
+  <form action="search.html" method="get" role="search" class="searchband-form">
+    <label for="hp-q">Search Progressive Conversations</label>
+    <div class="searchband-row"><input id="hp-q" name="q" type="search" placeholder="Stories, fact-checks, narratives, groups, help…" autocomplete="off"><button type="submit">Search</button></div>
+  </form>
+  <p class="searchband-note">Every story, fact-check, edition and listing on this site — plus <a href="directory.html">The Movement Directory</a>: the unions, parties and groups building the movement, in one searchable list.</p>
+</div></div>
 
 <main>
   <div class="front"><div class="wrap">
