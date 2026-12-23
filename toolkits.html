@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Toolkits — Scripts and Templates for Making Your Voice Count — Progressive Conversations</title>
+<meta name="description" content="Ready-to-use scripts and templates: call your member of Congress in 30 seconds, file a public comment that counts, write a letter to the editor, testify at a hearing, and share the word — with fill-in blanks and worked examples." />
+<link rel="canonical" href="https://progressiveconversations.com/toolkits.html" />
+<meta property="og:title" content="Toolkits — Scripts and Templates for Making Your Voice Count" />
+<meta property="og:description" content="The Act calendar says when. These toolkits say what to say: call scripts, public comment templates, letters to the editor, testimony, and shareable copy." />
+<meta property="og:url" content="https://progressiveconversations.com/toolkits.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Toolkits — Scripts and Templates for Making Your Voice Count" />
+<meta name="twitter:description" content="Call scripts, public comment templates, letters to the editor, testimony, and shareable copy — fill in the blanks and go." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.15rem;font-weight:700;color:var(--ink);margin:10px 0 0}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:6px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  /* Toolkit entries */
+  .story h2.sec{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin:34px 0 4px}
+  .story p.secintro{color:var(--ink2);margin-top:8px}
+  .entry{border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:16px}
+  .entry h3{font-size:1.18rem;font-weight:800;margin:0 0 6px}
+  .entry p{margin:6px 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry p strong{color:var(--ink)}
+  .entry .btn{margin-top:10px}
+  .entry .when{font-family:"Archivo",sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+  .entry ul{margin:6px 0;padding-left:1.15em;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry li{margin:4px 0}
+  .entry li strong{color:var(--ink)}
+  .script{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:var(--radius);padding:14px 18px;margin:12px 0}
+  .script p{margin:6px 0;color:var(--ink);font-size:1rem;line-height:1.6}
+  .script .lbl{font-family:"Archivo",sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+  .fill{color:var(--gold);font-weight:700}
+  .cal{list-style:none;margin:6px 0 0;padding:0}
+  .cal li{padding:12px 0;border-top:1px solid var(--line)}
+  .cal li:first-child{border-top:none;padding-top:4px}
+  .cal .d{display:block;font-family:"Archivo",sans-serif;font-weight:800;color:var(--gold);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 2px}
+  .cal .w{font-weight:700;color:var(--ink)}
+  .cal p{margin:2px 0 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .cal a{font-weight:700}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 23, 2026 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline">One stop shop for all things progressive.</p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="./#latest">Latest</a><a href="stories/">Stories</a><a href="./#morning-paper">The Morning Progressive</a><a href="./#deep-dives">Deep Dives</a><a href="./#fact-checks">Fact-checks</a><a href="./#quotes">Quotes &amp; video</a><a href="./#podcast">Podcast</a><a href="./#about">About</a><a href="./#follow">Follow</a>
+  <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
+  <a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/search.html">Search</a><a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">Toolkits · What to Say</div>
+<h1>Toolkits</h1>
+<p class="dek">The <a href="act.html">Act calendar</a> tells you when. This page tells you what to say. Every toolkit below is a fill-in-the-blanks template — copy it, swap in your name and your town, and you're done in about ninety seconds.</p>
+<p class="body checked">The worked examples use live fights, checked against the same sources as our <a href="legislation.html">legislation tracker</a>. Process guidance — how comments are counted, how call tallies work — is sourced at the bottom of the page. Last updated <strong>Wednesday, December 23, 2026</strong>.</p>
+
+<h2 class="sec">1. Call your member of Congress</h2>
+<p class="secintro">A phone call is the fastest pressure a constituent can apply, and it works because of what happens on the other end: a staffer answers, logs your call — for or against, by issue — and those tallies are how a member hears the district between elections. You don't need a speech. Thirty seconds is the whole job.</p>
+
+<div class="entry">
+  <p class="when">The 30-second script</p>
+  <h3>Fill in the blanks and read it</h3>
+  <div class="script">
+    <p class="lbl">Say this</p>
+    <p>“Hi, my name is <span class="fill">[your name]</span>, and I live in <span class="fill">[your town]</span>, ZIP code <span class="fill">[your ZIP]</span>. I'm calling about <span class="fill">[the bill or issue — name it and give the bill number if there is one]</span>. I'm asking <span class="fill">[Senator / Representative ____]</span> to <span class="fill">[vote yes / vote no / sign on as a cosponsor / speak out]</span>, because <span class="fill">[one plain sentence about what it does to people like you]</span>. Please pass that along. Thank you for your time.”</p>
+  </div>
+  <ul>
+    <li><strong>Your name and town are the point.</strong> Staff check that you're a constituent. A call with no address barely registers; a call with a ZIP code goes in the tally.</li>
+    <li><strong>One issue per call.</strong> Two asks in one call get logged as neither. Call back tomorrow for the second one.</li>
+    <li><strong>Voicemail counts the same.</strong> If nobody picks up, leave the same script, slower, with your name and town spelled out. The tally doesn't care that it was a recording.</li>
+    <li><strong>Best times:</strong> weekday business hours, Washington time, while Congress is in session. Before a big vote, lines jam — call early in the day.</li>
+    <li><strong>Don't know the number?</strong> The U.S. Capitol switchboard — <strong>(202) 224-3121</strong> — connects you to any senator's or representative's office. Or find your members at <a href="https://www.usa.gov/elected-officials" target="_blank" rel="noopener">usa.gov/elected-officials</a>, the <a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">House finder</a>, and the <a href="https://www.senate.gov/senators/senators-contact.htm" target="_blank" rel="noopener">Senate directory</a>. Our <a href="contact-your-representatives.html">Contact Your Reps</a> page walks you through it too.</li>
+    <li><strong>Be decent to the staffer.</strong> They're the person holding the tally sheet. Polite and specific beats loud every time.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <p class="when">Worked example — a live bill</p>
+  <h3>Ask your representative to cosponsor Medicare for All</h3>
+  <p>The Medicare for All Act — <strong>H.R. 3069</strong> in the House, <strong>S. 1506</strong> in the Senate — would cover every U.S. resident under one federal plan, dental, vision, hearing, and long-term care included, with no premiums or copays. It's sitting in committee with <strong>118 House cosponsors</strong> as of November 11, 2026. Cosponsors are how a bill proves it has a pulse — and your representative can add their name any day. Here's the script, filled in:</p>
+  <div class="script">
+    <p class="lbl">The same script, filled in</p>
+    <p>“Hi, my name is <span class="fill">[your name]</span>, and I live in <span class="fill">[your town]</span>. I'm calling about the Medicare for All Act, <strong>H.R. 3069</strong>. I'm asking Representative <span class="fill">[name]</span> to sign on as a cosponsor. I work with people who skip care they need because of what it costs, and a bill that covers everybody — no premiums, no copays — is the fix. The bill already has 118 cosponsors, and I'd like ours to be one of them. Please pass that along. Thank you.”</p>
+  </div>
+  <p>Check the bill's status before you call: <a href="https://www.congress.gov/bill/119th-congress/house-bill/3069" target="_blank" rel="noopener">H.R. 3069 on Congress.gov</a> · <a href="legislation.html">our legislation tracker</a></p>
+</div>
+
+<h2 class="sec">2. Submit a public comment</h2>
+<p class="secintro">Before a federal agency can finalize a rule, it has to take public comments — and it has to answer the substantive ones. Here's the part most people never hear, straight from Regulations.gov's own guidance: <strong>the comment process is not a vote. One well-supported comment is often more influential than a thousand form letters.</strong> Identical pasted paragraphs get bundled and answered once. Two or three sentences in your own words — who you are, what the rule does to you — count for more than a page you copied.</p>
+
+<div class="entry">
+  <p class="when">Step by step on Regulations.gov</p>
+  <h3>Five steps, about five minutes</h3>
+  <ul>
+    <li><strong>1. Find the docket.</strong> Go to <a href="https://www.regulations.gov" target="_blank" rel="noopener">Regulations.gov</a> and search the docket number or the rule's name. (Links from our <a href="act.html">Act calendar</a> take you straight to the right one.)</li>
+    <li><strong>2. Skim the proposal.</strong> You don't have to read all of it — read the summary and the parts that touch your life. Comment on the piece you know.</li>
+    <li><strong>3. Click “Comment” and write in your own words.</strong> Say who you are, say whether you support or oppose, and give one specific reason grounded in your own life or work. Specific beats long.</li>
+    <li><strong>4. Watch what you paste into the form.</strong> Your comment — name included — becomes part of the public record, posted for anyone to read. Don't include anything private you wouldn't want public.</li>
+    <li><strong>5. Submit before the deadline — and keep a copy.</strong> Comment periods close at <strong>11:59 p.m. Eastern</strong> on the due date. Save a copy of what you sent, in case the site hiccups at the deadline rush.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <p class="when">Worked example — comments open now</p>
+  <h3>The child care rule: docket ACF-2026-0695, deadline February 22, 2027</h3>
+  <p>HHS has proposed rewriting the Child Care and Development Fund. The headline piece is a new, optional <strong>“parent-based child care”</strong> category — states could pay one married parent to care for their own child while a spouse works 35+ hours a week. Single parents and unmarried households are left out, there's no new money in the fund, and the same rule adds a citizenship requirement and a 12-month eligibility cap. It's a proposal only; the comment period is where it gets argued out. Deadline: <strong>February 22, 2027</strong>, per the rule's own text. A comment in your own words could read like this:</p>
+  <div class="script">
+    <p class="lbl">A short comment, in your own voice</p>
+    <p>“I'm a <span class="fill">[parent / child care worker / grandparent]</span> in <span class="fill">[your town]</span>. I'm commenting on the proposed parent-based child care category. Child care help should turn on whether a family needs it and a parent is working or looking — not on whether the parents are married. As written, this category pays some married parents out of the same fixed fund that working single parents already draw from, with no new money added. Please drop the marriage requirement, or don't adopt the category.”</p>
+  </div>
+  <a class="btn primary" href="https://www.regulations.gov/commenton/ACF-2026-0695-0001" target="_blank" rel="noopener">File your comment ↗</a>
+  <p>Read it first: <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf" target="_blank" rel="noopener">the proposed rule in the Federal Register</a> · <a href="https://www.regulations.gov/docket/ACF-2026-0695" target="_blank" rel="noopener">the full docket</a></p>
+</div>
+
+<h2 class="sec">3. Write a letter to the editor</h2>
+<p class="secintro">Local papers still move local politics — council members, state legislators, and their staffs read the letters page because their voters write it. Most papers cap letters around <strong>150–200 words</strong> (check the paper's own rules before you send). Short is not a limitation; it's the format. Here's the 150-word structure:</p>
+
+<div class="entry">
+  <p class="when">The structure</p>
+  <h3>Four moves, 150 words</h3>
+  <ul>
+    <li><strong>Hook to something recent</strong> — a story the paper ran, a vote, a local event. Letters that answer the paper's own coverage get printed.</li>
+    <li><strong>One fact.</strong> Not five. The single number or fact that does the most work.</li>
+    <li><strong>One local angle.</strong> What it means on your street, at your clinic, in your school district. This is the part no wire story can write — only you can.</li>
+    <li><strong>The ask.</strong> Name who should do what: a member of Congress, the council, the agency. End on it.</li>
+  </ul>
+  <ul>
+    <li><strong>Mechanics:</strong> sign with your full name and town. Include a phone number — papers call to verify you're real before they print you; the number isn't published. Send to <strong>one paper at a time</strong> and wait for an answer before offering it elsewhere. Send within a few days of the story you're answering, while it's still news.</li>
+  </ul>
+  <div class="script">
+    <p class="lbl">A filled example — about 140 words</p>
+    <p>“To the editor:</p>
+    <p>Congress just passed the health care package, and the biggest number in it isn't for hospitals or insurers — it's $4.6 billion for community health centers, the clinics where 32 million people, including plenty of families here in <span class="fill">[your county]</span>, actually get their care.</p>
+    <p>Those centers run on thin margins, and this money was nearly left out of the deal entirely. It survived because people kept calling.</p>
+    <p>The bill is on the President's desk now. It should be signed, and when the next round comes, our representatives should treat health center funding as untouchable.</p>
+    <p><span class="fill">[Your name]</span>, <span class="fill">[your town]</span>”</p>
+  </div>
+  <p>The facts in that letter — the 358–6 House vote on December 14, the $4.6 billion for community health centers in FY2027, the bill awaiting the President's signature — are from <a href="https://www.congress.gov/bill/119th-congress/house-bill/2290" target="_blank" rel="noopener">H.R. 2290 on Congress.gov</a> and our <a href="legislation.html">legislation tracker</a>, checked December 23, 2026. Swap in a fresher hook when you write yours — the structure stays the same.</p>
+</div>
+
+<h2 class="sec">4. Testify at a hearing or meeting</h2>
+<p class="secintro">City councils, county legislatures, school boards, and state committees all take public testimony, and most speakers get about <strong>two minutes</strong>. Two minutes is roughly 250 spoken words. You don't need more than that — you need a structure.</p>
+
+<div class="entry">
+  <p class="when">The two-minute structure</p>
+  <h3>Six beats, in order</h3>
+  <ul>
+    <li><strong>1. Who you are.</strong> Name and town. “Good evening — my name is ____, I live in ____.”</li>
+    <li><strong>2. Your position, in one sentence.</strong> “I'm asking you to vote no on ____.” Say it early; don't make them guess.</li>
+    <li><strong>3. One thing from your own life.</strong> What this decision does to you, your family, your patients, your street. Officials hear lobbyists all day; a resident's real detail is the thing that gets remembered.</li>
+    <li><strong>4. One fact.</strong> A single number, sourced, that backs you up.</li>
+    <li><strong>5. The ask, again.</strong> Restate exactly what you want them to do.</li>
+    <li><strong>6. Thank them and stop.</strong> Finishing early reads as confident. Running over the buzzer reads as not ready.</li>
+  </ul>
+  <ul>
+    <li><strong>Sign-ups:</strong> every body does it a little differently — some take a speaker card when you arrive, some require signing up online or by phone a day ahead, some do both. Check the meeting's agenda or the body's website before you go; the agenda usually says how public comment works.</li>
+    <li><strong>Bring a written copy</strong> of your remarks and hand it in. It goes into the record even if nerves cut your two minutes short — and it's what staff read later.</li>
+    <li><strong>Can't be there?</strong> Many bodies now take testimony by video or phone, and nearly all accept written testimony by email — often with a deadline a day or two before the meeting. The agenda will say. Written testimony counts; a page of it from real residents is hard to wave off.</li>
+    <li><strong>Practice once out loud.</strong> Two minutes feels long on paper and short at a microphone. Time it on your phone.</li>
+  </ul>
+</div>
+
+<h2 class="sec">5. Shareable copy</h2>
+<p class="secintro">Copy, paste, post — or text it to the friend who always says “send me the link.” Each one is under 280 characters, link included. These match the live items on the <a href="act.html">Act calendar</a> right now; as items close, new copy lands here.</p>
+
+<div class="entry">
+  <ul class="cal">
+    <li><span class="d">The child care rule — comments close Feb. 22, 2027</span><p>HHS is rewriting the child care rules, and the public gets a say until Feb. 22. The plan pays some married parents to stay home, adds no new money, and leaves single parents out. Say your piece: https://www.regulations.gov/commenton/ACF-2026-0695-0001</p></li>
+    <li><span class="d">The Act calendar</span><p>Deadlines, votes, and actions that matter — each one verified against an official source before it's listed. The Act calendar: https://progressiveconversations.com/act.html</p></li>
+    <li><span class="d">Women's March weekend — Jan. 16–17, 2027</span><p>Women's March marks ten years with street assemblies across the country Jan. 16–17 — flagship in Austin, local assemblies from Seneca Falls to Ventura. Find yours: https://progressiveconversations.com/act.html</p></li>
+    <li><span class="d">The legislation tracker</span><p>Which bills are actually moving, who's holding them up, and how your members voted — checked against Congress.gov. The tracker: https://progressiveconversations.com/legislation.html</p></li>
+    <li><span class="d">The Morning Progressive</span><p>The day's stories, fact-checks, and voices — in your inbox at 5 a.m. ET, free. Get The Morning Progressive: https://progressiveconversations-newsletter.beehiiv.com/</p></li>
+  </ul>
+</div>
+
+<h2 class="sec">6. Table a table — and a five-line press release</h2>
+<p class="secintro">Showing up in person still works. If you're tabling at a farmers market, a campus, or outside a public meeting — or running a small event of your own — here's the whole kit on one card.</p>
+
+<div class="entry">
+  <p class="when">The tabling checklist</p>
+  <h3>Before, during, after</h3>
+  <ul>
+    <li><strong>Before:</strong> permission for the spot if the venue requires it; a table, two chairs, and something with weight for windy days; printed one-pagers on the one issue you're leading with; a sign people can read from ten feet away.</li>
+    <li><strong>The sign-up sheet is the point.</strong> Name, email or phone, town. A conversation that doesn't end in a sign-up is a nice chat and nothing more. Paper beats a tablet — no dead batteries, no login screens.</li>
+    <li><strong>A QR code to the newsletter</strong> — print one for <a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">The Morning Progressive</a> and tape it to the table. Some people won't write on a sheet but will scan.</li>
+    <li><strong>During:</strong> stand, don't sit behind the table like a booth at a trade show. Open with a question, not a pitch. Know the one fact and the one deadline cold — the <a href="act.html">Act calendar</a> keeps both current.</li>
+    <li><strong>After — within 48 hours:</strong> type up the sign-up sheet the same day if you can, and send every person on it one message: thanks, the one link that matters, and the next date. A list that never hears from you again isn't a list.</li>
+    <li><strong>Small-event basics:</strong> a named host, a hard start and end time, water, a headcount plan (chairs for two-thirds of your hoped-for crowd), and one person whose only job is greeting at the door.</li>
+  </ul>
+  <div class="script">
+    <p class="lbl">The five-line press release</p>
+    <p><strong>Line 1:</strong> FOR IMMEDIATE RELEASE — <span class="fill">[date]</span></p>
+    <p><strong>Line 2 (the headline):</strong> <span class="fill">[Who]</span> <span class="fill">[does what]</span> <span class="fill">[where]</span> over <span class="fill">[the issue]</span> — one line, no adjectives doing push-ups.</p>
+    <p><strong>Line 3 (the lead):</strong> <span class="fill">[Town]</span> — <span class="fill">[who]</span> will <span class="fill">[do what]</span> on <span class="fill">[date, time, place]</span> to <span class="fill">[the goal]</span>, as <span class="fill">[the one fact that makes it news]</span>.</p>
+    <p><strong>Line 4 (one quote):</strong> “<span class="fill">[One sentence a named person actually said, in words a human would say]</span>,” said <span class="fill">[name, role]</span>.</p>
+    <p><strong>Line 5 (the logistics):</strong> The event is free and open to the public. Contact: <span class="fill">[name, email, phone]</span>. Send it two or three days ahead — and again the morning of.</p>
+  </div>
+</div>
+
+<p class="body checked"><strong>Sources for the process guidance on this page:</strong> Regulations.gov, <a href="https://downloads.regulations.gov/FS-2018-0053-0007/content.pdf" target="_blank" rel="noopener">“Tips for Submitting Effective Comments”</a> — the not-a-vote guidance and the 11:59 p.m. Eastern close; <a href="https://www.usa.gov/elected-officials" target="_blank" rel="noopener">usa.gov/elected-officials</a>, the <a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">House member finder</a>, and the <a href="https://www.senate.gov/senators/senators-contact.htm" target="_blank" rel="noopener">Senate directory</a> for finding and contacting your members; <a href="https://www.congress.gov/bill/119th-congress/house-bill/2290" target="_blank" rel="noopener">Congress.gov — H.R. 2290</a> and <a href="https://www.congress.gov/bill/119th-congress/house-bill/3069" target="_blank" rel="noopener">H.R. 3069</a> for the worked examples, cross-checked against our <a href="legislation.html">legislation tracker</a> on December 23, 2026; the <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf" target="_blank" rel="noopener">Federal Register, Doc. 2026-26074</a> for the child care rule and its February 22, 2027 deadline. The Capitol switchboard number is the one listed by the House and Senate. Hearing and letter-to-the-editor mechanics vary by body and by paper — where this page gives a range, check the rules of the one you're writing to.</p>
+
+<div class="share-row" role="group" aria-label="Share this page">
+  <span class="share-label">Share this page — somebody wants to help and doesn't know how:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Ftoolkits.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Toolkits%20%E2%80%94%20scripts%20and%20templates%20for%20making%20your%20voice%20count&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Ftoolkits.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Toolkits%20%E2%80%94%20scripts%20and%20templates%20for%20making%20your%20voice%20count%20https%3A%2F%2Fprogressiveconversations.com%2Ftoolkits.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Toolkits%20%E2%80%94%20scripts%20and%20templates%20for%20making%20your%20voice%20count%20https%3A%2F%2Fprogressiveconversations.com%2Ftoolkits.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Toolkits%20%E2%80%94%20Progressive%20Conversations&amp;body=Toolkits%20%E2%80%94%20scripts%20and%20templates%20for%20making%20your%20voice%20count%20https://progressiveconversations.com/toolkits.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/toolkits.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/toolkits.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/toolkits.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Toolkits — Progressive Conversations" data-share-url="https://progressiveconversations.com/toolkits.html">Share</button>
+</div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 23, 2026. Templates and examples checked December 23, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
