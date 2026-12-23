@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Legislation Tracker — Bills, Votes, and Where Things Stand — Progressive Conversations</title>
+<meta name="description" content="The bills that matter, where they actually are, how your members voted, and how to reach them — every status checked against Congress.gov and the official record." />
+<link rel="canonical" href="https://progressiveconversations.com/legislation.html" />
+<meta property="og:title" content="Legislation Tracker — Bills, Votes, and Where Things Stand" />
+<meta property="og:description" content="Key bills, their real status, the roll calls behind them, and the official routes to your own members — checked against Congress.gov." />
+<meta property="og:url" content="https://progressiveconversations.com/legislation.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Legislation Tracker — Bills, Votes, and Where Things Stand" />
+<meta name="twitter:description" content="Key bills, their real status, the roll calls behind them, and the official routes to your own members — checked against Congress.gov." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.15rem;font-weight:700;color:var(--ink);margin:10px 0 0}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:6px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  /* Legislation tracker entries */
+  .story h2.sec{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin:34px 0 4px}
+  .story p.secintro{color:var(--ink2);margin-top:8px}
+  .entry{border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:16px}
+  .entry h3{font-size:1.18rem;font-weight:800;margin:0 0 6px}
+  .entry p{margin:6px 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry p strong{color:var(--ink)}
+  .entry .btn{margin-top:10px}
+  .entry .when{font-family:"Archivo",sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+  .entry p.status{color:var(--ink);font-size:1.02rem}
+  .entry p.next{border-left:4px solid var(--yellow);padding-left:12px}
+  .cal{list-style:none;margin:6px 0 0;padding:0}
+  .cal li{padding:12px 0;border-top:1px solid var(--line)}
+  .cal li:first-child{border-top:none;padding-top:4px}
+  .cal .d{display:block;font-family:"Archivo",sans-serif;font-weight:800;color:var(--gold);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 2px}
+  .cal .w{font-weight:700;color:var(--ink)}
+  .cal p{margin:2px 0 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .cal a{font-weight:700}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Wednesday, December 23, 2026 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline">One stop shop for all things progressive.</p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="./#latest">Latest</a><a href="stories/">Stories</a><a href="./#morning-paper">The Morning Progressive</a><a href="./#deep-dives">Deep Dives</a><a href="./#fact-checks">Fact-checks</a><a href="./#quotes">Quotes &amp; video</a><a href="./#podcast">Podcast</a><a href="./#about">About</a><a href="./#follow">Follow</a>
+  <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
+  <a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/search.html">Search</a><a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">Track · The Legislation Tracker</div>
+<h1>Legislation Tracker</h1>
+<p class="dek">A bill being “passed” in a headline and a bill being law are two different things. This page keeps the difference straight: the bills that matter, where each one actually is right now, how the votes went, and the official routes to your own members.</p>
+<p class="body checked">Every status on this page is checked against <strong>Congress.gov</strong> and the official House and Senate records — and for the rule below, the Federal Register. “Introduced” means introduced, nothing more. Last updated <strong>Wednesday, December 23, 2026</strong>.</p>
+
+<h2 class="sec">Moving now</h2>
+<p class="secintro">Bills at the finish line — or just across it.</p>
+
+<div class="entry">
+  <p class="when">Health care · On the President’s desk</p>
+  <h3>Health Care Extenders and Improvement Act — H.R. 2290</h3>
+  <p>The year-end health package, riding on the World War II Women’s Memorial Location Act: a <strong>2.365% Medicare physician pay increase through 2027</strong>, <strong>$4.6 billion for community health centers</strong> in fiscal 2027, Medicaid DSH cuts delayed to January 1, 2028, a ban on Medicaid pharmacy benefit manager spread pricing, and faster Medicare Advantage prior-authorization decisions. What is <strong>not</strong> in it: the INSULIN Act’s $35 insulin cap, which was stripped out on the Senate floor.</p>
+  <p class="status"><strong>Status:</strong> Passed both chambers. The House voted <strong>358–6 on December 14</strong>; the Senate agreed by voice vote on <strong>December 20</strong>. As of this morning there is <strong>no signature and no public law number</strong> — it is not law yet.</p>
+  <p class="next"><strong>What happens next:</strong> The President signs it, vetoes it, or lets it become law without a signature. Watch this page — we’ll post the public law number the day there is one.</p>
+  <a class="btn navy" href="https://www.congress.gov/bill/119th-congress/house-bill/2290" target="_blank" rel="noopener">H.R. 2290 on Congress.gov ↗</a>
+</div>
+
+<div class="entry">
+  <p class="when">Government accountability · Now law</p>
+  <h3>Epstein Files Transparency Act II — H.R. 185</h3>
+  <p>The follow-up to the 2025 Epstein Files Transparency Act. It strengthens the disclosure requirements on the Justice Department and adds teeth: <strong>survivors, state attorneys general, and members of Congress can sue the DOJ</strong> over records it withholds.</p>
+  <p class="status"><strong>Status:</strong> Law — <strong>Public Law 119-164</strong>, December 17, 2026. The road there: House 419–4 on December 1, Senate by unanimous consent December 2, <strong>vetoed December 16</strong>, then overridden the next day — <strong>415–5 in the House and 98–1 in the Senate</strong>.</p>
+  <p class="next"><strong>What happens next:</strong> Enforcement. Survivors and Oklahoma’s attorney general filed the first lawsuits within days; watch the DOJ releases and the court fights, which the paper covers as they land.</p>
+  <a class="btn navy" href="https://www.congress.gov/bill/119th-congress/house-bill/185" target="_blank" rel="noopener">H.R. 185 on Congress.gov ↗</a>
+</div>
+
+<h2 class="sec">Introduced — waiting</h2>
+<p class="secintro">Filed, in committee, and going nowhere this Congress — which ends January 3, 2027. These are the opening bids for the 120th Congress, and that’s exactly how to read them.</p>
+
+<div class="entry">
+  <p class="when">Workers’ rights · In committee</p>
+  <h3>Working Families Living Wage Act — H.R. 11298</h3>
+  <p>Rep. <strong>Troy Carter</strong> of Louisiana, with Reps. <strong>James Clyburn</strong> and <strong>Bennie Thompson</strong>, would raise the federal minimum wage from <strong>$7.25 to $25</strong> in four six-month steps after it becomes law — $15, then $18.33, then $21.67, then $25 — with the tipped cash wage rising from $2.13 to $7.34 and the youth wage from $4.25 to $14.66. The Congressional Budget Office has not scored it.</p>
+  <p class="status"><strong>Status:</strong> Introduced <strong>December 9, 2026</strong> and referred to the House Committee on Education and the Workforce. No hearing scheduled.</p>
+  <p class="next"><strong>What happens next:</strong> It dies with the 119th Congress on January 3. The real test is whether it’s reintroduced in the 120th — and what number the new Senate majority puts behind it.</p>
+  <a class="btn navy" href="https://www.congress.gov/bill/119th-congress/house-bill/11298" target="_blank" rel="noopener">H.R. 11298 on Congress.gov ↗</a>
+</div>
+
+<div class="entry">
+  <p class="when">Health care · In committee, both chambers</p>
+  <h3>Medicare for All Act of 2025 — H.R. 3069 / S. 1506</h3>
+  <p>One federal health plan covering every U.S. resident — hospital, doctor, dental, vision, hearing, mental health, and long-term care, with <strong>no premiums, deductibles, or copays</strong>. Rep. <strong>Pramila Jayapal</strong> (with Rep. Debbie Dingell) carries the House bill, which phases in over two years; Sen. <strong>Bernie Sanders</strong> carries the Senate companion, phased in over four.</p>
+  <p class="status"><strong>Status:</strong> Introduced April 29, 2025, and in committee ever since — <strong>no hearings, no markups, no votes</strong>. Backing: 118 House cosponsors and 20 Senate cosponsors. Said plainly: in this Congress, it has not moved, and we won’t pretend otherwise.</p>
+  <p class="next"><strong>What happens next:</strong> Both bills die January 3. Reintroduction in the 120th Congress is expected; the fight to watch is over hearings in a Democratic Senate.</p>
+  <a class="btn navy" href="https://www.congress.gov/bill/119th-congress/house-bill/3069" target="_blank" rel="noopener">H.R. 3069 on Congress.gov ↗</a>
+  <p>Senate companion: <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1506" target="_blank" rel="noopener">S. 1506 on Congress.gov</a></p>
+</div>
+
+<div class="entry">
+  <p class="when">Democracy · In committee</p>
+  <h3>Reform the Court Act — S. 6070</h3>
+  <p>Sen. <strong>Elissa Slotkin</strong> of Michigan would end lifetime tenure on the Supreme Court: a justice serves <strong>18 years or until age 75, whichever comes first</strong>, with nominations on a regular two-year cycle. Under the transition, the most senior justice is deemed retired as each replacement is confirmed — the seniority line runs Thomas, Roberts, Alito, then Sotomayor and Kagan. Nobody is removed on day one, and retirement waits on a confirmed successor.</p>
+  <p class="status"><strong>Status:</strong> Introduced <strong>December 18, 2026</strong>; no cosponsors yet and no bill text posted yet. In the Senate Judiciary Committee.</p>
+  <p class="next"><strong>What happens next:</strong> It dies January 3 unless reintroduced. If it returns, it faces the 60-vote Senate threshold, a presidential veto pen, and a real constitutional fight over Article III’s “good Behaviour” clause — legal experts are split on whether a statute can do this at all.</p>
+  <a class="btn navy" href="https://www.congress.gov/bill/119th-congress/senate-bill/6070" target="_blank" rel="noopener">S. 6070 on Congress.gov ↗</a>
+</div>
+
+<div class="entry">
+  <p class="when">Democracy · In committee</p>
+  <h3>Supreme Court Biennial Appointments and Term Limits Act — S. 5076</h3>
+  <p>Sen. <strong>Sheldon Whitehouse</strong> of Rhode Island, with ten cosponsors, takes the rotation route: a <strong>new justice appointed every two years</strong>, and after 18 years a justice rotates off the appellate docket — only the nine most recently appointed justices hear the Court’s regular cases, while longer-serving justices keep the constitutionally required original-jurisdiction work. No age limit.</p>
+  <p class="status"><strong>Status:</strong> Introduced <strong>July 22, 2026</strong> and referred to the Senate Judiciary Committee. No hearing.</p>
+  <p class="next"><strong>What happens next:</strong> Same cliff as the rest of this section — it dies January 3. Between this bill and Slotkin’s, the 120th Congress starts with two worked-out court-reform vehicles already drafted.</p>
+  <a class="btn navy" href="https://www.congress.gov/bill/119th-congress/senate-bill/5076" target="_blank" rel="noopener">S. 5076 on Congress.gov ↗</a>
+</div>
+
+<h2 class="sec">Rules &amp; comment periods</h2>
+<p class="secintro">Not everything that governs your life is a bill. Agencies write rules, and the comment period is the one moment the public gets a formal say — on the record, where it counts.</p>
+
+<div class="entry">
+  <p class="when">Comment deadline — Monday, February 22, 2027</p>
+  <h3>The child care rule (CCDF) — HHS proposal</h3>
+  <p>The Department of Health and Human Services proposes rewriting the <strong>Child Care and Development Fund</strong> — the federal money that helps working families pay for child care. The headline piece is a new, optional <strong>“parent-based child care”</strong> category: states could pay one married parent to care for their own child while a spouse works at least 35 hours a week. Single parents and unmarried households are left out, there’s no new money in the fund, and the same rule adds a citizenship requirement and a 12-month eligibility cap. It’s a proposal only — nothing is payable. The rule’s own text sets the comment deadline: <strong>February 22, 2027</strong> (most coverage says February 20; the document controls). Federal Register Doc. 2026-26074, docket ACF-2026-0695.</p>
+  <p class="status"><strong>Status:</strong> Proposed rule, comment period open. A final rule is expected in 2027 — and after that, New York’s Office of Children and Family Services decides whether this state opts into the parent-based category at all.</p>
+  <a class="btn primary" href="https://www.regulations.gov/commenton/ACF-2026-0695-0001" target="_blank" rel="noopener">File a comment on Regulations.gov ↗</a>
+  <p>Read it first: <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf" target="_blank" rel="noopener">the proposed rule in the Federal Register</a> · <a href="https://www.regulations.gov/docket/ACF-2026-0695" target="_blank" rel="noopener">the full docket</a> · the deadline is also on the <a href="act.html">Act calendar</a></p>
+</div>
+
+<h2 class="sec">How your members voted</h2>
+<p class="secintro">The scorecard, such as it is so far: the big recorded votes behind the bills above, linked to the official roll calls so you can look up your own member by name. It starts small and grows vote by vote — every entry here is a vote we covered and can show you in the record.</p>
+
+<div class="entry">
+  <ul class="cal">
+    <li><span class="d">House — Monday, December 14, 2026</span><span class="w">The health package (H.R. 2290): 358–6.</span><p>Roll Call 356, on concurring in the Senate amendments with the Health Care Extenders and Improvement Act attached. All six no votes were Republicans; 67 members didn’t vote. <a href="https://clerk.house.gov/Votes/2026356" target="_blank" rel="noopener">The full roll call at the House Clerk</a></p></li>
+    <li><span class="d">House — Thursday, December 17, 2026</span><span class="w">Overriding the Epstein Act II veto: 415–5.</span><p>Roll Call 379. Two-thirds and then some — the five no votes were all Republicans, and 12 members didn’t vote. <a href="https://clerk.house.gov/Votes/2026379" target="_blank" rel="noopener">The full roll call at the House Clerk</a></p></li>
+    <li><span class="d">Senate — Thursday, December 17, 2026</span><span class="w">Overriding the Epstein Act II veto: 98–1.</span><p>Record Vote 316. The lone no was Sen. Tommy Tuberville of Alabama; Sen. Chris Murphy of Connecticut didn’t vote. <a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm" target="_blank" rel="noopener">The full roll call at senate.gov</a></p></li>
+  </ul>
+</div>
+
+<h2 class="sec">Find and contact your members</h2>
+<p class="secintro">Official lookup routes only — no third-party lists, no stale phone numbers. Two minutes, and you’re looking at the people who actually represent you. (There’s also our <a href="contact-your-representatives.html">Contact Your Representatives</a> page, and the Capitol switchboard at <strong>(202) 224-3121</strong> will connect you to any congressional office.)</p>
+
+<div class="entry">
+  <ul class="cal">
+    <li><span class="d">Everyone, every level</span><span class="w">USAGov’s elected-officials finder.</span><p>Federal, state, and local officials from your address, on the government’s own site. <a href="https://www.usa.gov/elected-officials" target="_blank" rel="noopener">usa.gov/elected-officials</a></p></li>
+    <li><span class="d">U.S. House</span><span class="w">Find Your Representative.</span><p>Enter your ZIP and the House matches you to your district and your member’s contact page. <a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">house.gov</a></p></li>
+    <li><span class="d">U.S. Senate</span><span class="w">Contacting U.S. Senators.</span><p>Every senator’s address, phone, and web contact form, by state. <a href="https://www.senate.gov/senators/senators-contact.htm" target="_blank" rel="noopener">senate.gov</a></p></li>
+    <li><span class="d">New York State Senate</span><span class="w">Find My Senator.</span><p>Our home state: match your address to your state senator. <a href="https://www.nysenate.gov/find-my-senator" target="_blank" rel="noopener">nysenate.gov/find-my-senator</a></p></li>
+    <li><span class="d">New York State Assembly</span><span class="w">Assembly Member Search.</span><p>The Assembly’s own member lookup. <a href="https://nyassembly.gov/mem/search/" target="_blank" rel="noopener">nyassembly.gov/mem/search</a></p></li>
+  </ul>
+</div>
+
+<p class="body checked">This page was checked on <strong>December 23, 2026</strong>. Bills move — a signature, a hearing, a reintroduction in the new Congress — and when one does, its card here changes and the date above moves with it. Statuses come from Congress.gov, the House Clerk, the Senate, and the Federal Register; if anything here ever disagrees with those records, the records win and we fix the page. Watching a bill we’re not tracking? <a href="submit-an-issue.html">Tell us</a>.</p>
+
+<div class="share-row" role="group" aria-label="Share this page">
+  <span class="share-label">Share this page — somebody thinks that bill already passed:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fprogressiveconversations.com%2Flegislation.html" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?text=Legislation%20Tracker%20%E2%80%94%20bills%2C%20votes%2C%20and%20where%20things%20stand&amp;url=https%3A%2F%2Fprogressiveconversations.com%2Flegislation.html" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" href="https://wa.me/?text=Legislation%20Tracker%20%E2%80%94%20bills%2C%20votes%2C%20and%20where%20things%20stand%20https%3A%2F%2Fprogressiveconversations.com%2Flegislation.html" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="share-btn" href="https://bsky.app/intent/compose?text=Legislation%20Tracker%20%E2%80%94%20bills%2C%20votes%2C%20and%20where%20things%20stand%20https%3A%2F%2Fprogressiveconversations.com%2Flegislation.html" target="_blank" rel="noopener">Bluesky</a>
+  <a class="share-btn" href="mailto:?subject=Legislation%20Tracker%20%E2%80%94%20Progressive%20Conversations&amp;body=Legislation%20Tracker%20%E2%80%94%20bills%2C%20votes%2C%20and%20where%20things%20stand%20https://progressiveconversations.com/legislation.html">Email</a>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/legislation.html">Copy link</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/legislation.html" data-copied="Copied — paste in Instagram" title="Copies the link — paste it into a Story or post">Instagram</button>
+  <button class="share-btn" type="button" data-copy="https://progressiveconversations.com/legislation.html" data-copied="Copied — paste in TikTok" title="Copies the link — paste it into a TikTok post">TikTok</button>
+  <button class="share-btn" data-share-title="Legislation Tracker — Progressive Conversations" data-share-url="https://progressiveconversations.com/legislation.html">Share</button>
+</div>
+
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Lindon Matthew, LPN — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 23, 2026. Statuses checked December 23, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
