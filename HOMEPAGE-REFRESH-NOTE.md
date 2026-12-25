@@ -375,3 +375,11 @@ the site root) must never be deleted or renamed; full details in
   STATIC — the daily refresh does not regenerate it. Touch it only when a
   hub is added, renamed, or retired; then update the canonical nav and
   `sitemap.xml` in the same push.
+- **Community showcase bands (added Dec 25, 2026, same pass):** two more
+  STATIC homepage sections the daily refresh does not regenerate —
+  `#the-movement` (between the front lead/rail block and `#latest`): four
+  front doors — Movement Directory, Movement Tracker, Act Calendar,
+  Submit Your Story (`submit-an-issue.html`); and `#community-voices`
+  (between `#quotes` and `#one-stop-shop`): the Progressive Media
+  Directory and the Voices card (links to `editions/`). Touch them only
+  when a linked hub changes, in the same push as the change.
