@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>The Issues — A Plain-Language Library — Progressive Conversations</title>
+<meta name="description" content="One explainer per progressive issue: what it is, how it works now, who it hits, what is proposed, the honest counter-argument, and who is working on it. All 48 issues on the Progressive Conversations map, built one a day." />
+<link rel="canonical" href="https://progressiveconversations.com/issues.html" />
+<meta property="og:title" content="The Issues — A Plain-Language Library" />
+<meta property="og:description" content="One explainer per issue — what it is, how it works now, who it hits, what is proposed, the counter-argument, and who is working on it. Every number sourced, every page dated." />
+<meta property="og:url" content="https://progressiveconversations.com/issues.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/cover.png" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="1600" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Issues — A Plain-Language Library" />
+<meta name="twitter:description" content="One explainer per issue — what it is, how it works now, who it hits, what is proposed, the counter-argument, and who is working on it. Every number sourced, every page dated." />
+<meta name="twitter:image" content="https://progressiveconversations.com/cover.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tagline{font-size:1.15rem;font-weight:700;color:var(--ink);margin:10px 0 0}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:6px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+
+  /* Toolkit entries */
+  .story h2.sec{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin:34px 0 4px}
+  .story p.secintro{color:var(--ink2);margin-top:8px}
+  .entry{border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:16px}
+  .entry h3{font-size:1.18rem;font-weight:800;margin:0 0 6px}
+  .entry p{margin:6px 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry p strong{color:var(--ink)}
+  .entry .btn{margin-top:10px}
+  .entry .when{font-family:"Archivo",sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+  .entry ul{margin:6px 0;padding-left:1.15em;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .entry li{margin:4px 0}
+  .entry li strong{color:var(--ink)}
+  .script{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:var(--radius);padding:14px 18px;margin:12px 0}
+  .script p{margin:6px 0;color:var(--ink);font-size:1rem;line-height:1.6}
+  .script .lbl{font-family:"Archivo",sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+  .fill{color:var(--gold);font-weight:700}
+  .cal{list-style:none;margin:6px 0 0;padding:0}
+  .cal li{padding:12px 0;border-top:1px solid var(--line)}
+  .cal li:first-child{border-top:none;padding-top:4px}
+  .cal .d{display:block;font-family:"Archivo",sans-serif;font-weight:800;color:var(--gold);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 2px}
+  .cal .w{font-weight:700;color:var(--ink)}
+  .cal p{margin:2px 0 0;color:var(--ink2);font-size:1rem;line-height:1.55}
+  .cal a{font-weight:700}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Friday, December 25, 2026 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tagline">One stop shop for all things progressive.</p>
+<p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
+<p class="byline">By <strong>Progressive Conversations</strong> · TikTok @progressiveconversations</p></div></div></div></header>
+<nav class="main" aria-label="Site sections"><div class="wrap">
+  <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/narrative-scoreboard.html">Scoreboard</a><a href="https://progressiveconversations.com/whos-pushing-this.html">Who’s Pushing This?</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/media-directory.html">Media Directory</a><a href="https://progressiveconversations.com/act.html">Act</a><a href="https://progressiveconversations.com/vote.html">Vote</a><a href="https://progressiveconversations.com/know-your-rights.html">Know Your Rights</a><a href="https://progressiveconversations.com/legislation.html">Legislation</a><a href="https://progressiveconversations.com/toolkits.html">Toolkits</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a><a href="https://progressiveconversations.com/search.html">Search</a>
+  <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+</div></nav>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
+<div class="kicker">The Issues · A Plain-Language Library</div>
+<h1>The Issues</h1>
+<p class="dek">One page per issue, written to be used: what the issue is, how it works right now, who it hits, what’s actually proposed, the honest counter-argument, and who’s working on it — every number sourced, every page carrying the date it was last verified.</p>
+<p class="body checked">The library is built one explainer a day, in the order of our standing <a href="https://progressiveconversations.com/start-here.html">issue map</a>’s build queue — least-recently-covered first, so the gaps get filled before the greatest hits get polished. Issues with a finished explainer link to it; the rest are listed so you can see the whole map, and each links here as its page is built.</p>
+
+<h2 class="sec">Economic Justice &amp; Labor</h2>
+<ul>
+<li><strong><a href="issues/living-wage.html">Living Wage</a></strong> — Raising the federal minimum wage and tying it to inflation so workers can meet basic costs of living.</li>
+<li><strong>Wealth &amp; Tax Reform</strong> — Higher taxes on billionaires and large corporations, eliminating tax loopholes (such as stepped-up basis), using tax policy to reduce income inequality.</li>
+<li><strong>Labor Rights</strong> — Strengthening protections for workers to organize, join unions, and engage in collective bargaining.</li>
+<li><strong>Antitrust Enforcement</strong> — Breaking up corporate monopolies and regulating markets to curb excessive corporate power and protect consumers.</li>
+<li><strong>Social Safety Net &amp; Retirement</strong> — Expanding and protecting Social Security, SNAP, unemployment insurance, and paid family and medical leave.</li>
+<li><strong>Housing Affordability</strong> — Increasing the supply of affordable housing, expanding renter protections, and ending homelessness through public investment.</li>
+<li><strong>Consumer Protection &amp; Financial Regulation</strong> — Defending the CFPB, fighting predatory lending and junk fees, regulating banks and Wall Street, and public or postal banking.</li>
+<li><strong>Rural &amp; Agricultural America</strong> — Farmworkers’ rights, fair food systems, rural hospitals, and rural broadband — the movement’s rural wing.</li>
+</ul>
+
+<h2 class="sec">Healthcare</h2>
+<ul>
+<li><strong>Universal Healthcare</strong> — Single-payer (Medicare for All) — healthcare as a human right without out-of-pocket costs at the point of service.</li>
+<li><strong>Prescription Drug Costs</strong> — Government negotiation of lower drug prices and caps on essential medications.</li>
+<li><strong>Reproductive Rights</strong> — Federal protections for abortion access, contraception, and reproductive healthcare.</li>
+<li><strong>Mental Health</strong> — Expanding funding and access to mental health care and addiction treatment.</li>
+<li><strong>Public Health</strong> — Pandemic preparedness, medical research funding, and the public-health agencies and infrastructure themselves.</li>
+<li><strong>Care Economy</strong> — Elder care, home care, long-term care, and the caregiving workforce — wages, staffing, and paid leave for the people who do the caring.</li>
+</ul>
+
+<h2 class="sec">Climate &amp; Environment</h2>
+<ul>
+<li><strong>Clean Energy Transition</strong> — Rapid move from fossil fuels to renewables toward net-zero, often framed as a Green New Deal.</li>
+<li><strong>Environmental Justice</strong> — Directing clean energy investment and pollution remediation to low-income communities and communities of color.</li>
+<li><strong>Green Jobs</strong> — High-paying, unionized jobs in clean energy, sustainable agriculture, and public infrastructure.</li>
+<li><strong>Corporate Accountability</strong> — Holding polluters financially accountable; protecting public lands, waterways, and national parks.</li>
+</ul>
+
+<h2 class="sec">Civil Rights &amp; Social Justice</h2>
+<ul>
+<li><strong>Racial Justice</strong> — Addressing systemic racism, closing the racial wealth gap, investing in historically marginalized communities — and reparations as a named policy debate.</li>
+<li><strong>Arts &amp; Culture</strong> — Public funding for the arts, humanities, and cultural institutions as public goods.</li>
+<li><strong>LGBTQ+ Rights</strong> — Federal non-discrimination protections (Equality Act), protecting transgender rights and healthcare.</li>
+<li><strong>Gender Equity</strong> — Closing the gender pay gap; combating workplace discrimination and harassment.</li>
+<li><strong>Indigenous Rights</strong> — Tribal sovereignty, honoring federal treaties, protecting Indigenous lands and communities.</li>
+<li><strong>Disability Rights</strong> — Accessibility standards, healthcare support, and employment protections.</li>
+</ul>
+
+<h2 class="sec">Criminal Justice &amp; Legal Reform</h2>
+<ul>
+<li><strong>Ending Mass Incarceration</strong> — Eliminating mandatory minimums, phasing out private prisons, reducing incarceration for nonviolent offenses.</li>
+<li><strong>Police Reform</strong> — Accountability, transparency, independent oversight; shifting some funding toward community-based crisis intervention.</li>
+<li><strong>Drug Policy</strong> — Federal cannabis legalization, expunging past marijuana convictions, treating substance abuse as a public health issue.</li>
+<li><strong>Abolishing the Death Penalty</strong> — Ending capital punishment at federal and state levels.</li>
+<li><strong>Gun Violence Prevention</strong> — Universal background checks, red flag laws, bans on assault-style weapons.</li>
+<li><strong>Surveillance &amp; Police Technology</strong> — Facial recognition, data brokers selling to law enforcement, and warrantless government surveillance (FISA).</li>
+</ul>
+
+<h2 class="sec">Education</h2>
+<ul>
+<li><strong>Public Education Funding</strong> — More federal funding for K–12 public schools, raising teacher pay, opposing private school vouchers.</li>
+<li><strong>Higher Education</strong> — Tuition-free public colleges, universities, and trade schools for working-class families.</li>
+<li><strong>Student Debt Relief</strong> — Canceling or significantly reducing federal student loan debt.</li>
+<li><strong>Universal Pre-K &amp; Childcare</strong> — Affordable, universally accessible early childhood education and childcare.</li>
+<li><strong>Free Expression in Education</strong> — Fighting book bans, curriculum censorship, and attacks on academic freedom.</li>
+</ul>
+
+<h2 class="sec">Democracy &amp; Governance</h2>
+<ul>
+<li><strong>Voting Rights</strong> — Expanding ballot access, automatic voter registration, restoring the Voting Rights Act, ending partisan gerrymandering.</li>
+<li><strong>Campaign Finance Reform</strong> — Overturning Citizens United, curbing corporate money and Super PACs, publicly funded elections.</li>
+<li><strong>Anti-Corruption &amp; Ethics</strong> — Banning congressional stock trading, restricting lobbying by former officials, binding ethics codes for the Supreme Court.</li>
+<li><strong>Structural Reforms</strong> — Filibuster, Supreme Court expansion, D.C. and Puerto Rico statehood, Electoral College reform or abolition.</li>
+<li><strong>Media Democracy</strong> — Media ownership and consolidation, public media funding, and the survival of local news as democratic infrastructure.</li>
+</ul>
+
+<h2 class="sec">Immigration &amp; Foreign Policy</h2>
+<ul>
+<li><strong>Humane Immigration Reform</strong> — Pathway to citizenship (including Dreamers), protecting asylum seekers, reforming or demilitarizing immigration enforcement.</li>
+<li><strong>Diplomacy Over Intervention</strong> — Ending “forever wars,” prioritizing diplomacy and human rights, curbing unilateral military interventions.</li>
+<li><strong>Defense Spending</strong> — Reducing the Pentagon budget and reallocating funds to domestic programs, infrastructure, and diplomacy.</li>
+<li><strong>Foreign Aid &amp; Humanitarian Policy</strong> — What aid actually does on the ground, and what cutting it costs in lives and stability.</li>
+<li><strong>Fair Trade</strong> — Trade policy that protects workers, farmers, and the environment at home and abroad instead of privileging corporate rights.</li>
+</ul>
+
+<h2 class="sec">Technology &amp; Data Privacy</h2>
+<ul>
+<li><strong>Digital Privacy</strong> — Strong federal data privacy protections; restricting how tech companies collect and monetize personal data.</li>
+<li><strong>AI &amp; Platform Regulation</strong> — Safety, transparency, and labor standards for AI; regulating big tech platforms to protect children and prevent monopolies.</li>
+<li><strong>Net Neutrality</strong> — Broadband as a public utility; equal access; no ISP throttling.</li>
+</ul>
+
+<p class="checked">Last verified: <strong>December 25, 2026</strong>. The map is the whole movement as we cover it — if an issue belongs here and isn’t, <a href="https://progressiveconversations.com/submit-an-issue.html">send it in</a>.</p>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
+</main>
+
+
+<footer class="site"><div class="wrap">
+<p>Progressive political commentary by Progressive Conversations — New York State. Democracy, voting rights, healthcare access, workers’ rights, housing, and government accountability.</p>
+<p><a href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe to The Morning Progressive ↗</a> · <a href="https://open.spotify.com/show/6FqTnNeYfcLupNQWJHWwlm" target="_blank" rel="noopener">The Morning Progressive on Spotify ↗</a></p>
+<p class="fine">Page published December 25, 2026. Checked December 25, 2026.</p>
+</div></footer>
+<script>
+(function(){
+  function copyText(t, btn){
+    function done(){ var o=btn.textContent; btn.textContent=btn.getAttribute('data-copied')||'Copied \u2713'; setTimeout(function(){btn.textContent=o;},2000); }
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(ta); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); }
+    else fallback();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ copyText(b.getAttribute('data-copy'), b); }); });
+  document.querySelectorAll('[data-share-url]').forEach(function(b){ b.addEventListener('click', function(){
+    var u=b.getAttribute('data-share-url'), t=b.getAttribute('data-share-title');
+    if(navigator.share){ navigator.share({title:t, text:t, url:u}).catch(function(){}); }
+    else copyText(u, b);
+  }); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
