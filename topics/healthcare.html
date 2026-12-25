@@ -295,6 +295,23 @@
   .verdict-badge{border-radius:2px}
   footer{border-top:3px solid var(--navy)}
   footer.site{border-top:3px solid var(--navy)}
+
+  /* Mobile nav collapse (Dec 25, 2026) */
+  .mnav-bar{display:none}
+  .mnav-links{display:contents}
+  @media(max-width:700px){
+    nav.main .wrap{flex-direction:column;flex-wrap:nowrap;padding-top:0;padding-bottom:0}
+    .mnav-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:52px}
+    nav.main a.mnav-brand{font-weight:900;font-size:1.02rem;letter-spacing:-.01em;white-space:nowrap}
+    nav.main a.mnav-brand span{color:var(--navy)}
+    .mnav-actions{display:flex;align-items:center;gap:8px;flex:none}
+    nav.main a.mnav-sub{background:var(--yellow);color:var(--yellow-ink);padding:9px 12px}
+    .mnav-toggle{font-family:"Archivo",sans-serif;font-weight:800;font-size:.92rem;line-height:1;padding:10px 14px;min-height:42px;border:1.5px solid var(--ink);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
+    .mnav-links{display:none}
+    nav.main.mnav-open .mnav-links{display:flex;flex-direction:column;gap:2px;padding:4px 0 10px}
+    nav.main.mnav-open .mnav-links a{display:block;padding:11px 8px;border-top:1px solid var(--line);white-space:normal}
+    nav.main.mnav-open .mnav-links a.cta{margin:8px 0 2px;text-align:center;border-top:0}
+  }
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#051E47">
@@ -307,9 +324,12 @@
 <p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
 <p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
 <nav class="main" aria-label="Site sections"><div class="wrap">
+  <div class="mnav-bar"><a class="mnav-brand" href="https://progressiveconversations.com/">Progressive <span>Conversations</span></a><span class="mnav-actions"><a class="mnav-sub" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe</a><button class="mnav-toggle" type="button" aria-expanded="false" aria-controls="mnavLinks">Menu</button></span></div>
+  <div class="mnav-links" id="mnavLinks">
   <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/narrative-scoreboard.html">Scoreboard</a><a href="https://progressiveconversations.com/whos-pushing-this.html">Who’s Pushing This?</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/media-directory.html">Media Directory</a><a href="https://progressiveconversations.com/act.html">Act</a><a href="https://progressiveconversations.com/vote.html">Vote</a><a href="https://progressiveconversations.com/know-your-rights.html">Know Your Rights</a><a href="https://progressiveconversations.com/legislation.html">Legislation</a><a href="https://progressiveconversations.com/toolkits.html">Toolkits</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a><a href="https://progressiveconversations.com/search.html">Search</a>
   <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
-</div></nav>
+</div>
+  </div></nav>
 <main class="story">
 <p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
 <div class="kicker">Topic · Healthcare</div>
@@ -406,5 +426,9 @@
 <p class="fine">Page published December 18, 2026.</p>
 </div></footer>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+
+<script>
+(function(){var t=document.querySelector(".mnav-toggle");if(!t||!t.closest)return;var nav=t.closest("nav.main");if(!nav)return;t.addEventListener("click",function(){var open=nav.classList.toggle("mnav-open");t.setAttribute("aria-expanded",open?"true":"false");t.textContent=open?"Close":"Menu";});})();
+</script>
 </body>
 </html>

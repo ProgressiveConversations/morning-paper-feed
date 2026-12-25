@@ -284,6 +284,31 @@
   .searchband-note{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--ink2);margin:10px 0 0}
   .searchband-note a{color:var(--navy);font-weight:800;text-decoration:none;border-bottom:3px solid var(--yellow);padding-bottom:1px}
   @media(max-width:560px){.searchband-row{flex-direction:column}}
+
+  /* Mobile nav collapse (Dec 25, 2026) */
+  .mnav-bar{display:none}
+  .mnav-links{display:contents}
+  @media(max-width:700px){
+    nav.main .wrap{flex-direction:column;flex-wrap:nowrap;padding-top:0;padding-bottom:0}
+    .mnav-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:52px}
+    nav.main a.mnav-brand{font-weight:900;font-size:1.02rem;letter-spacing:-.01em;white-space:nowrap}
+    nav.main a.mnav-brand span{color:var(--navy)}
+    .mnav-actions{display:flex;align-items:center;gap:8px;flex:none}
+    nav.main a.mnav-sub{background:var(--yellow);color:var(--yellow-ink);padding:9px 12px}
+    .mnav-toggle{font-family:"Archivo",sans-serif;font-weight:800;font-size:.92rem;line-height:1;padding:10px 14px;min-height:42px;border:1.5px solid var(--ink);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
+    .mnav-links{display:none}
+    nav.main.mnav-open .mnav-links{display:flex;flex-direction:column;gap:2px;padding:4px 0 10px}
+    nav.main.mnav-open .mnav-links a{display:block;padding:11px 8px;border-top:1px solid var(--line);white-space:normal}
+    nav.main.mnav-open .mnav-links a.cta{margin:8px 0 2px;text-align:center;border-top:0}
+  }
+
+  /* Mobile one-stop-shop compact link list (Dec 25, 2026) */
+  @media(max-width:700px){
+    #one-stop-shop .dives{grid-template-columns:1fr 1fr;gap:2px 18px;margin-top:12px}
+    #one-stop-shop .dive{border:0;border-top:2px solid var(--navy);border-radius:0;background:transparent;padding:10px 0 6px}
+    #one-stop-shop .dive h3{font-size:.98rem;margin:0;line-height:1.25}
+    #one-stop-shop .dive p{display:none}
+  }
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#051E47">
@@ -309,19 +334,14 @@
 
 
 <nav class="main" aria-label="Site sections"><div class="wrap">
+  <div class="mnav-bar"><a class="mnav-brand" href="index.html">Progressive <span>Conversations</span></a><span class="mnav-actions"><a class="mnav-sub" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe</a><button class="mnav-toggle" type="button" aria-expanded="false" aria-controls="mnavLinks">Menu</button></span></div>
+  <div class="mnav-links" id="mnavLinks">
   <a href="#latest">Latest</a><a href="stories/">Stories</a><a href="comics.html">Comics</a><a href="topics/">Topics</a><a href="claims-checked.html">Claims, Checked</a><a href="narrative-scoreboard.html">Scoreboard</a><a href="whos-pushing-this.html">Who’s Pushing This?</a><a href="series/">Series</a><a href="new-york.html">New York</a><a href="start-here.html">Start Here</a><a href="#morning-paper">The Morning Progressive</a><a href="#deep-dives">Deep Dives</a><a href="#fact-checks">Fact-checks</a><a href="#quotes">Quotes &amp; video</a><a href="#podcast">Podcast</a><a href="#about">About</a><a href="#follow">Follow</a>
   <a href="contact-your-representatives.html">Contact Your Reps</a><a href="submit-a-fact-check.html">Submit a Fact-Check</a><a href="submit-an-issue.html">Raise an Issue</a><a href="movement.html">The Movement</a><a href="find-help.html">Find Help</a>
   <a href="directory.html">Directory</a><a href="media-directory.html">Media Directory</a><a href="act.html">Act</a><a href="vote.html">Vote</a><a href="know-your-rights.html">Know Your Rights</a><a href="legislation.html">Legislation</a><a href="toolkits.html">Toolkits</a><a href="search.html">Search</a>
   <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
-</div></nav>
-<div class="searchband"><div class="wrap">
-  <form action="search.html" method="get" role="search" class="searchband-form">
-    <label for="hp-q">Search Progressive Conversations</label>
-    <div class="searchband-row"><input id="hp-q" name="q" type="search" placeholder="Stories, fact-checks, narratives, groups, help…" autocomplete="off"><button type="submit">Search</button></div>
-  </form>
-  <p class="searchband-note">Every story, fact-check, edition and listing on this site — plus <a href="directory.html">The Movement Directory</a>: the unions, parties and groups building the movement, in one searchable list.</p>
-</div></div>
-
+</div>
+  </div></nav>
 <main>
   <div class="front"><div class="wrap">
     <div class="front-grid">
@@ -373,34 +393,6 @@
     </div>
   </div></div>
   <hr class="rule-thin" style="max-width:1120px;margin:22px auto 0">
-
-  <section id="the-movement"><div class="wrap">
-    <div class="sec-head"><div><div class="kicker">The community</div><h2>The Movement</h2></div></div>
-    <p class="sec-sub">The paper reports the fights. This is where the movement itself lives — the groups doing the work, the tracker that follows what they’re building, the calendar of what’s next, and the door for your story.</p>
-    <div class="dives">
-      <article class="dive">
-        <h3><a class="card-link" href="directory.html">Movement Directory</a></h3>
-        <p>230 groups building the movement — unions, parties, PACs, and membership organizations — in one searchable list, every one verified. Find your people, wherever you are.</p>
-        <p><a href="directory.html">Find your people →</a></p>
-      </article>
-      <article class="dive">
-        <h3><a class="card-link" href="movement.html">Movement Tracker</a></h3>
-        <p>Updated daily: the PACs, unions, parties, and organizations progressives are building right now — verified against FEC filings and the organizations themselves.</p>
-        <p><a href="movement.html">Follow the tracker →</a></p>
-      </article>
-      <article class="dive">
-        <h3><a class="card-link" href="act.html">Act Calendar</a></h3>
-        <p>Open public comment deadlines, elections, gatherings, and fights that need people — every date verified against an official source before it’s listed.</p>
-        <p><a href="act.html">See what’s coming up →</a></p>
-      </article>
-      <article class="dive">
-        <h3><a class="card-link" href="submit-an-issue.html">Submit Your Story</a></h3>
-        <p>A hospital closing. A landlord who won’t fix the heat. A workplace that steals wages. If it’s happening to you or your neighbors, it belongs on the record — raise it here, and it feeds the paper’s reporting.</p>
-        <p><a href="submit-an-issue.html">Tell your story →</a></p>
-      </article>
-    </div>
-  </div></section>
-  <hr class="rule-thin" style="max-width:1120px;margin:0 auto">
 
   <section id="latest"><div class="wrap">
     <div class="sec-head"><div><div class="kicker">From the feed</div><h2>Latest conversations</h2></div></div>
@@ -469,6 +461,9 @@
       
     </div>
   </div></section>
+  <hr class="rule-thin" style="max-width:1120px;margin:0 auto">
+
+  
 
   <section class="paper" id="morning-paper"><div class="wrap">
     <div class="paper-grid">
@@ -494,6 +489,48 @@
         <p class="sub-note">One email a day, free. The full back catalogue — 194 editions and counting — is mirrored on Substack, so the archive survives whatever any single platform decides.</p>
       </div>
     </div>
+  </div></section>
+
+  <section id="the-movement"><div class="wrap">
+    <div class="sec-head"><div><div class="kicker">The community</div><h2>The Movement</h2></div></div>
+    <p class="sec-sub">The paper reports the fights. This is where the movement itself lives — the groups doing the work, the tracker that follows what they’re building, the calendar of what’s next, and the door for your story.</p>
+    <div class="dives">
+      <article class="dive">
+        <h3><a class="card-link" href="directory.html">Movement Directory</a></h3>
+        <p>230 groups building the movement — unions, parties, PACs, and membership organizations — in one searchable list, every one verified. Find your people, wherever you are.</p>
+        <p><a href="directory.html">Find your people →</a></p>
+      </article>
+      <article class="dive">
+        <h3><a class="card-link" href="movement.html">Movement Tracker</a></h3>
+        <p>Updated daily: the PACs, unions, parties, and organizations progressives are building right now — verified against FEC filings and the organizations themselves.</p>
+        <p><a href="movement.html">Follow the tracker →</a></p>
+      </article>
+      <article class="dive">
+        <h3><a class="card-link" href="act.html">Act Calendar</a></h3>
+        <p>Open public comment deadlines, elections, gatherings, and fights that need people — every date verified against an official source before it’s listed.</p>
+        <p><a href="act.html">See what’s coming up →</a></p>
+      </article>
+      <article class="dive">
+        <h3><a class="card-link" href="submit-an-issue.html">Submit Your Story</a></h3>
+        <p>A hospital closing. A landlord who won’t fix the heat. A workplace that steals wages. If it’s happening to you or your neighbors, it belongs on the record — raise it here, and it feeds the paper’s reporting.</p>
+        <p><a href="submit-an-issue.html">Tell your story →</a></p>
+      </article>
+    </div>
+    <div class="sec-head" style="margin-top:30px"><div><div class="kicker">Community voices</div><h2 style="font-size:1.35rem">The movement, in its own words</h2></div></div>
+    <p class="sec-sub">Progressive Conversations doesn’t speak for the movement — it amplifies it. The independent press covering these fights, and the people living them, in their own words.</p>
+    <div class="dives">
+      <article class="dive">
+        <h3><a class="card-link" href="media-directory.html">Progressive Media Directory</a></h3>
+        <p>The community’s own press: 145 independent outlets — newsrooms, newsletters, podcasts, and video creators — doing the reporting worth reading, watching, and hearing, organized by the beat they cover.</p>
+        <p><a href="media-directory.html">Browse the media directory →</a></p>
+      </article>
+      <article class="dive">
+        <h3><a class="card-link" href="editions/">Voices, Every Morning</a></h3>
+        <p>Every edition of The Morning Progressive carries Voices — organizers, workers, nurses, and neighbors quoted word-for-word, with the context of what they were answering and a follow line to their own work.</p>
+        <p><a href="editions/">Read the Voices →</a></p>
+      </article>
+    </div>
+    <span id="community-voices" aria-hidden="true"></span>
   </div></section>
 
   <section id="deep-dives"><div class="wrap">
@@ -661,22 +698,7 @@
     </div>
   </div></section>
 
-  <section id="community-voices"><div class="wrap">
-    <div class="sec-head"><div><div class="kicker">Community voices</div><h2>The movement, in its own words</h2></div></div>
-    <p class="sec-sub">Progressive Conversations doesn’t speak for the movement — it amplifies it. The independent press covering these fights, and the people living them, in their own words.</p>
-    <div class="dives">
-      <article class="dive">
-        <h3><a class="card-link" href="media-directory.html">Progressive Media Directory</a></h3>
-        <p>The community’s own press: 145 independent outlets — newsrooms, newsletters, podcasts, and video creators — doing the reporting worth reading, watching, and hearing, organized by the beat they cover.</p>
-        <p><a href="media-directory.html">Browse the media directory →</a></p>
-      </article>
-      <article class="dive">
-        <h3><a class="card-link" href="editions/">Voices, Every Morning</a></h3>
-        <p>Every edition of The Morning Progressive carries Voices — organizers, workers, nurses, and neighbors quoted word-for-word, with the context of what they were answering and a follow line to their own work.</p>
-        <p><a href="editions/">Read the Voices →</a></p>
-      </article>
-    </div>
-  </div></section>
+  
   <hr class="rule-thin" style="max-width:1120px;margin:0 auto">
 
 
@@ -876,6 +898,10 @@
 </script>
 
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+
+<script>
+(function(){var t=document.querySelector(".mnav-toggle");if(!t||!t.closest)return;var nav=t.closest("nav.main");if(!nav)return;t.addEventListener("click",function(){var open=nav.classList.toggle("mnav-open");t.setAttribute("aria-expanded",open?"true":"false");t.textContent=open?"Close":"Menu";});})();
+</script>
 </body>
 </html>
 

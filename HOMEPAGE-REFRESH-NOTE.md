@@ -411,3 +411,36 @@ the site root) must never be deleted or renamed; full details in
   (between `#quotes` and `#one-stop-shop`): the Progressive Media
   Directory and the Voices card (links to `editions/`). Touch them only
   when a linked hub changes, in the same push as the change.
+
+## Addendum — Dec 25, 2026 (evening): mobile declutter pass
+
+Lindon approved all five fixes from the mobile clutter audit
+(`~/workspace/proactivity/mobile-clutter-audit-2026-12-25.md`). What changed,
+and what the daily refresh must preserve:
+
+- **Mobile nav collapse (all 49 `nav.main` pages).** The nav now opens with a
+  `.mnav-bar` (brand + Subscribe + Menu button) and wraps the links in
+  `.mnav-links` (id `mnavLinks`), plus a small vanilla toggle script before
+  `</body>` and a `/* Mobile nav collapse */` CSS block at the end of the main
+  `<style>`. Desktop is unchanged (`.mnav-links{display:contents}`). If a nav
+  is ever rebuilt, reproduce this wrapper too — do not ship a bare link list.
+- **Homepage section order is now:** front (lead + rail) → `#latest` →
+  `#morning-paper` → `#the-movement` (merged community band) → `#deep-dives`
+  → `#fact-checks` → `#quotes` → `#one-stop-shop` → `#about`. The standalone
+  search band under the nav is GONE (the nav keeps its Search link) — do not
+  re-add it.
+- **The two community bands are merged.** `#the-movement` now sits directly
+  after `#morning-paper` and contains BOTH sets of cards: the four Movement
+  front doors, then a "Community voices" sub-head with the Media Directory
+  and Voices cards, plus an empty `#community-voices` anchor span so the old
+  anchor still resolves. There is no longer a separate `#community-voices`
+  section. Still STATIC — the refresh does not regenerate it.
+- **One Stop Shop on mobile** is a compact two-column link list via CSS only
+  (`#one-stop-shop` rules at the end of the homepage `<style>`); the 20 cards
+  and their text are unchanged on desktop.
+- **Claims, Checked:** "How we rate" is now a closed-by-default
+  `<details class="explainer rate-accordion">`; the search + verdict chips sit
+  in a sticky `.shelf-tools` bar on mobile.
+- **Both directories:** on mobile the `.searchbox` is a slim sticky toolbar
+  (top offset 56px, under the collapsed nav) and `.chips` is a single
+  horizontally scrollable row.

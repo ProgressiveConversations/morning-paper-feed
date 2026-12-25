@@ -299,6 +299,39 @@
   .verdict-badge{border-radius:2px}
   footer{border-top:3px solid var(--navy)}
   footer.site{border-top:3px solid var(--navy)}
+
+  /* Mobile nav collapse (Dec 25, 2026) */
+  .mnav-bar{display:none}
+  .mnav-links{display:contents}
+  @media(max-width:700px){
+    nav.main .wrap{flex-direction:column;flex-wrap:nowrap;padding-top:0;padding-bottom:0}
+    .mnav-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:52px}
+    nav.main a.mnav-brand{font-weight:900;font-size:1.02rem;letter-spacing:-.01em;white-space:nowrap}
+    nav.main a.mnav-brand span{color:var(--navy)}
+    .mnav-actions{display:flex;align-items:center;gap:8px;flex:none}
+    nav.main a.mnav-sub{background:var(--yellow);color:var(--yellow-ink);padding:9px 12px}
+    .mnav-toggle{font-family:"Archivo",sans-serif;font-weight:800;font-size:.92rem;line-height:1;padding:10px 14px;min-height:42px;border:1.5px solid var(--ink);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
+    .mnav-links{display:none}
+    nav.main.mnav-open .mnav-links{display:flex;flex-direction:column;gap:2px;padding:4px 0 10px}
+    nav.main.mnav-open .mnav-links a{display:block;padding:11px 8px;border-top:1px solid var(--line);white-space:normal}
+    nav.main.mnav-open .mnav-links a.cta{margin:8px 0 2px;text-align:center;border-top:0}
+  }
+
+  /* How-we-rate accordion + sticky mobile filter bar (Dec 25, 2026) */
+  .rate-accordion{padding:0}
+  .rate-accordion summary.rate-summary{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.15rem;color:var(--ink);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px;min-height:44px}
+  .rate-accordion summary.rate-summary::-webkit-details-marker{display:none}
+  .rate-accordion summary.rate-summary::after{content:"\25BE";color:var(--gold);font-size:1.2rem;line-height:1}
+  .rate-accordion[open] summary.rate-summary::after{content:"\25B4"}
+  .rate-accordion[open]{padding-bottom:18px}
+  .rate-accordion>*:not(summary){margin-left:18px;margin-right:18px}
+  @media(max-width:700px){
+    .shelf-tools{position:sticky;top:56px;z-index:15;background:var(--bg);padding:10px 0 6px;margin-top:10px;border-bottom:1px solid var(--line)}
+    .shelf-tools .chips{flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
+    .shelf-tools .chips::-webkit-scrollbar{display:none}
+    .shelf-tools .chip-btn{flex:0 0 auto;white-space:nowrap}
+    .story-search{padding:10px 12px}
+  }
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#051E47">
@@ -311,9 +344,12 @@
 <p class="tag">Sharp commentary, checked facts. How policy actually lands on nurses, workers, and families — and the people in power who’d rather you didn’t look too closely.</p>
 <p class="byline">By <strong>Lindon Matthew</strong> — Licensed Practical Nurse, New York State · TikTok @progressiveconversations</p></div></div></div></header>
 <nav class="main" aria-label="Site sections"><div class="wrap">
+  <div class="mnav-bar"><a class="mnav-brand" href="https://progressiveconversations.com/">Progressive <span>Conversations</span></a><span class="mnav-actions"><a class="mnav-sub" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe</a><button class="mnav-toggle" type="button" aria-expanded="false" aria-controls="mnavLinks">Menu</button></span></div>
+  <div class="mnav-links" id="mnavLinks">
   <a href="https://progressiveconversations.com/">Home</a><a href="https://progressiveconversations.com/stories/">Stories</a><a href="https://progressiveconversations.com/comics.html">Comics</a><a href="https://progressiveconversations.com/topics/">Topics</a><a href="https://progressiveconversations.com/claims-checked.html">Claims, Checked</a><a href="https://progressiveconversations.com/narrative-scoreboard.html">Scoreboard</a><a href="https://progressiveconversations.com/whos-pushing-this.html">Who’s Pushing This?</a><a href="https://progressiveconversations.com/series/">Series</a><a href="https://progressiveconversations.com/new-york.html">New York</a><a href="https://progressiveconversations.com/start-here.html">Start Here</a><a href="https://progressiveconversations.com/movement.html">The Movement</a><a href="https://progressiveconversations.com/directory.html">Directory</a><a href="https://progressiveconversations.com/media-directory.html">Media Directory</a><a href="https://progressiveconversations.com/act.html">Act</a><a href="https://progressiveconversations.com/vote.html">Vote</a><a href="https://progressiveconversations.com/know-your-rights.html">Know Your Rights</a><a href="https://progressiveconversations.com/legislation.html">Legislation</a><a href="https://progressiveconversations.com/toolkits.html">Toolkits</a><a href="https://progressiveconversations.com/find-help.html">Find Help</a><a href="https://progressiveconversations.com/search.html">Search</a>
   <a class="cta" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe ↗</a>
-</div></nav>
+</div>
+  </div></nav>
 <main class="story">
 <p><a class="back-link" href="https://progressiveconversations.com/">← Back to progressiveconversations.com</a></p>
 <div class="kicker">Fact-checks · The Full Catalogue</div>
@@ -324,8 +360,8 @@
   <h2>Claims get checked one at a time. Narratives run for years.</h2>
   <p>The <a href="https://progressiveconversations.com/narrative-scoreboard.html"><strong>Narrative Scoreboard</strong></a> rolls every major checker’s ratings on a storyline’s claims into one score — with the check count printed next to it, and the card left honestly blank when there aren’t enough checks yet. Five narratives are on the pilot board.</p>
 </div>
-<div class="explainer">
-  <h2>How we rate</h2>
+<details class="explainer rate-accordion">
+  <summary class="rate-summary">How we rate</summary>
   <p>Every check gets one badge from the same ladder — the same scale on every claim, so once you learn it you can read any verdict at a glance. The check’s own words still run under the badge; the ladder just holds us to the same yardstick every time. And there are no number scores: a claim isn’t 30 percent false, and a made-up precision helps nobody. The badge and the receipts are the rating.</p>
   <ul style="margin:10px 0 0;padding-left:20px">
     <li><strong>True</strong> — it checks out, all of it, against the primary sources.</li>
@@ -336,7 +372,7 @@
     <li><strong>False</strong> — it didn’t happen, it isn’t so, or the record says the opposite.</li>
     <li><strong>Manufactured</strong> — made up: an invented quote, a fabricated total, media created or stitched together to deceive.</li>
   </ul>
-</div>
+</details>
 <div class="shelf-tools">
 <input class="story-search" id="storySearch" type="search" placeholder="Search checked claims — try “Mamdani”, “welfare”, “Epstein”…" aria-label="Search checked claims">
 <div class="chips" role="group" aria-label="Filter by verdict" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px">
@@ -822,5 +858,9 @@
 <p class="fine">Page published December 18, 2026.</p>
 </div></footer>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+
+<script>
+(function(){var t=document.querySelector(".mnav-toggle");if(!t||!t.closest)return;var nav=t.closest("nav.main");if(!nav)return;t.addEventListener("click",function(){var open=nav.classList.toggle("mnav-open");t.setAttribute("aria-expanded",open?"true":"false");t.textContent=open?"Close":"Menu";});})();
+</script>
 </body>
 </html>
