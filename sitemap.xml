@@ -899,4 +899,34 @@
   <url><loc>https://progressiveconversations.com/editions/2026-12-24.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://progressiveconversations.com/stories/omar-kaye-reel-factcheck.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://progressiveconversations.com/stories/felkin-1879-caesarean-factcheck.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url>
+    <loc>https://progressiveconversations.com/act.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://progressiveconversations.com/vote.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://progressiveconversations.com/know-your-rights.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://progressiveconversations.com/legislation.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://progressiveconversations.com/toolkits.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

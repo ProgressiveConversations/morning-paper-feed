@@ -350,3 +350,28 @@ standalone story pushes), submit the live URLs with
 (`0c56a8983a87728c664059c5f1e99261f562c445f0f7ed6671b1e91a27650466.txt` at
 the site root) must never be deleted or renamed; full details in
 `~/workspace/progressive-conversations/indexnow/README.md`.
+
+## Standing: canonical hub nav + "The one stop shop" homepage section (added Dec 25, 2026, Lindon's "switch on the plumbing" pass)
+
+- **Canonical nav.** Every hub/template page (root hubs, `topics/`, `series/`,
+  `stories/index.html`, `editions/index.html`) now carries the SAME
+  `nav.main` — the absolute-URL pattern first used on the Dec 23–25 pages:
+  Home · Stories · Comics · Topics · Claims, Checked · Scoreboard ·
+  Who's Pushing This? · Series · New York · Start Here · The Movement ·
+  Directory · Media Directory · Act · Vote · Know Your Rights ·
+  Legislation · Toolkits · Find Help · Search · Subscribe ↗ (21 links).
+  The homepage keeps its own relative-link nav (same destinations plus its
+  in-page anchors). The standalone mini-pages (vote, movement, both submit
+  pages, links, corrections, editorial standards, our sources, who funds us)
+  carry a compact `.hubnav` strip in their own style with the same
+  destinations. If a nav is ever rebuilt, reproduce the canonical set —
+  a reader must be able to reach every hub from any hub.
+- **"The one stop shop" section** (`#one-stop-shop` on `index.html`,
+  between `#fact-checks` and `#about`): one `.dive` card per hub — Act,
+  Vote, Know Your Rights, Legislation, Toolkits, Find Help, Contact Your
+  Reps, Movement Directory, Media Directory, The Movement, Scoreboard,
+  Who's Pushing This?, Claims Checked, Submit a Narrative, Submit a
+  Fact-Check, Stories, Edition Archive, Start Here, All Links. It is
+  STATIC — the daily refresh does not regenerate it. Touch it only when a
+  hub is added, renamed, or retired; then update the canonical nav and
+  `sitemap.xml` in the same push.
