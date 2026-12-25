@@ -71,10 +71,18 @@ sections in `index.html` from the new edition + newest story pages, then include
 6. **Claims, checked** (`ul.checks` in `#fact-checks`) — prepend the day's new
    fact-checks with their verdict badge class and a one-line summary from the
    story page, plus a "Read the check →" link. Keep the list trimmed to ~10 items.
+6b. **On the calendar** (`.calendar`, in the `#podcast` column) — replace all entries
+   with the next 3–4 upcoming dates from the new edition's **Dates to Watch**
+   section, soonest first — never a date that has already passed. Same `.cal`
+   markup: `.date` (e.g. "Tue, Dec 29"), a short H3, and a one-line summary from
+   the edition text. This block went stale once (the Dec 25, 2026 brand scan
+   found it listing Dec 11/15/17 as upcoming); pulling it from Dates to Watch
+   every morning is what keeps it from happening again. It is the one part of
+   the podcast column the refresh updates (see item 8).
 7. **Deep Dives** — only touch when a new Deep Dive story page is published;
    prepend it in the same `.dive` markup.
 8. **Do not touch** — the masthead tagline (see item 11), "Policy, debated"
-   (`#conversations`), newsletter/subscribe blocks, quotes/podcast/about/follow
+   (`#conversations`), newsletter/subscribe blocks, quotes/podcast (except the calendar, item 6b)/about/follow
    sections, footer, `google935d5b4810cbd0d0.html`, `CNAME`.
 9. **Sitemap** — check the day's new story/edition URLs are present in
    `sitemap.xml`; add only if missing (no duplicates).
@@ -90,7 +98,27 @@ sections in `index.html` from the new edition + newest story pages, then include
     content: never remove, reword, or restyle it during a refresh, and if the
     masthead is ever rebuilt, reproduce it verbatim in the same spot.
 
+## Standing: 'On the calendar' block + About page (added Dec 25, 2026, brand improvement scan)
+
+- **Calendar:** see item 6b in the daily list above — the block is refreshed
+  from the current edition's Dates to Watch every morning, so it can never
+  again sell past dates as upcoming.
+- **About:** the homepage `#about` section is publication-voiced ("About
+  Progressive Conversations"). The personal intro ("Hi, I'm Lindon.") lives
+  only on `about.html`, per Lindon's Dec 23, 2026 rule — his name on the
+  About page only; PC speaks as PC everywhere else. Never re-add personal
+  intro copy to the homepage during a refresh. `about.html` is
+  hand-maintained and is not part of the daily refresh.
+
 ## Standing: Stories index + nav link (added Dec 15, 2026, Lindon's direction)
+
+- **SUPERSEDED Dec 25, 2026 (brand improvement scan, Lindon's call):**
+  `stories/index.html` is now a redirect to `claims-checked.html` — the
+  hand-maintained index had drifted into a stale copy of Claims, Checked.
+  The daily run no longer prepends story entries there and must not rebuild
+  it; new fact-checks surface via `claims-checked.html` and the homepage
+  feeds. The "Stories" nav links now land on Claims, Checked through the
+  redirect. The Dec 15 text below is kept for history only.
 
 - `stories/index.html` is the site's story archive: every story page listed
   newest first with its real headline, a one-line summary, its date, a kind tag
