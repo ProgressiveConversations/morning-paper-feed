@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Zero Scores for the Actual Bill: What the Medicare for All Studies Actually Found — Progressive Conversations</title>
+<meta name="description" content="Deep Dive: 22 formal studies of single-payer in the definitive review, roughly ten major national Medicare for All estimates, and exactly zero CBO scores of the actual bill (S. 1506 / H.R. 3069). The $47.4 trillion figure is the White House CEA gross number, not a CBO score." />
+<link rel="canonical" href="https://progressiveconversations.com/stories/medicare-for-all-studies-deep-dive.html" />
+<meta property="og:title" content="Zero Scores for the Actual Bill" />
+<meta property="og:description" content="Follow the Money — a Deep Dive: On October 27, 2025, OpenAI wrote to the White House asking the government to “deploy grants, cost-sharing agreements, loans, or loan guarantees” behind AI infrastructure, and to extend the CHIPS Act tax credit to AI data centers. Nine days later its CFO asked for a federal “backstop” on stage — and within twenty-four hours the company and the White House were denying any such thing had ever been wanted. The letter was never withdrawn. This Deep Dive follows the paper: the $1.4 trillion in commitments against $13.07 billion in 2025 revenue, the circular deals, the $100 billion in partner debt, the data centers moved off the balance sheet, the roughly $29 billion already landing on power bills across the PJM states, and the government’s existing seat inside the industry — an Intel stake, Pentagon contracts, a Manhattan-Project-framed DOE mission. It argues the other side in full — industrial policy is not a bailout, five frontier labs are not Lehman, and private investors added $122 billion more in 2026 — and then answers it with the record, including the two oversight letters nobody has answered." />
+<meta property="og:url" content="https://progressiveconversations.com/stories/medicare-for-all-studies-deep-dive.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Progressive Conversations" />
+<meta property="og:image" content="https://progressiveconversations.com/og-ai-backstop-deep-dive.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Zero Scores for the Actual Bill" />
+<meta name="twitter:description" content="Follow the Money — a Deep Dive: On October 27, 2025, OpenAI wrote to the White House asking the government to “deploy grants, cost-sharing agreements, loans, or loan guarantees” behind AI infrastructure, and to extend the CHIPS Act tax credit to AI data centers. Nine days later its CFO asked for a federal “backstop” on stage — and within twenty-four hours the company and the White House were denying any such thing had ever been wanted. The letter was never withdrawn. This Deep Dive follows the paper: the $1.4 trillion in commitments against $13.07 billion in 2025 revenue, the circular deals, the $100 billion in partner debt, the data centers moved off the balance sheet, the roughly $29 billion already landing on power bills across the PJM states, and the government’s existing seat inside the industry — an Intel stake, Pentagon contracts, a Manhattan-Project-framed DOE mission. It argues the other side in full — industrial policy is not a bailout, five frontier labs are not Lehman, and private investors added $122 billion more in 2026 — and then answers it with the record, including the two oversight letters nobody has answered." />
+<meta name="twitter:image" content="https://progressiveconversations.com/og-ai-backstop-deep-dive.png" />
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f2f4f8; --ink:#0e1a2e; --ink2:#37445c; --muted:#5d6a80;
+    --line:#d7dde8; --card:#ffffff; --navy:#16345f; --navy-deep:#0e2447; --navy-ink:#ffffff;
+    --yellow:#f2b705; --yellow-ink:#231a00; --gold:#8a6500; --chip:#eef1f7;
+    --false:#b42318; --true:#1c6b3a;
+    --shadow:0 10px 30px rgba(14,26,46,.10); --radius:6px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1320; --bg2:#121c2e; --ink:#eef2f8; --ink2:#c3cede; --muted:#94a3ba;
+      --line:#2a3850; --card:#121c2e; --navy:#8fb4e6; --navy-deep:#0e2447; --navy-ink:#0c1320;
+      --yellow:#f2c230; --yellow-ink:#231a00; --gold:#e3bc55; --chip:#1a2740;
+      --false:#f08a7d; --true:#7fc793;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6}
+  h1,h2,h3,h4,.sans{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+  a{color:var(--navy);text-underline-offset:3px}
+  img{display:block;max-width:100%}
+  button{min-height:2.25rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .kicker{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+
+  .topbar{background:var(--navy-deep);color:#dbe6f5;font-family:"Archivo",sans-serif;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar strong{color:var(--yellow)}
+  header.mast{padding:24px 0 16px}
+  .mast-flex{display:flex;gap:18px;align-items:center}
+  .mast img.logo{width:84px;height:84px;border-radius:10px;flex:none}
+  @media(max-width:560px){.mast img.logo{width:60px;height:60px}}
+  .mast .name{font-size:clamp(1.9rem,5.6vw,3.4rem);font-weight:900}
+  .mast .name span{color:var(--navy)}
+  .mast .tag{font-size:1.1rem;color:var(--ink2);max-width:740px;margin:10px 0 0}
+  .mast .byline{font-family:"Archivo",sans-serif;font-size:.9rem;color:var(--muted);margin-top:10px}
+  .mast .byline strong{color:var(--ink)}
+  nav.main{position:sticky;top:0;z-index:20;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  nav.main a{font-family:"Archivo",sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;padding:10px 12px;white-space:nowrap;border-radius:4px}
+  nav.main a:hover{background:var(--chip)}
+  nav.main a.cta{background:var(--yellow);color:var(--yellow-ink);margin-left:auto}
+  @media(max-width:640px){nav.main a{padding:9px 10px}nav.main a.cta{margin-left:0}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;text-decoration:none;padding:11px 18px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;min-height:44px}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+  .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  @media (prefers-color-scheme: dark){.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+  section{padding:38px 0}
+
+  .share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius);font-family:"Archivo",sans-serif}
+  .share-label{font-weight:800;font-size:.9rem;margin-right:4px}
+  .share-btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:700;font-size:.88rem;text-decoration:none;padding:8px 14px;border-radius:5px;border:1.5px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;min-height:40px}
+  .share-btn:hover{background:var(--chip)}
+  .card-link{color:inherit;text-decoration:none}
+  .card-link:hover{text-decoration:underline}
+  .story{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+  .story h1{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:900;margin:10px 0 0}
+  .story .dek{font-size:1.2rem;color:var(--ink2);margin-top:16px}
+  .story p.body{margin-top:16px}
+  .story .checked{border-left:4px solid var(--yellow);padding:2px 0 2px 14px;color:var(--ink2)}
+  .story .back-link{font-family:"Archivo",sans-serif;font-weight:700}
+  footer.site{border-top:3px solid var(--ink);margin-top:34px;padding:26px 0 40px}
+  footer.site p{color:var(--ink2)}
+  footer p, footer li{font-size:.95rem;color:var(--ink2)}
+  footer ul{padding-left:1.1em}
+  .fine{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px}
+
+  .story video{width:100%;height:auto;border-radius:6px;background:#051E47;margin-top:18px;box-shadow:var(--shadow)}
+  .vidcap{font-family:"Archivo",sans-serif;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .verdictbox{border:1.5px solid var(--false);border-radius:6px;padding:14px 18px;margin-top:20px;background:var(--bg2)}
+  .verdictbox .vt{font-family:"Archivo",sans-serif;font-weight:900;color:var(--false);letter-spacing:.03em;font-size:1.05rem}
+  .verdictbox p{margin:8px 0 0}
+  .verdictbox.mixed{border-color:var(--gold)}
+  .verdictbox.mixed .vt{color:var(--gold)}
+  .subbox{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin:22px 0}
+  .subbox-h{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.3rem;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 8px}
+  .subbox-p{color:#d7e1f0;margin:0 0 16px;font-size:1rem;line-height:1.5}
+</style>
+
+<style>
+  /* ===== 2026-12-22 redesign, applied to story & edition pages 2026-12-26 (second pass) =====
+     PC identity only: navy #051E47 / yellow #F5E642 / white. Thin rules
+     instead of boxes and shadows; text-forward; section fronts ruled in
+     navy. Appended overrides — the base rules above are untouched. */
+  :root{
+    --navy:#051E47; --navy-deep:#03102A; --yellow:#F5E642; --yellow-ink:#051E47;
+    --gold:#051E47; --line:#D9DEE7; --bg2:#F7F8FA; --shadow:none; --radius:3px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --navy:#A9C2EC; --gold:#A9C2EC; --navy-deep:#03102A; --yellow:#F5E642;
+      --yellow-ink:#051E47; --line:#2A3850; --bg2:#121C2E; --shadow:none;
+    }
+    .btn.navy{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff}
+  }
+  .kicker{color:var(--navy)}
+  header.mast{padding:26px 0 14px}
+  nav.main{border-top:3px solid var(--navy)}
+  nav.main a{border-radius:0}
+  .btn{border-color:var(--navy);color:var(--navy);border-radius:0}
+  .btn.primary{background:var(--yellow);border-color:var(--yellow);color:#051E47}
+  .front{padding:28px 0 8px}
+  .front-grid{gap:34px}
+  .lead h1{font-size:clamp(2.05rem,5vw,3.35rem)}
+  .lead figure{border-radius:0;box-shadow:none}
+  .lead figcaption{border-top:1px solid var(--line);padding-top:7px}
+  .rail{background:transparent;border:0;border-top:3px solid var(--navy);border-radius:0;padding:2px 0 0}
+  section{padding:34px 0}
+  .sec-head{border-top:3px solid var(--navy);padding-top:16px;margin-bottom:10px}
+  .sec-head h2{color:var(--navy)}
+  .cards{gap:26px}
+  @media(min-width:1025px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:transparent;border:0;border-radius:0;overflow:visible}
+  .card img{border-radius:0}
+  .card .body{padding:13px 0 16px}
+  .card .fact{border-top:1px solid var(--line)}
+  .filters button{border-radius:0}
+  .paper{background:var(--bg)}
+  .paper img{border-radius:0}
+  .editions a{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0}
+  .dive{background:transparent;border:0;border-top:3px solid var(--navy);border-radius:0;padding:15px 0 0}
+  .checks{border:0;border-radius:0;overflow:visible}
+  .checks li{background:transparent;padding:16px 0}
+  .series{border:0;border-radius:0;overflow:visible}
+  .series li{background:transparent;padding:13px 0}
+  .follow-list{border:0;border-radius:0;overflow:visible}
+  .follow-list li{background:transparent;padding:13px 0}
+  .cal{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0}
+  .panel{border-radius:0}
+  .share-row{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}
+  .share-btn{border-radius:0}
+  .principles div{border-radius:0}
+  .subbox{border-radius:0;box-shadow:none}
+  .verdict-badge{border-radius:2px}
+  footer{border-top:3px solid var(--navy)}
+  footer.site{border-top:3px solid var(--navy)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Saturday, December 19, 2026 · New York City</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
+<header class="mast"><div class="wrap"><div class="mast-flex"><div><div class="name">Progressive <span>Conversations</span></div>
+<p class="tag">One stop shop for all things progressive.</p>
+<p class="byline">By <strong>Progressive Conversations</strong> · TikTok @progressiveconversations</p></div></div></div></header>
+<main class="story">
+<p><a class="back-link" href="https://progressiveconversations.com/">&#8592; Back to progressiveconversations.com</a></p>
+<div class="kicker">Deep Dive &middot; Healthcare &middot; Dec 26, 2026</div>
+<h1>Zero Scores for the Actual Bill: What the Medicare for All Studies Actually Found</h1>
+<div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">Get the Scoreboard and The Morning Progressive — every narrative we're tracking, checked, and the full story behind it. Free every morning.</p><a class="btn primary" href="https://progressiveconversations.com/newsletter.html" target="_blank" rel="noopener">Subscribe free &#8599;</a></div>
+<p class="checked">Deep Dive — Progressive Conversations. December 26, 2026. Every figure below was checked against the study, the publisher&#x27;s page, or the government document itself, from the verified research catalogue dated December 25, 2026.</p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">Summary first</h2>
+<p class="body">People argue about Medicare for All like there is one study and it settles everything. There isn&#x27;t, and it doesn&#x27;t.</p>
+<p class="body">There are dozens of formal analyses. A peer-reviewed systematic review in <em>PLOS Medicine</em> in 2020 counted 22 economic analyses of single-payer plans, national and state, published over about 30 years. Since then there have been at least six more major national efforts. For a national Sanders-style plan on its own, there are roughly ten major estimates.</p>
+<p class="body">Most agree on the boring part: federal spending goes way up, because the federal government would take over bills that families, employers, and states pay right now. They disagree — hard — on the question that matters: what the whole country spends in total. That answer runs from about 20 percent lower to several trillion dollars higher over a decade, and three choices inside each model decide where it lands.</p>
+<p class="body">And here is the fact underneath all of it: the Congressional Budget Office — CBO, the neutral referee Congress built for exactly this job — has never scored the actual Medicare for All Act. Not the 2017 version. Not the 2019 version. Not the current bill, S. 1506 in the Senate and H.R. 3069 in the House. The $47.4 trillion number you keep seeing is not a CBO score. It is a White House number, from an administration opposed to the bill, counting federal spending before any new revenue — spending that, in large part, Americans already pay privately today.</p>
+<p class="body">That does not make Medicare for All cheap or free. It means the honest debate is about design, not a single scary total.</p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">How many studies are there, really?</h2>
+<p class="body">Start with the study of the studies. In January 2020, Cai and co-authors published a systematic review in <em>PLOS Medicine</em>. They found 22 formal cost analyses of single-payer plans. Nineteen of the 22 — 86 percent — predicted net savings in the first year, with a median saving of 3.46 percent of total costs. Twenty of 22 predicted savings over several years, and every plan with a long enough horizon reached net savings over time.</p>
+<p class="body">That does not guarantee savings. It says most models found the national total going down, with the biggest savings source being simpler administration (median 8.8 percent of spending) — and that a study&#x27;s conclusion was best predicted by its drug-price and administrative assumptions. Two or three assumptions decide the headline before the model runs. After 2018 came Urban (2019), the Committee for a Responsible Federal Budget (2019), CBO&#x27;s volumes (2020, 2022), Galvani in <em>The Lancet</em> (2020), the White House CEA (2026), and Yale&#x27;s preprint update (2026). When someone says &quot;studies show,&quot; ask which study, by who, with what settings.</p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">Who ran them — and what they found</h2>
+<p class="body"><strong>The government, early on.</strong> In June 1991, the GAO studied Canada and concluded that if the U.S. adopted universal coverage, a single payer, and systemwide spending controls, &quot;the savings in administrative costs alone would be more than enough to finance insurance coverage for the millions of Americans who are uninsured.&quot; Dated, but a real government finding — and it found savings.</p>
+<p class="body"><strong>The campaign and its critics, 2016.</strong> Gerald Friedman (UMass Amherst) put the Sanders plan at $13.8 trillion in new federal spending over 10 years, with national spending falling $6.3 trillion. Kenneth Thorpe (Emory) pushed back: $24.7 trillion added federal spending, taxes covering only part. Urban (2016) went further: federal up $32.0 trillion, national up $6.6 trillion, driven by a large assumed surge in care, including full long-term care. Same basic plan, three totals. They were choosing different assumptions.</p>
+<p class="body"><strong>The study both sides quote.</strong> Charles Blahous (Mercatus Center, July 2018) analyzed the actual 2017 Act: federal commitments rise $32.6 trillion at the low end to $38.8 trillion over 2022–2031. What most posts leave out: his $32.6 trillion already assumes everything goes right — Medicare rates for all providers (about 40 percent below private rates), administration cut from 13 percent to 6 percent, about $846 billion in drug savings — and Blahous warned the true cost would likely be higher. In his own tables, under those assumptions, total national spending came out slightly lower than current law, about $57.6 trillion versus $59.4 trillion. He called that scenario unrealistic. Both halves are in the paper.</p>
+<p class="body"><strong>The pro-plan model.</strong> PERI (UMass Amherst, November 2018) modeled the 2017 bill and found total spending falling about 9.6 percent — $3.24 trillion to $2.93 trillion in 2017 terms — while covering everyone, for $5.1 trillion in 10-year savings. It assumed a 12 percent rise in use of care against about 19 percent in gross savings from administration, drug pricing, and uniform Medicare rates.</p>
+<p class="body"><strong>One shop, two opposite answers.</strong> Urban (October 2019) modeled two designs. &quot;Enhanced&quot; — everyone including undocumented residents, dental/vision/hearing/long-term care, no cost sharing — raised federal spending $34.0 trillion over 2020–29 and national spending by about $7 trillion. &quot;Lite&quot; — legal residents only, income-related cost sharing, fewer benefits — raised federal spending $17.6 trillion and <em>lowered</em> national spending by $209.5 billion in 2020. Same researchers, same model, opposite answers. The design decided it.</p>
+<p class="body"><strong>The peer-reviewed savings case.</strong> Galvani and co-authors (<em>The Lancet</em>, February 2020) found single-payer would cut national spending by 13 percent — more than $450 billion a year in 2017 dollars — and save more than 68,000 lives a year, even after expanded use of care. Savings: about $219 billion administration, $177 billion drugs, $59 billion hospital care, $23 billion physician services. Disclosure: Galvani had been an unpaid informal adviser to Sanders&#x27;s office — disclosed, and the paper passed peer review. Both things are true.</p>
+<p class="body"><strong>The measurement underneath it all.</strong> Himmelstein, Campbell and Woolhandler (<em>Annals of Internal Medicine</em>, January 2020) measured one lever: U.S. administrative costs in 2017 were $812 billion — 34.2 percent of spending, $2,497 per person — against Canada&#x27;s 17.0 percent and $551. Cutting to Canadian levels would have saved more than $600 billion in one year. Every big administrative-savings assumption stands, in part, on that.</p>
+<p class="body"><strong>The newest Yale number — with its label on.</strong> The Yale team&#x27;s July 2026 update is a preprint — not yet peer-reviewed, as the authors say on the paper itself. It finds national spending falling $1.04 trillion a year (19.7 percent) and 62,863 lives a year saved by universal coverage alone; the 114,174 headline adds reversing coverage rollbacks since 2025. Its conservative scenario still saves at least $663 billion a year. A real model output, from a team sympathetic to the plan. Treat it exactly that way.</p>
+<p class="body"><strong>The state proof.</strong> RAND&#x27;s 2018 New York Health Act assessment found total state spending roughly flat in year one and about 3 percent lower by 2031 — if savings materialized — but requiring about $139 billion in new state taxes in 2022 alone. Total cost and who writes the check are different questions.</p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">Why they disagree: three levers</h2>
+<p class="body">Every study agrees federal spending rises enormously — roughly $25 trillion to $47 trillion over a decade in the estimates surveyed — because the government absorbs spending now done by employers, families, and states. That part is arithmetic, not ideology. The fight is over the national total. Three assumptions decide it.</p>
+<p class="body"><strong>1. What you pay providers.</strong> Pay everyone at Medicare rates and you save an enormous amount on paper, because commercial hospital rates average well above Medicare&#x27;s. Pay at a blend closer to today&#x27;s average and the savings shrink or vanish. CBO tested this directly: payment rates alone swung 2030 national spending by about 9 percent.</p>
+<p class="body"><strong>2. How much more care people use.</strong> Free at the point of service, people use more — especially the uninsured, whose use Blahous assumed rises about 89 percent. Studies assume surges from about 2 percent to more than 19 percent of spending. Big surge plus modest savings: total up. Moderate surge plus big savings: total down.</p>
+<p class="body"><strong>3. How much administration you actually cut.</strong> The pot is measured at $812 billion a year, but studies credit only about 5 to 16 percent of spending in achievable savings. Drug negotiation is the fourth lever, worth hundreds of billions either way, and including long-term care moves trillions by itself.</p>
+<p class="body">That is the whole machine: a baseline (roughly $5.3 trillion a year now), a plan definition, those levers, then a model producing four outputs people mix up — federal cost, total national cost, household net, and who wins by income. A rigorous study shows its range. One number with no range is a slogan.</p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">The honest counter-argument, in full</h2>
+<p class="body">Here is the strongest case against, stated the way its own authors state it — because if this piece cannot carry it, it has not earned its conclusion.</p>
+<p class="body">First, the federal bill is real, and financing it is not a detail. The Committee for a Responsible Federal Budget (2019) found independent 10-year federal estimates clustering between $25 trillion and $36 trillion. That money has to be raised, in taxes, through Congress. CBO&#x27;s 2022 macro paper found GDP roughly 1 percent to 10 percent lower by 2030 if financed with income or payroll taxes, depending on design. Thorpe found about 71 percent of working families would have paid more under the 2016 campaign&#x27;s tax package — a finding about financing design, not about whether care should be universal, but a real one.</p>
+<p class="body">Second, hospitals run on the cross-subsidy you would remove. MedPAC (March 2026) puts hospitals&#x27; Medicare margin at negative 12.1 percent in fiscal 2024, against a positive 6.5 percent all-payer margin: hospitals lose money on Medicare-rate patients and make it back on commercial insurance. Paying everyone Medicare rates is a revenue cut of roughly a fifth unless costs fall or rates are set higher — why Urban assumed 115 percent of Medicare for hospitals, and why CBO&#x27;s low-rate designs show congestion and unmet demand.</p>
+<p class="body">Third, the administrative savings are jobs — billing, prior authorization, and insurance work, held by real people. CBO&#x27;s macro model moves those workers to other sectors. That transition is a cost, even if you think it is worth paying. Fourth, the savings cases carry caveats: Blahous called his own low number heroic, the Yale update is an unreviewed preprint, and Galvani&#x27;s Sanders advisory link was real, if disclosed. MedPAC&#x27;s counter-data cuts both ways, though: its &quot;relatively efficient&quot; hospitals run a Medicare margin of about negative 1 percent — near break-even — evidence well-run hospitals can operate near Medicare rates.</p>
+<p class="body">None of that settles the argument against. It settles what an honest argument must answer: payment rates high enough that hospitals survive, financing that does not punish working families, a plan for the surge and the workforce transition — in the bill, not in a slogan.</p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">The central fact: CBO has never scored the actual bill</h2>
+<p class="body">Now back to the referee. CBO&#x27;s May 2019 report, &quot;Key Design Components and Considerations for Establishing a Single-Payer Health Care System,&quot; walks through the choices a bill has to make and states plainly that it &quot;does not analyze the budgetary effects of any specific bill.&quot;</p>
+<p class="body">In December 2020, CBO ran five generic designs — varying payment rates, cost sharing, and long-term care — deliberately not the Sanders or Jayapal bills. For 2030: federal health subsidies $1.5 trillion to $3.0 trillion higher than current law; total national spending changing by negative $0.7 trillion to positive $0.3 trillion. Down or up, depending on design. Its February 2022 sequel put GDP 10 years out at 0.3 percent lower to 1.8 percent higher, excluding financing.</p>
+<p class="body">And in testimony on May 12, 2022, CBO said it in one sentence, about the 2019 bill, S. 1129: &quot;CBO has not analyzed S. 1129.&quot; The witness noted the Sanders system &quot;is like the options in some ways and different in others.&quot; Like the options is not a score of the bill.</p>
+<p class="body">Why no score? Under the Congressional Budget Act of 1974, CBO must produce a formal estimate when a committee orders a bill reported — voted out of committee. That is the trigger. These bills have never been ordered reported: no markup, no vote. The current bills were reintroduced April 29, 2025, and have not moved, and no committee of jurisdiction has commissioned an estimate. The bills also leave key specifics — exact payment rates, transition details — open, which complicates a score. So from 2019 to 2022 CBO built the machinery to score a bill like this if Congress ever asks.</p>
+<p class="body">The only official score of the actual current bills is the White House Council of Economic Advisers&#x27; chapter in October 2026. It estimates Medicare for All would add $47.41 trillion to federal deficits over 2027–2036, before any new revenue, assuming providers are paid at Medicare rates. It credits Sanders&#x27;s published financing options at $17.2 trillion and still finds a residual gap of about $27.7 trillion for the full-operation years. Two cautions belong on that number every time it is used: it comes from an administration opposed to the bill, not a neutral referee; and it is a federal figure — much of it is spending households, employers, and states already pay privately, moved onto the federal books.</p>
+<p class="body">So: anyone who says &quot;CBO says Medicare for All costs X&quot; is misquoting a generic-design study. Anyone who says &quot;the official cost is $47.4 trillion&quot; is quoting the White House, not the referee. And a cost quoted with no baseline is a gross number — the current system costs even more over the same decade. The question is always the difference.</p>
+<p class="body">If a committee ordered S. 1506 or H.R. 3069 reported, or formally requested an estimate, CBO would produce its standard product: year-by-year federal outlays and revenues over 10 years against the current-law baseline, coverage effects, a mandates statement, and a &quot;basis of estimate&quot; explaining every assumption. It would take many months. What it would give the debate is one neutral, assumption-transparent set of numbers for the actual text — which is precisely why its absence lets both sides keep quoting friendlier models.</p>
+<p class="body">Dozens of formal analyses. Twenty-two in the definitive pre-2019 systematic review. Roughly ten major national estimates of a Sanders-style plan. And exactly zero CBO scores of the actual bill.</p>
+<p class="body">The design decides it — payment rates, the surge in use, and administrative savings. Until Congress asks the referee to score the actual text, that sentence is the most honest one in the whole argument.</p>
+<p class="body">If Congress can ask CBO to score tax cuts and wars, why has no committee ever asked it to score this bill?</p>
+<p class="body">Get the Scoreboard and The Morning Progressive — every narrative we&#x27;re tracking, checked, and the full story behind it. Free every morning. <a href="https://progressiveconversations.com/newsletter.html">https://progressiveconversations.com/newsletter.html</a></p>
+<h2 style="font-family:Archivo,sans-serif;margin-top:28px">Sources</h2>
+<p class="body" style="font-size:.95rem">Cai et al., &quot;Projected costs of single-payer healthcare financing in the United States: A systematic review of economic analyses,&quot; <em>PLOS Medicine</em>, January 15, 2020. <a href="https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003013">https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003013</a></p>
+<p class="body" style="font-size:.95rem">GAO, &quot;Canadian Health Insurance: Lessons for the United States,&quot; June 1991. <a href="https://www.gao.gov/assets/hrd-91-90.pdf">https://www.gao.gov/assets/hrd-91-90.pdf</a></p>
+<p class="body" style="font-size:.95rem">CBO, &quot;Key Design Components and Considerations for Establishing a Single-Payer Health Care System,&quot; May 2019. <a href="https://www.cbo.gov/system/files/2019-05/55150-singlepayer.pdf">https://www.cbo.gov/system/files/2019-05/55150-singlepayer.pdf</a></p>
+<p class="body" style="font-size:.95rem">CBO, Working Paper 2020-08, December 2020. <a href="https://www.cbo.gov/publication/56898">https://www.cbo.gov/publication/56898</a></p>
+<p class="body" style="font-size:.95rem">CBO, Working Paper 2022-02, &quot;Economic Effects of Five Illustrative Single-Payer Health Care Systems,&quot; February 2022. <a href="https://www.cbo.gov/system/files/2022-02/57637-Single-Payer-Systems.pdf">https://www.cbo.gov/system/files/2022-02/57637-Single-Payer-Systems.pdf</a></p>
+<p class="body" style="font-size:.95rem">CBO testimony, May 12, 2022. <a href="https://www.cbo.gov/publication/58103">https://www.cbo.gov/publication/58103</a></p>
+<p class="body" style="font-size:.95rem">Galvani et al., &quot;Improving the prognosis of health care in the USA,&quot; <em>The Lancet</em>, February 15, 2020. DOI: 10.1016/S0140-6736(19)33019-3</p>
+<p class="body" style="font-size:.95rem">Himmelstein, Campbell &amp; Woolhandler, &quot;Health Care Administrative Costs in the United States and Canada, 2017,&quot; <em>Annals of Internal Medicine</em>, January 2020.</p>
+<p class="body" style="font-size:.95rem">Pandey et al., &quot;Projected economic gains and lives saved under universal healthcare in the United States,&quot; medRxiv preprint, July 24, 2026 — not peer-reviewed.</p>
+<p class="body" style="font-size:.95rem">Blahous, &quot;The Costs of a National Single-Payer Healthcare System,&quot; Mercatus Center, July 2018.</p>
+<p class="body" style="font-size:.95rem">Pollin et al., &quot;Economic Analysis of Medicare for All,&quot; PERI, November 2018. <a href="https://peri.umass.edu/wp-content/uploads/2025/01/Medicare-For-All-12-5-18.pdf">https://peri.umass.edu/wp-content/uploads/2025/01/Medicare-For-All-12-5-18.pdf</a></p>
+<p class="body" style="font-size:.95rem">Urban Institute, &quot;The Sanders Single-Payer Health Care Plan,&quot; May 2016; &quot;From Incremental to Comprehensive Health Reform,&quot; October 2019.</p>
+<p class="body" style="font-size:.95rem">Committee for a Responsible Federal Budget, &quot;Choices for Financing Medicare for All,&quot; October 28, 2019.</p>
+<p class="body" style="font-size:.95rem">RAND, &quot;An Assessment of the New York Health Act,&quot; 2018. <a href="https://www.rand.org/pubs/research_reports/RR2424.html">https://www.rand.org/pubs/research_reports/RR2424.html</a></p>
+<p class="body" style="font-size:.95rem">White House Council of Economic Advisers, &quot;The Real Cost of Socialism in America,&quot; Chapter 4, October 2026 — $47.41 trillion figure via House Budget Committee release. <a href="https://budget.house.gov/press-release/exposing-the-true-cost-of-medicare-for-all">https://budget.house.gov/press-release/exposing-the-true-cost-of-medicare-for-all</a></p>
+<p class="body" style="font-size:.95rem">MedPAC, Report to Congress, March 2026, Chapter 3. <a href="https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch3_MedPAC_Report_To_Congress_SEC.pdf">https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch3_MedPAC_Report_To_Congress_SEC.pdf</a></p>
+<p class="body" style="font-size:.95rem">CBO, on cost-estimate requirements. <a href="https://www.cbo.gov/publication/59084">https://www.cbo.gov/publication/59084</a> ; <a href="https://www.cbo.gov/publication/53550">https://www.cbo.gov/publication/53550</a></p>
+<div class="subbox"><p class="subbox-h">Key takeaways</p><p class="subbox-p">22 formal analyses in the 2020 systematic review; 19 predicted first-year savings. CBO has never scored the actual Medicare for All Act (S. 1506 / H.R. 3069) — zero scores. The $47.4T figure is the White House CEA's gross federal number before revenue, not a CBO score. Three levers decide every study: provider payment rates, the utilization surge, and administrative savings.</p><p class="subbox-p">One action: ask your representative whether their committee will request a CBO estimate of the actual bill — the trigger that has never been pulled.</p></div>
+</main>
+<footer class="site"><div class="wrap"><p>Progressive Conversations — One stop shop for all things progressive.</p><p class="fine">Sources are listed in the story above. Corrections: we review published items the next day and correct the record.</p></div></footer>
+</body></html>
