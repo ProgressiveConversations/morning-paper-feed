@@ -627,6 +627,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://progressiveconversations.com/fact-check-database.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://progressiveconversations.com/narrative-scoreboard.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
