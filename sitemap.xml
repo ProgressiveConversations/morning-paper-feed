@@ -961,7 +961,7 @@
   </url>
   <url>
     <loc>https://progressiveconversations.com/issues.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1031,5 +1031,11 @@
   <url>
     <loc>https://progressiveconversations.com/stories/albany-council-dec-21-fees-bonds.html</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://progressiveconversations.com/issues/clean-energy-transition.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
