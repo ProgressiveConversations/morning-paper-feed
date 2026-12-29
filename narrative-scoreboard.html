@@ -94,6 +94,26 @@
 
   .board{display:flex;flex-direction:column;gap:22px;margin-top:20px}
   .ncard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .boardtop{background:#051E47;border:2px solid #F5E642;border-radius:var(--radius);padding:20px 20px 8px;margin:0 0 22px;box-shadow:var(--shadow)}
+  .boardtop .bt-kicker{color:#F5E642;font-weight:700;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase}
+  .boardtop h2{color:#fff;margin:.25em 0 .1em;font-size:1.65rem;line-height:1.15}
+  .boardtop .bt-sub{color:#cfd9ee;margin:0 0 14px;font-size:.95rem}
+  .bt-row{display:flex;align-items:center;gap:14px;padding:13px 10px;border-top:1px solid #27406e;text-decoration:none}
+  .bt-row:hover{background:#0a2a5e}
+  .bt-rank{background:#F5E642;color:#051E47;font-weight:800;font-size:1.25rem;min-width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
+  .bt-main{flex:1;min-width:0}
+  .bt-name{color:#fff;font-weight:700;font-size:1.06rem;line-height:1.25;display:block}
+  .bt-note{color:#9fb2d8;font-size:.85rem;display:block;margin-top:2px}
+  .bt-spread{text-align:right;flex:none}
+  .bt-num{color:#F5E642;font-weight:800;font-size:1.5rem;line-height:1;display:block}
+  .bt-lab{color:#9fb2d8;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+  .bt-badge{display:inline-block;background:#1d7a3a;color:#fff;font-weight:700;font-size:.78rem;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:middle}
+  .movers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 22px}
+  .mover{background:var(--card);border:1px solid var(--line);border-left:6px solid #F5E642;border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+  .mover .mv-k{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+  .mover .mv-big{font-size:1.9rem;font-weight:800;line-height:1.1;margin:2px 0}
+  .mover .mv-t{font-weight:700;line-height:1.3}
+  @media(max-width:700px){.movers{grid-template-columns:1fr}.bt-num{font-size:1.25rem}.bt-rank{min-width:40px;height:40px;font-size:1.1rem}.boardtop h2{font-size:1.4rem}}
   .ncard .head{padding:16px 18px 4px;display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
   .ncard .meta{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
   .ncard h3{font-size:1.35rem;font-weight:800;padding:0 18px}
@@ -176,6 +196,22 @@
   <p>This is a <strong>pilot</strong>: five narratives, updated by hand once a week. <a href="#rules">How the score is built — the full rules are at the bottom of this page.</a></p>
 </div>
 
+<section class="boardtop" aria-label="The standings">
+  <div class="bt-kicker">The standings · ranked by reach</div>
+  <h2>What the country is actually hearing</h2>
+  <p class="bt-sub">Five storylines, ranked by The Spread — how far each one has travelled, counted from our own trackers. Tap one to jump to its card.</p>
+  <a class="bt-row" href="#ncard-4"><span class="bt-rank">1</span><span class="bt-main"><span class="bt-name">The phantom-voter heist</span><span class="bt-note">Elections stolen at the registration desk — millions registered “without ID”</span></span><span class="bt-spread"><span class="bt-num">1.1M</span><span class="bt-lab">reached</span></span></a>
+  <a class="bt-row" href="#ncard-5"><span class="bt-rank">2</span><span class="bt-main"><span class="bt-name">A tribal crime, charged to a whole religion</span><span class="bt-note">One atrocity, presented as a whole religion in action</span></span><span class="bt-spread"><span class="bt-num">828,414</span><span class="bt-lab">reached</span></span></a>
+  <a class="bt-row" href="#ncard-3"><span class="bt-rank">3</span><span class="bt-main"><span class="bt-name">The “free everything” stack</span><span class="bt-note">The claim that newcomers get it all for free</span></span><span class="bt-spread"><span class="bt-num">567,260</span><span class="bt-lab">reached</span></span></a>
+  <a class="bt-row" href="#ncard-1"><span class="bt-rank">4</span><span class="bt-main"><span class="bt-name">“When they say ‘illegal,’ they mean all immigrants”<span class="bt-badge">Checkers’ Score 94 · Holds Up</span></span><span class="bt-note">The only scored narrative on the board so far</span></span><span class="bt-spread"><span class="bt-num">479,551</span><span class="bt-lab">reached</span></span></a>
+  <a class="bt-row" href="#ncard-2"><span class="bt-rank">5</span><span class="bt-main"><span class="bt-name">One person’s crime, charged to a whole community</span><span class="bt-note">Fraud or violence by individuals, billed to everyone who shares their background</span></span><span class="bt-spread"><span class="bt-num">16</span><span class="bt-lab">reached</span></span></a>
+</section>
+
+<div class="movers" aria-label="Board highlights">
+  <div class="mover"><div class="mv-k">Most seen</div><div class="mv-big">1.1M</div><div class="mv-t">The phantom-voter heist — the loudest storyline on the board, and it still doesn’t have the eight rated checks a score needs.</div></div>
+  <div class="mover"><div class="mv-k">Highest checked score</div><div class="mv-big">94 / 100</div><div class="mv-t">“When they say ‘illegal,’ they mean all immigrants” — Holds Up. The other four storylines haven’t earned a score yet. That gap is the story.</div></div>
+</div>
+
 <section class="lookup" id="lookup">
   <div class="kicker">Look it up</div>
   <h2>Look up a narrative</h2>
@@ -198,7 +234,7 @@
 <div class="board">
 
   <!-- CARD 1 -->
-  <article class="ncard">
+  <article class="ncard" id="ncard-1">
     <div class="head"><span class="meta">Narrative · Immigration</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
     <h3>“When they say ‘illegal,’ they mean all immigrants”</h3>
     <p class="plain">The storyline: enforcement talk aimed at “illegals” keeps landing on people who are in the country legally — parolees, TPS holders, asylum seekers with pending cases, legal residents, naturalized citizens.</p>
@@ -253,7 +289,7 @@
   </article>
 
   <!-- CARD 2 -->
-  <article class="ncard">
+  <article class="ncard" id="ncard-2">
     <div class="head"><span class="meta">Narrative · Minnesota / Collective blame</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
     <h3>One person’s crime, charged to a whole community</h3>
     <p class="plain">The storyline: fraud or violence by individuals gets billed to everyone who shares their background — funding cut for everybody who did nothing wrong.</p>
@@ -297,7 +333,7 @@
   </article>
 
   <!-- CARD 3 -->
-  <article class="ncard">
+  <article class="ncard" id="ncard-3">
     <div class="head"><span class="meta">Narrative · “Shadow welfare”</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
     <h3>The “free everything” stack</h3>
     <p class="plain">The storyline: a secret shadow welfare system hands immigrants free housing, phones, tuition, insurance and cash — hidden from taxpayers.</p>
@@ -338,7 +374,7 @@
   </article>
 
   <!-- CARD 4 -->
-  <article class="ncard">
+  <article class="ncard" id="ncard-4">
     <div class="head"><span class="meta">Narrative · Voting rights</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
     <h3>The phantom-voter heist</h3>
     <p class="plain">The storyline: American elections are being stolen at the registration desk — millions of voters registered “without ID,” and millions of phantom ballots materialising for one party on election night.</p>
@@ -380,7 +416,7 @@
   </article>
 
   <!-- CARD 5 -->
-  <article class="ncard">
+  <article class="ncard" id="ncard-5">
     <div class="head"><span class="meta">Narrative · Religion as the villain</span><span class="meta">On the board since Dec 2026 · Pilot</span></div>
     <h3>A tribal crime, charged to a whole religion</h3>
     <p class="plain">The storyline: a real atrocity ordered by tribal custom — in a country whose courts, clerics, and the survivor herself fought it — gets presented as a religion in action: “the exact opposite of Western civilization.”</p>
