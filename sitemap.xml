@@ -961,7 +961,7 @@
   </url>
   <url>
     <loc>https://progressiveconversations.com/issues.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1054,4 +1054,10 @@
   <url><loc>https://progressiveconversations.com/editions/2026-12-30.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://progressiveconversations.com/stories/cuba-strike-footage-factcheck.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://progressiveconversations.com/podcast/2026-12-30.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url>
+    <loc>https://progressiveconversations.com/issues/green-jobs.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
