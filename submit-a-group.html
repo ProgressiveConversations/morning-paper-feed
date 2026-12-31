@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a Group — Progressive Conversations</title>
+<meta name="description" content="Know a union, party, PAC, or campaign that belongs in the Movement Directory? Send it to Progressive Conversations. We check every group against its own site before it goes up.">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #0E284C; color: #fff; margin: 0; padding: 32px 20px 48px; }
+  main { max-width: 620px; margin: 0 auto; }
+  a.home { color: #F5E642; text-decoration: none; font-weight: 700; font-size: 14px; }
+  h1 { font-size: 30px; margin: 14px 0 6px; line-height: 1.2; }
+  p.tag { color: #F5E642; font-weight: 700; margin: 0 0 18px; font-size: 13px; letter-spacing: .04em; }
+  p.intro { color: #cdd9ea; font-size: 15.5px; line-height: 1.6; margin: 0 0 14px; }
+  p.intro strong { color: #fff; }
+  form { background: #fff; color: #0E284C; border-radius: 14px; padding: 24px 22px 20px; margin-top: 22px; }
+  label { display: block; font-weight: 700; font-size: 14.5px; margin: 0 0 6px; }
+  label small { display: block; font-weight: 400; color: #43587a; font-size: 13px; margin-top: 2px; line-height: 1.45; }
+  input[type="text"], input[type="url"], input[type="email"], textarea, select {
+    width: 100%; box-sizing: border-box; font: inherit; font-size: 15.5px;
+    padding: 11px 12px; border: 2px solid #c3cfe0; border-radius: 9px; margin: 0 0 18px; background: #fbfcfe; color: #0E284C;
+  }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: #0E284C; }
+  textarea { min-height: 96px; resize: vertical; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button { background: #F5E642; color: #0E284C; border: none; font: inherit; font-weight: 800; font-size: 16.5px; padding: 13px 22px; border-radius: 10px; cursor: pointer; width: 100%; }
+  button:hover { background: #ffe914; }
+  button:disabled { opacity: .55; cursor: wait; }
+  .fineprint { color: #43587a; font-size: 12.5px; line-height: 1.5; margin: 14px 0 0; }
+  #done { display: none; background: #123a1f; border: 2px solid #2f9e5f; color: #dff5e6; border-radius: 14px; padding: 22px; margin-top: 22px; line-height: 1.6; font-size: 15.5px; }
+  #done strong { color: #fff; }
+  #error { display: none; background: #4c1420; border: 2px solid #c0392b; color: #fbe3e6; border-radius: 14px; padding: 18px 22px; margin-top: 22px; line-height: 1.55; font-size: 15px; }
+  .how { margin-top: 30px; }
+  .how h2 { font-size: 19px; margin: 0 0 10px; }
+  .how ol { color: #cdd9ea; line-height: 1.65; font-size: 15px; padding-left: 22px; margin: 0; }
+  .how ol strong { color: #fff; }
+  footer { margin-top: 34px; color: #8ba0bd; font-size: 13px; line-height: 1.5; }
+  footer a { color: #F5E642; }
+  .hubnav { margin: 14px 0 6px; font-size: 13.5px; line-height: 2.1; }
+  .hubnav a { color: #F5E642; text-decoration: none; font-weight: 600; margin-right: 12px; white-space: nowrap; }
+  .hubnav a:hover { text-decoration: underline; }
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#051E47">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+</head>
+<body>
+<main>
+  <a class="home" href="./">← Progressive Conversations</a>
+  <nav class="hubnav" aria-label="Site sections"><a href="./">Home</a><a href="stories/">Stories</a><a href="claims-checked.html">Claims, Checked</a><a href="narrative-scoreboard.html">Scoreboard</a><a href="whos-pushing-this.html">Who’s Pushing This?</a><a href="topics/">Topics</a><a href="series/">Series</a><a href="new-york.html">New York</a><a href="movement.html">The Movement</a><a href="directory.html">Directory</a><a href="media-directory.html">Media Directory</a><a href="act.html">Act</a><a href="vote.html">Vote</a><a href="know-your-rights.html">Know Your Rights</a><a href="legislation.html">Legislation</a><a href="toolkits.html">Toolkits</a><a href="find-help.html">Find Help</a><a href="search.html">Search</a></nav>
+  <h1>Submit a group</h1>
+  <p class="tag">YOU KNOW THE GROUP. WE’LL PUT IT ON THE MAP.</p>
+
+  <form id="grp-form" novalidate>
+    <label for="group">The group’s name *
+      <small>The organization, union, party, PAC, or campaign you want listed in the Movement Directory.</small>
+    </label>
+    <input type="text" id="group" name="group_name" required placeholder="e.g. National Nurses United">
+
+    <label for="website">Their website *
+      <small>A link to the group’s own site. Every directory entry links to the organization itself — no link, no listing.</small>
+    </label>
+    <input type="url" id="website" name="website" required placeholder="https://…">
+
+    <label for="kind">What kind of group is it?</label>
+    <select id="kind" name="group_type">
+      <option value="">Choose one (optional)</option>
+      <option>Union</option>
+      <option>Political party</option>
+      <option>PAC</option>
+      <option>Membership organization</option>
+      <option>Campaign</option>
+      <option>Help resource</option>
+      <option>Something else</option>
+    </select>
+
+    <label for="about">What do they do?
+      <small>A line or two on the work they do and why they belong in the directory. Anything you already know is welcome.</small>
+    </label>
+    <textarea id="about" name="about" placeholder="Optional — a line or two is plenty"></textarea>
+
+    <label for="name">Your name
+      <small>Optional. If we list the group, we can credit you as the tipster — first name only.</small>
+    </label>
+    <input type="text" id="name" name="name" autocomplete="name">
+
+    <label for="email">Your email
+      <small>Optional — only used if we need to ask a follow-up or tell you the listing is live. Never shared, never added to any list.</small>
+    </label>
+    <input type="email" id="email" name="email" autocomplete="email">
+
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+    <button type="submit" id="send">Send it in</button>
+    <p class="fineprint">* Required. Submissions go to the Progressive Conversations inbox. Not every submission becomes a listing — we check each group against its own site first, and we read everything.</p>
+  </form>
+
+  <p class="intro">The <strong>Movement Directory</strong> is the switchboard made visible: the unions, parties, PACs, and membership organizations doing the work, in one searchable list. If a group belongs on that map and isn’t there yet, send it here.</p>
+  <p class="intro">We check every submission against the group’s <strong>own website</strong> before it goes up — what they say they do, in their own words, not somebody else’s summary of them. If it checks out, it joins the directory with a link straight to them.</p>
+  <p class="intro">Know an outlet that belongs in the media directory instead? → <a href="./submit-an-outlet.html" style="color:#F5E642">Submit an outlet</a></p>
+
+  <div id="done" role="status"><strong>Got it — thank you.</strong><br>Your group is in the queue. We check it against its own site before anything is listed, so listings take a little time. Watch the <a href="./directory.html" style="color:#F5E642">Movement Directory</a> for the result.</div>
+  <div id="error" role="alert">That didn't go through — please check your connection and try once more. If it keeps failing, send the group through the newsletter page instead.</div>
+
+  <div class="how">
+    <h2>How a submission becomes a listing</h2>
+    <ol>
+      <li><strong>We find the group’s own site.</strong> Their own words about their own work — not a summary, not a screenshot.</li>
+      <li><strong>We verify.</strong> The group is real, active, and does what the submission says it does.</li>
+      <li><strong>We list it</strong> — name, what they do, and a link straight to them — in the Movement Directory.</li>
+    </ol>
+  </div>
+
+  <footer>Run by Lindon Matthew, LPN, Albany, NY.<br>Prefer email? Reply to any Morning Paper issue, or <a href="https://progressiveconversations-newsletter.beehiiv.com/">subscribe to the newsletter</a>.</footer>
+</main>
+<script>
+  document.getElementById('grp-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var form = e.target, btn = document.getElementById('send');
+    var group = document.getElementById('group').value.trim();
+    var website = document.getElementById('website').value.trim();
+    if (!group) { document.getElementById('group').focus(); return; }
+    if (!website) { document.getElementById('website').focus(); return; }
+    if (form.querySelector('[name="_honey"]').value) { return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    var data = {
+      group_name: group,
+      website: website,
+      group_type: document.getElementById('kind').value,
+      about: document.getElementById('about').value,
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      _subject: 'Group submission — progressiveconversations.com',
+      _template: 'table'
+    };
+    fetch('https://formsubmit.co/ajax/lindonmmatthew@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function (r) {
+      if (!r.ok) { throw new Error('send failed'); }
+      form.style.display = 'none';
+      document.getElementById('done').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = 'Send it in';
+      document.getElementById('error').style.display = 'block';
+    });
+  });
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
