@@ -202,21 +202,23 @@
     if (form.querySelector('[name="_honey"]').value) { return; }
     btn.disabled = true; btn.textContent = 'Sending…';
     var data = {
+      access_key: '80520a6e-20b5-4473-84d3-2b3f15e1b74f',
       narrative: narrative,
       link: link,
       where_seen: document.getElementById('where').value,
       name: document.getElementById('name').value,
       email: document.getElementById('email').value,
       may_quote_anonymously: document.getElementById('mayquote').checked ? 'yes' : 'no',
-      _subject: 'Narrative submission — progressiveconversations.com',
-      _template: 'table'
+      subject: 'Narrative submission — progressiveconversations.com'
     };
-    fetch('https://formsubmit.co/ajax/lindonmmatthew@gmail.com', {
+    fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(data)
     }).then(function (r) {
-      if (!r.ok) { throw new Error('send failed'); }
+      return r.json();
+    }).then(function (res) {
+      if (!res || res.success !== true) { throw new Error('send failed'); }
       form.style.display = 'none';
       document.getElementById('done').style.display = 'block';
       window.scrollTo({ top: 0, behavior: 'smooth' });
