@@ -133,6 +133,18 @@
 <meta name="theme-color" content="#051E47">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+
+<style>
+/* PC chip-rail rollout — Jan 1, 2027: prototype chip spec — 44px targets, active chip yellow #F5E642 / navy text */
+.chip-btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.chip-btn[aria-pressed="true"]{background:#F5E642!important;border-color:#F5E642!important;color:#051E47!important}
+
+@media(max-width:700px){
+  .chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip-btn{flex:0 0 auto;white-space:nowrap}
+}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>Saturday, December 26, 2026 · New York State</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
@@ -220,5 +232,10 @@
 <p class="fine">Page published December 23, 2026. Listings are regenerated from the Movement tracker and Find Help — see the directory note in the site’s source.</p>
 </div></footer>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+
+<script>
+/* PC chip-rail rollout — Jan 1, 2027: center the tapped chip inside its rail */
+(function(){document.querySelectorAll('.chips').forEach(function(rail){rail.addEventListener('click',function(e){var b=e.target.closest('.chip-btn');if(!b)return;var br=rail.getBoundingClientRect(),bb=b.getBoundingClientRect();var t=rail.scrollLeft+(bb.left-br.left)-(rail.clientWidth-b.offsetWidth)/2;rail.scrollTo({left:Math.max(0,t),behavior:'smooth'});});});})();
+</script>
 </body>
 </html>
