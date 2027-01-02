@@ -38,6 +38,13 @@
   .hubnav { margin: 14px 0 6px; font-size: 13.5px; line-height: 2.1; display: flex; flex-wrap: wrap; gap: 0 4px; max-width: 100%; }
   .hubnav a { color: #F5E642; text-decoration: none; font-weight: 600; margin-right: 12px; white-space: nowrap; }
   .hubnav a:hover { text-decoration: underline; }
+
+  /* PC chip-rail rollout — Jan 1, 2027 (DoorDash pattern, approved prototype): sticky section rail, navy variant */
+  .pc-rail{display:flex;gap:8px;align-items:center;overflow-x:auto;overflow-y:hidden;padding:9px 2px 11px;background:#0E284C;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;position:sticky;top:0;z-index:30}
+  .pc-rail::-webkit-scrollbar{display:none}
+  .pc-chip{box-sizing:border-box;flex:0 0 auto;min-height:44px;display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;border:2px solid rgba(255,255,255,.85);background:transparent;color:#fff;font-family:inherit;font-size:.92rem;font-weight:700;line-height:1.15;white-space:nowrap;cursor:pointer;text-decoration:none}
+  .pc-chip.active{background:#F5E642;border-color:#F5E642;color:#051E47;font-weight:900}
+  h2.sec{scroll-margin-top:84px}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#051E47">
@@ -50,10 +57,24 @@
   <nav class="hubnav" aria-label="Site sections"><a href="./">Home</a><a href="stories/">Stories</a><a href="claims-checked.html">Claims, Checked</a><a href="narrative-scoreboard.html">Scoreboard</a><a href="whos-pushing-this.html">Who’s Pushing This?</a><a href="topics/">Topics</a><a href="series/">Series</a><a href="new-york.html">New York</a><a href="movement.html">The Movement</a><a href="directory.html">Directory</a><a href="media-directory.html">Media Directory</a><a href="act.html">Act</a><a href="vote.html">Vote</a><a href="know-your-rights.html">Know Your Rights</a><a href="legislation.html">Legislation</a><a href="toolkits.html">Toolkits</a><a href="find-help.html">Find Help</a><a href="search.html">Search</a></nav>
   <h1>The Movement, Building</h1>
   <p class="tag">THE FIGHTS MAKE THE NEWS. THIS PAGE TRACKS WHAT'S BEING BUILT.</p>
-  <h2 class="sec">Movement Tracker</h2>
+<nav class="pc-rail" id="mvRail" aria-label="Jump to a section">
+<a class="pc-chip active" href="#mv-tracker">Movement Tracker</a>
+<a class="pc-chip" href="#mv-pacs">PACs &amp; Money</a>
+<a class="pc-chip" href="#mv-membership">Membership</a>
+<a class="pc-chip" href="#mv-congress">Inside Congress</a>
+<a class="pc-chip" href="#mv-labor">Labor</a>
+<a class="pc-chip" href="#mv-ballot">Ballot Fights</a>
+<a class="pc-chip" href="#mv-safety">Community Safety</a>
+<a class="pc-chip" href="#mv-poverty">Anti-Poverty</a>
+<a class="pc-chip" href="#mv-environment">Environment &amp; Climate</a>
+<a class="pc-chip" href="#mv-corruption">Anti-Corruption</a>
+<a class="pc-chip" href="#mv-calendar">Calendar</a>
+</nav>
+
+  <h2 class="sec" id="mv-tracker">Movement Tracker</h2>
   <p class="sec-note">The daily tracker, first: the PACs, unions, parties, and organizations progressives are building right now — verified against FEC filings and the organizations themselves, with the latest updates in the cards below.</p>
 
-  <h2 class="sec">PACs &amp; Money Vehicles</h2>
+  <h2 class="sec" id="mv-pacs">PACs &amp; Money Vehicles</h2>
   <p class="sec-note">Committees that pool money and move it to candidates. Leadership PACs are run by elected officials themselves; all of them report to the Federal Election Commission.</p>
 
   <div class="card">
@@ -80,7 +101,7 @@
     <p class="links">Join / donate: <a href="https://justicedemocrats.com" target="_blank" rel="noopener">justicedemocrats.com</a><br>Sources: <a href="https://www.fec.gov/data/committee/C00630665/" target="_blank" rel="noopener">FEC committee record</a> · <a href="https://ballotpedia.org/Justice_Democrats" target="_blank" rel="noopener">Ballotpedia</a></p>
   </div>
 
-  <h2 class="sec">Membership Organizations</h2>
+  <h2 class="sec" id="mv-membership">Membership Organizations</h2>
   <p class="sec-note">Groups anyone can join, built to turn supporters into organizers between elections — not just during them.</p>
 
   <div class="card">
@@ -99,7 +120,7 @@
     <p class="links">Join: <a href="https://www.dsausa.org" target="_blank" rel="noopener">dsausa.org</a><br>Sources: <a href="https://www.dsausa.org/about-us/" target="_blank" rel="noopener">DSA's own site</a> · <a href="https://www.britannica.com/topic/Democratic-Socialists-of-America" target="_blank" rel="noopener">Britannica</a> · <a href="https://apprise.news/article/democratic-socialist-nithya-raman-sworn-in-as-los-angeles-mayor-0855c2afbe0e" target="_blank" rel="noopener">Associated Press, Dec 13, 2026 (Raman swearing-in)</a> · <a href="https://mdcdsa.org/2026/12/22/metro-dc-dsa-announces-spring-2027-endorsements/" target="_blank" rel="noopener">Metro DC DSA, Spring 2027 endorsements, Dec 22, 2026</a> · <a href="https://bsky.app/profile/mdcdsa.org/post/3n5dvug6qxc2y" target="_blank" rel="noopener">Metro DC DSA, 2027 priority campaigns announcement, Dec 23, 2026</a> · <a href="https://www.washingtonexaminer.com/news/campaigns/4844355/dsa-unveils-goals-dc-socialist-mayor-elect-prepares-take-reins/" target="_blank" rel="noopener">Washington Examiner, Dec 24, 2026</a> · <a href="https://www.dsausa.org/statements/dsa-unequivocally-condemns-illegal-acts-of-war-against-cuba-including-the-genocidal-blockade/" target="_blank" rel="noopener">DSA national statement on Cuba, Dec 28, 2026</a> · <a href="https://democraticleft.dsausa.org/2026/12/28/live-blog-dsa-responds-to-cuba-strikes/" target="_blank" rel="noopener">Democratic Left live blog, DSA responds to Cuba strikes, Dec 28, 2026</a></p>
   </div>
 
-  <h2 class="sec">Inside Congress</h2>
+  <h2 class="sec" id="mv-congress">Inside Congress</h2>
   <p class="sec-note">Not a PAC and not an outside group — the progressive bloc inside the Capitol itself, where outside organizing either becomes law or doesn't.</p>
 
   <div class="card">
@@ -110,7 +131,7 @@
     <p class="links">Follow: <a href="https://progressives.house.gov" target="_blank" rel="noopener">progressives.house.gov</a><br>Sources: <a href="https://progressives.house.gov/about" target="_blank" rel="noopener">The caucus's own site</a> · <a href="https://casar.house.gov/media/press-releases/news-greg-casar-elected-congressional-progressive-caucus-chair" target="_blank" rel="noopener">Office of Rep. Casar, on his election as chair</a> · <a href="https://progressives.house.gov" target="_blank" rel="noopener">CPC press release, "Progressive Caucus Announces 'Tax the Rich 2027' Slate," Dec 10, 2026</a> · <a href="https://progressives.house.gov/2026/12/15/congressional-progressive-caucus-elects-new-leaders/" target="_blank" rel="noopener">CPC press release, "Congressional Progressive Caucus Elects New Leaders," Dec 15, 2026</a> · <a href="https://progressives.house.gov/2026/12/28/congressional-progressive-caucus-statement-on-ending-trumps-war-with-cuba/" target="_blank" rel="noopener">CPC statement on ending Trump's war with Cuba, Dec 28, 2026</a></p>
   </div>
 
-  <h2 class="sec">Labor</h2>
+  <h2 class="sec" id="mv-labor">Labor</h2>
   <p class="sec-note">Unions are the oldest membership infrastructure on this page — dues-paying members, elected leadership, and political funds their members control.</p>
 
   <div class="card">
@@ -129,7 +150,7 @@
     <p class="links">Follow / join (healthcare workers): <a href="https://www.1199seiu.org" target="_blank" rel="noopener">1199seiu.org</a><br>Sources: <a href="https://www.1199seiu.org/our-history/" target="_blank" rel="noopener">1199SEIU's own history</a> · <a href="https://www.1199seiu.org/unions-at-university-of-rochester-issue-10-day-notice-for-unfair-labor-practice-strike-starting-12-16-over-non-competitive-wages-higher-health-insurance-co-pays-and-efforts-to-remove-anti-discrimina/" target="_blank" rel="noopener">1199SEIU strike notice, Dec 8, 2026</a> · <a href="https://www.democratandchronicle.com/story/news/local/communities/rochester/2026/12/16/university-rochester-workers-strike-wages-benefits/93266528007/" target="_blank" rel="noopener">Rochester Democrat and Chronicle, Dec 16, 2026</a> · <a href="https://www.1199seiu.org/1199seiu-demands-immediate-release-of-two-long-island-hospital-workers-detained-by-ice-at-green-card-interview/" target="_blank" rel="noopener">1199SEIU release, Dec 29, 2026 (Jules demand)</a> · <a href="https://cseany.org/workforce/csea-1199seiu-demand-immediate-release-of-couple-detained-by-ice/" target="_blank" rel="noopener">CSEA, Dec 30, 2026 (joint demand)</a></p>
   </div>
 
-  <h2 class="sec">Ballot Fights &amp; Campaigns</h2>
+  <h2 class="sec" id="mv-ballot">Ballot Fights &amp; Campaigns</h2>
   <p class="sec-note">The machinery of the ballot itself: a party line that turns votes into leverage, and a pipeline that fills local ballots with new candidates.</p>
 
   <div class="card">
@@ -148,7 +169,7 @@
     <p class="links">Thinking of running? <a href="https://runforsomething.net" target="_blank" rel="noopener">runforsomething.net</a><br>Source: <a href="https://en.wikipedia.org/wiki/Run_for_Something" target="_blank" rel="noopener">Run for Something — reference overview</a></p>
   </div>
 
-  <h2 class="sec">Community Safety</h2>
+  <h2 class="sec" id="mv-safety">Community Safety</h2>
   <p class="sec-note">Safety built by the people who live with violence — trained interrupters, survivors, and neighbors stopping the next shooting before it happens, instead of only responding after.</p>
 
   <div class="card">
@@ -167,7 +188,7 @@
     <p class="links">Join / take action: <a href="https://www.cjactionfund.org" target="_blank" rel="noopener">cjactionfund.org</a><br>Sources: <a href="https://www.cjactionfund.org" target="_blank" rel="noopener">Community Justice's own site</a> · <a href="https://www.cjactionfund.org/press-releases/2021/8/5/greg-jackson-named-as-new-executive-director-of-cjaf" target="_blank" rel="noopener">CJAF, on its founding and leadership</a></p>
   </div>
 
-  <h2 class="sec">Anti-Poverty</h2>
+  <h2 class="sec" id="mv-poverty">Anti-Poverty</h2>
   <p class="sec-note">Poverty in the richest country on earth is a policy choice. These groups organize the people the choice falls on — poor and low-income Americans themselves — to unmake it.</p>
 
   <div class="card">
@@ -186,7 +207,7 @@
     <p class="links">Join / follow: <a href="https://communitychange.org" target="_blank" rel="noopener">communitychange.org</a><br>Sources: <a href="https://communitychange.org" target="_blank" rel="noopener">Community Change's own site</a> · <a href="https://www.devex.com/organizations/center-for-community-change-63576" target="_blank" rel="noopener">Devex organization profile</a></p>
   </div>
 
-  <h2 class="sec">Environment &amp; Climate</h2>
+  <h2 class="sec" id="mv-environment">Environment &amp; Climate</h2>
   <p class="sec-note">The climate fight has two engines: the young people who made it politically impossible to ignore, and the frontline communities who live next to the refineries and have been fighting longest.</p>
 
   <div class="card">
@@ -205,7 +226,7 @@
     <p class="links">Follow / find member groups: <a href="https://climatejusticealliance.org" target="_blank" rel="noopener">climatejusticealliance.org</a><br>Sources: <a href="https://climatejusticealliance.org/cja-history/" target="_blank" rel="noopener">CJA's own history</a> · <a href="https://climatejusticealliance.org/wp-content/uploads/2025/12/CJA-2025-Annual-Report.pdf" target="_blank" rel="noopener">CJA Annual Report, 2024–2025</a></p>
   </div>
 
-  <h2 class="sec">Anti-Corruption</h2>
+  <h2 class="sec" id="mv-corruption">Anti-Corruption</h2>
   <p class="sec-note">Every other fight on this page runs into the same wall: a political system where big money talks loudest. These groups fight over who government actually answers to.</p>
 
   <div class="card">
@@ -228,7 +249,7 @@
   <p class="intro">No single group changes anything alone. <strong>Strength is in numbers</strong> — and these are the numbers, being organized. Every entry is verified against FEC filings, the organization's own site, or credible reporting, and every card carries its source.</p>
   <p class="intro">Looking for one group in particular — or for help, not organizing? The same listings live in <a href="directory.html"><strong>The Movement Directory</strong></a>, a searchable directory of the allied organizations, independent media, and help resources we track. Or <a href="search.html">search the whole site</a>.</p>
 
-  <h2 class="sec">Movement Calendar</h2>
+  <h2 class="sec" id="mv-calendar">Movement Calendar</h2>
   <p class="sec-note">The dates that organize the work — filing deadlines, report days, elections, and gatherings, December 2026 through mid-2027. Every date is checked against an official source; where a date isn't fixed yet, it says so.</p>
   <p class="sec-note">Gatherings you can actually attend — rallies, potlucks, public actions run by the organizations we track — now have their own page: <a href="events.html"><strong>Events</strong></a>. Start from <a href="find-each-other.html"><strong>Find Each Other</strong></a> for every door in one place.</p>
 
@@ -268,5 +289,22 @@
   <footer>Last updated: Thursday, December 31, 2026. Entries verified against FEC filings, the organizations' own sites, and credible reporting.<br>Run by Lindon Matthew, LPN, Albany, NY. · <a href="https://progressiveconversations-newsletter.beehiiv.com/">Subscribe to the Morning Paper</a>.</footer>
 </main>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+
+<script>
+/* PC chip-rail rollout — Jan 1, 2027: anchor-rail scrollspy */
+(function(){
+  var rail=document.querySelector('.pc-rail'); if(!rail) return;
+  var chips=Array.prototype.slice.call(rail.querySelectorAll('.pc-chip'));
+  var secs=chips.map(function(c){var id=c.getAttribute('href');return (id&&id.charAt(0)==='#')?document.querySelector(id):null;});
+  function center(chip){var br=rail.getBoundingClientRect(),bb=chip.getBoundingClientRect();var t=rail.scrollLeft+(bb.left-br.left)-(rail.clientWidth-chip.offsetWidth)/2;rail.scrollTo({left:Math.max(0,t),behavior:'smooth'});}
+  function setActive(chip,scroll){chips.forEach(function(c){c.classList.toggle('active',c===chip);});if(scroll)center(chip);}
+  var lockUntil=0;
+  chips.forEach(function(chip,i){chip.addEventListener('click',function(e){var el=secs[i];if(!el)return;e.preventDefault();setActive(chip,true);lockUntil=Date.now()+700;el.scrollIntoView({behavior:'smooth',block:'start'});});});
+  var ticking=false;
+  function spy(){ticking=false;if(Date.now()<lockUntil)return;var topOff=window.matchMedia('(max-width:700px)').matches?0:0;var line=window.scrollY+topOff+rail.offsetHeight+22;var cur=secs[0];for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=line)cur=secs[i];}if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=secs[secs.length-1];var chip=chips[secs.indexOf(cur)];if(chip&&!chip.classList.contains('active'))setActive(chip,true);}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(spy);}},{passive:true});
+  spy();
+})();
+</script>
 </body>
 </html>

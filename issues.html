@@ -144,6 +144,17 @@
 <meta name="theme-color" content="#051E47">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Progressive Conv.">
+
+<style>
+/* PC chip-rail rollout — Jan 1, 2027 (DoorDash pattern, approved prototype): sticky in-page chip rail */
+.pc-railwrap{background:var(--bg)}
+.pc-rail{display:flex;gap:8px;align-items:center;overflow-x:auto;overflow-y:hidden;padding:9px 2px 11px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch}
+.pc-rail::-webkit-scrollbar{display:none}
+.pc-chip{box-sizing:border-box;flex:0 0 auto;min-height:44px;display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;border:2px solid var(--navy);background:var(--card);color:var(--navy);font-family:"Archivo",sans-serif;font-size:.92rem;font-weight:700;line-height:1.15;white-space:nowrap;cursor:pointer;text-decoration:none}
+.pc-chip.active{background:#F5E642;border-color:var(--navy);color:#051E47;font-weight:900}
+@media(max-width:700px){.pc-railwrap{position:sticky;top:56px;z-index:15}}
+</style>
+<style>.pc-note{font-size:.85rem;color:var(--ink2,#5a6a86);margin:6px 2px 4px}</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>Friday, January 1, 2027 · Albany, New York</span><span>The Morning Progressive — daily at <strong>5:00 a.m. ET</strong></span></div></div>
@@ -164,8 +175,24 @@
 <h1>The Issues</h1>
 <p class="dek">One page per issue, written to be used: what the issue is, how it works right now, who it hits, what’s actually proposed, the honest counter-argument, and who’s working on it — every number sourced, every page carrying the date it was last verified.</p>
 <p class="body checked">The library is built one explainer a day, in the order of our standing <a href="https://progressiveconversations.com/start-here.html">issue map</a>’s build queue — least-recently-covered first, so the gaps get filled before the greatest hits get polished. Issues with a finished explainer link to it; the rest are listed so you can see the whole map, and each links here as its page is built.</p>
+<div class="pc-railwrap">
+<nav class="pc-rail" id="issuesRail" aria-label="Filter issues by category">
+<button class="pc-chip active" type="button" data-cat="all">All</button>
+<button class="pc-chip" type="button" data-cat="econ">Economic Justice</button>
+<button class="pc-chip" type="button" data-cat="health">Healthcare</button>
+<button class="pc-chip" type="button" data-cat="climate">Climate &amp; Environment</button>
+<button class="pc-chip" type="button" data-cat="civil">Civil Rights</button>
+<button class="pc-chip" type="button" data-cat="criminal">Criminal Justice</button>
+<button class="pc-chip" type="button" data-cat="education">Education</button>
+<button class="pc-chip" type="button" data-cat="democracy">Democracy</button>
+<button class="pc-chip" type="button" data-cat="immigration">Immigration &amp; Foreign Policy</button>
+<button class="pc-chip" type="button" data-cat="tech">Technology &amp; Privacy</button>
+</nav>
+</div>
+<p class="pc-note" id="issuesNote">Showing all 9 categories.</p>
 
-<h2 class="sec">Economic Justice &amp; Labor</h2>
+
+<div class="pc-cat" data-cat="econ"><h2 class="sec">Economic Justice &amp; Labor</h2>
 <ul>
 <li><strong><a href="issues/living-wage.html">Living Wage</a></strong> — Raising the federal minimum wage and tying it to inflation so workers can meet basic costs of living.</li>
 <li><strong>Wealth &amp; Tax Reform</strong> — Higher taxes on billionaires and large corporations, eliminating tax loopholes (such as stepped-up basis), using tax policy to reduce income inequality.</li>
@@ -175,9 +202,9 @@
 <li><strong>Housing Affordability</strong> — Increasing the supply of affordable housing, expanding renter protections, and ending homelessness through public investment.</li>
 <li><strong>Consumer Protection &amp; Financial Regulation</strong> — Defending the CFPB, fighting predatory lending and junk fees, regulating banks and Wall Street, and public or postal banking.</li>
 <li><strong>Rural &amp; Agricultural America</strong> — Farmworkers’ rights, fair food systems, rural hospitals, and rural broadband — the movement’s rural wing.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Healthcare</h2>
+<div class="pc-cat" data-cat="health"><h2 class="sec">Healthcare</h2>
 <ul>
 <li><strong>Universal Healthcare</strong> — Single-payer (Medicare for All) — healthcare as a human right without out-of-pocket costs at the point of service.</li>
 <li><strong>Prescription Drug Costs</strong> — Government negotiation of lower drug prices and caps on essential medications.</li>
@@ -185,27 +212,27 @@
 <li><strong><a href="issues/mental-health.html">Mental Health</a></strong> — Expanding funding and access to mental health care and addiction treatment.</li>
 <li><strong>Public Health</strong> — Pandemic preparedness, medical research funding, and the public-health agencies and infrastructure themselves.</li>
 <li><strong>Care Economy</strong> — Elder care, home care, long-term care, and the caregiving workforce — wages, staffing, and paid leave for the people who do the caring.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Climate &amp; Environment</h2>
+<div class="pc-cat" data-cat="climate"><h2 class="sec">Climate &amp; Environment</h2>
 <ul>
 <li><strong><a href="issues/clean-energy-transition.html">Clean Energy Transition</a></strong> — Rapid move from fossil fuels to renewables toward net-zero, often framed as a Green New Deal.</li>
 <li><strong><a href="issues/environmental-justice.html">Environmental Justice</a></strong> — Directing clean energy investment and pollution remediation to low-income communities and communities of color.</li>
 <li><strong><a href="issues/green-jobs.html">Green Jobs</a></strong> — High-paying, unionized jobs in clean energy, sustainable agriculture, and public infrastructure.</li>
 <li><strong><a href="issues/corporate-accountability.html">Corporate Accountability</a></strong> — Holding polluters financially accountable; protecting public lands, waterways, and national parks.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Civil Rights &amp; Social Justice</h2>
+<div class="pc-cat" data-cat="civil"><h2 class="sec">Civil Rights &amp; Social Justice</h2>
 <ul>
 <li><strong>Racial Justice</strong> — Addressing systemic racism, closing the racial wealth gap, investing in historically marginalized communities — and reparations as a named policy debate.</li>
 <li><strong><a href="issues/arts-and-culture.html">Arts &amp; Culture</a></strong> — Public funding for the arts, humanities, and cultural institutions as public goods.</li>
-<li><strong>LGBTQ+ Rights</strong> — Federal non-discrimination protections (Equality Act), protecting transgender rights and healthcare.</li>
+<li><strong><a href="issues/lgbtq-rights.html">LGBTQ+ Rights</a></strong> — Federal non-discrimination protections (Equality Act), protecting transgender rights and healthcare.</li>
 <li><strong>Gender Equity</strong> — Closing the gender pay gap; combating workplace discrimination and harassment.</li>
 <li><strong>Indigenous Rights</strong> — Tribal sovereignty, honoring federal treaties, protecting Indigenous lands and communities.</li>
 <li><strong>Disability Rights</strong> — Accessibility standards, healthcare support, and employment protections.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Criminal Justice &amp; Legal Reform</h2>
+<div class="pc-cat" data-cat="criminal"><h2 class="sec">Criminal Justice &amp; Legal Reform</h2>
 <ul>
 <li><strong>Ending Mass Incarceration</strong> — Eliminating mandatory minimums, phasing out private prisons, reducing incarceration for nonviolent offenses.</li>
 <li><strong>Police Reform</strong> — Accountability, transparency, independent oversight; shifting some funding toward community-based crisis intervention.</li>
@@ -213,41 +240,41 @@
 <li><strong>Abolishing the Death Penalty</strong> — Ending capital punishment at federal and state levels.</li>
 <li><strong>Gun Violence Prevention</strong> — Universal background checks, red flag laws, bans on assault-style weapons.</li>
 <li><strong>Surveillance &amp; Police Technology</strong> — Facial recognition, data brokers selling to law enforcement, and warrantless government surveillance (FISA).</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Education</h2>
+<div class="pc-cat" data-cat="education"><h2 class="sec">Education</h2>
 <ul>
 <li><strong>Public Education Funding</strong> — More federal funding for K–12 public schools, raising teacher pay, opposing private school vouchers.</li>
 <li><strong>Higher Education</strong> — Tuition-free public colleges, universities, and trade schools for working-class families.</li>
 <li><strong>Student Debt Relief</strong> — Canceling or significantly reducing federal student loan debt.</li>
 <li><strong>Universal Pre-K &amp; Childcare</strong> — Affordable, universally accessible early childhood education and childcare.</li>
 <li><strong>Free Expression in Education</strong> — Fighting book bans, curriculum censorship, and attacks on academic freedom.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Democracy &amp; Governance</h2>
+<div class="pc-cat" data-cat="democracy"><h2 class="sec">Democracy &amp; Governance</h2>
 <ul>
 <li><strong>Voting Rights</strong> — Expanding ballot access, automatic voter registration, restoring the Voting Rights Act, ending partisan gerrymandering.</li>
 <li><strong>Campaign Finance Reform</strong> — Overturning Citizens United, curbing corporate money and Super PACs, publicly funded elections.</li>
 <li><strong>Anti-Corruption &amp; Ethics</strong> — Banning congressional stock trading, restricting lobbying by former officials, binding ethics codes for the Supreme Court.</li>
 <li><strong>Structural Reforms</strong> — Filibuster, Supreme Court expansion, D.C. and Puerto Rico statehood, Electoral College reform or abolition.</li>
 <li><strong>Media Democracy</strong> — Media ownership and consolidation, public media funding, and the survival of local news as democratic infrastructure.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Immigration &amp; Foreign Policy</h2>
+<div class="pc-cat" data-cat="immigration"><h2 class="sec">Immigration &amp; Foreign Policy</h2>
 <ul>
 <li><strong>Humane Immigration Reform</strong> — Pathway to citizenship (including Dreamers), protecting asylum seekers, reforming or demilitarizing immigration enforcement.</li>
 <li><strong>Diplomacy Over Intervention</strong> — Ending “forever wars,” prioritizing diplomacy and human rights, curbing unilateral military interventions.</li>
 <li><strong>Defense Spending</strong> — Reducing the Pentagon budget and reallocating funds to domestic programs, infrastructure, and diplomacy.</li>
 <li><strong>Foreign Aid &amp; Humanitarian Policy</strong> — What aid actually does on the ground, and what cutting it costs in lives and stability.</li>
 <li><strong>Fair Trade</strong> — Trade policy that protects workers, farmers, and the environment at home and abroad instead of privileging corporate rights.</li>
-</ul>
+</ul></div>
 
-<h2 class="sec">Technology &amp; Data Privacy</h2>
+<div class="pc-cat" data-cat="tech"><h2 class="sec">Technology &amp; Data Privacy</h2>
 <ul>
 <li><strong>Digital Privacy</strong> — Strong federal data privacy protections; restricting how tech companies collect and monetize personal data.</li>
 <li><strong>AI &amp; Platform Regulation</strong> — Safety, transparency, and labor standards for AI; regulating big tech platforms to protect children and prevent monopolies.</li>
 <li><strong>Net Neutrality</strong> — Broadband as a public utility; equal access; no ISP throttling.</li>
-</ul>
+</ul></div>
 
 <p class="checked">Last verified: <strong>January 1, 2027</strong>. The map is the whole movement as we cover it — if an issue belongs here and isn’t, <a href="https://progressiveconversations.com/submit-an-issue.html">send it in</a>.</p>
 <div class="subbox"><p class="subbox-h">Get the full story every morning — free</p><p class="subbox-p">The Morning Progressive: the day’s stories, fact-checks and voices, in your inbox at 5 a.m. ET.</p><a class="btn primary" href="https://progressiveconversations-newsletter.beehiiv.com/" target="_blank" rel="noopener">Subscribe free ↗</a></div>
@@ -279,6 +306,24 @@
 
 <script>
 (function(){var t=document.querySelector(".mnav-toggle");if(!t||!t.closest)return;var nav=t.closest("nav.main");if(!nav)return;t.addEventListener("click",function(){var open=nav.classList.toggle("mnav-open");t.setAttribute("aria-expanded",open?"true":"false");t.textContent=open?"Close":"Menu";});})();
+</script>
+
+<script>
+/* PC chip-rail rollout — Jan 1, 2027: issues category filter rail */
+(function(){
+  var rail=document.getElementById('issuesRail'); if(!rail) return;
+  var chips=Array.prototype.slice.call(rail.querySelectorAll('.pc-chip'));
+  var cats=Array.prototype.slice.call(document.querySelectorAll('.pc-cat'));
+  var note=document.getElementById('issuesNote');
+  function center(chip){var br=rail.getBoundingClientRect(),bb=chip.getBoundingClientRect();var t=rail.scrollLeft+(bb.left-br.left)-(rail.clientWidth-chip.offsetWidth)/2;rail.scrollTo({left:Math.max(0,t),behavior:'smooth'});}
+  chips.forEach(function(chip){chip.addEventListener('click',function(){
+    chips.forEach(function(c){c.classList.toggle('active',c===chip);});
+    center(chip);
+    var key=chip.getAttribute('data-cat');
+    cats.forEach(function(cat){cat.style.display=(key==='all'||cat.getAttribute('data-cat')===key)?'':'none';});
+    if(note){note.textContent=(key==='all')?'Showing all '+cats.length+' categories.':'Showing 1 of '+cats.length+' categories \u2014 tap \u201cAll\u201d to see the whole library.';}
+  });});
+})();
 </script>
 </body>
 </html>
