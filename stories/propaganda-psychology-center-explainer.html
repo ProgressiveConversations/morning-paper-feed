@@ -34,11 +34,39 @@ h1{font-size:2.1rem;line-height:1.2;margin-bottom:12px}
 .body h2{font-size:1.35rem;margin:28px 0 10px}
 footer{background:#051E47;color:#c8d2e0;font-family:Arial,Helvetica,sans-serif;font-size:.82rem;padding:22px 20px;text-align:center}
 footer a{color:#F5E642}
+
+/* PC story rail — Jan 1, 2027 (DoorDash pattern, approved prototype): slim sticky in-story rail; the masthead scrolls away */
+.pc-rail{display:flex;gap:8px;align-items:center;overflow-x:auto;overflow-y:hidden;padding:6px 12px;background:#051E47;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;position:sticky;top:0;z-index:30}
+.pc-rail::-webkit-scrollbar{display:none}
+.pc-rail .pc-chip{flex:0 0 auto;box-sizing:border-box;min-height:44px;display:inline-flex;align-items:center;padding:8px 13px;border-radius:999px;border:2px solid rgba(255,255,255,.85);background:transparent;color:#fff;font-family:"Archivo",sans-serif;font-size:.85rem;font-weight:700;line-height:1.15;white-space:nowrap;cursor:pointer;text-decoration:none}
+.pc-rail .pc-chip.active{background:#F5E642;border-color:#F5E642;color:#051E47;font-weight:900}
+h2[id]{scroll-margin-top:68px}
+/* PC more-like-this — Jan 1, 2027 (DoorDash pattern, approved prototype): related coverage as a chip row at the foot of the story */
+.pc-more{margin:26px 0 4px}
+.pc-more-label{font-family:"Archivo",sans-serif;font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#5a6a86;margin:0 0 8px}
+.pc-morail{display:flex;gap:8px;align-items:center;overflow-x:auto;overflow-y:hidden;padding:2px 0 4px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch}
+.pc-morail::-webkit-scrollbar{display:none}
+.pc-morail .pc-chip{flex:0 0 auto;box-sizing:border-box;min-height:44px;display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;border:2px solid #051E47;background:#fff;color:#051E47;font-family:"Archivo",sans-serif;font-size:.9rem;font-weight:700;line-height:1.15;white-space:nowrap;cursor:pointer;text-decoration:none}
 </style>
 </head>
 <body>
 <header><div class="brand">PROGRESSIVE <span>CONVERSATIONS</span></div><div class="tag">One stop shop for all things progressive.</div></header>
-<div class="wrap">
+<!-- PC-STORY-RAIL:START (slim in-story rail — Jan 1, 2027; special case: this page has no <main> element; applied by mobile-nav-fullsite-rollout one-off for this file) -->
+<nav class="pc-rail" id="storyRail" aria-label="Jump to a part of this story">
+<a class="pc-chip active" href="#pc-top">The Story</a>
+<a class="pc-chip" href="#p1">Repeat it until it feels like wisdom</a>
+<a class="pc-chip" href="#p2">Comfort first, think later</a>
+<a class="pc-chip" href="#p3">One villain</a>
+<a class="pc-chip" href="#p4">Team before truth</a>
+<a class="pc-chip" href="#p5">Flood the zone with process</a>
+<a class="pc-chip" href="#p6">Glue two unlike things into a balance</a>
+<a class="pc-chip" href="#p7">Make it smug</a>
+<a class="pc-chip" href="#p8">Never correct, never admit</a>
+<a class="pc-chip" href="#p9">Say it like the respectable people</a>
+<a class="pc-chip" href="#p10">Sell the feeling, hide the ask</a>
+</nav>
+<!-- PC-STORY-RAIL:END -->
+<div id="pc-top" class="wrap">
 <div class="back"><a href="https://progressiveconversations.com/">&larr; The Morning Progressive</a></div>
 <div class="kicker">The Morning Progressive &middot; Explainer &middot; Dec 23</div>
 <h1>The Psychology of Propaganda: The Center</h1>
@@ -46,31 +74,31 @@ footer a{color:#F5E642}
 <div class="body">
 <p>The right&rsquo;s version shouts. The left&rsquo;s version shames. The center&rsquo;s version does neither — and that&rsquo;s the trick of it. Centrist propaganda doesn&rsquo;t try to make you angry or guilty. It tries to make you calm. It soothes. And a soothed audience is the easiest audience in the world to steer, because it never feels steered at all.</p>
 <p>This is the third piece in our series on how propaganda works. The machine has ten moving parts. Here they are, in simple terms.</p>
-<h2>1. Repeat it until it feels like wisdom</h2>
+<h2 id="p1">1. Repeat it until it feels like wisdom</h2>
 <p>&ldquo;Both sides do it.&rdquo; You&rsquo;ve heard that sentence after every scandal, every lie, every abuse of power, for your entire life. It was never proven. It was just repeated.</p>
 <p>Psychologists have a name for what repetition does. In 1977, Lynn Hasher and her colleagues showed that statements people hear more than once get rated as truer — whether they&rsquo;re true or not. Later work, including a 2015 study by Lisa Fazio and her co-authors, found the effect holds even when people know enough to spot the falsehood. Familiarity feels like evidence. A sentence said after every story, whatever the story showed, eventually stops sounding like a claim and starts sounding like a law of nature.</p>
-<h2>2. Comfort first, think later</h2>
+<h2 id="p2">2. Comfort first, think later</h2>
 <p>Every version of this machine sells a feeling. The right sells fear. The left sells shame. The center sells relief — the deep, warm feeling of being the reasonable one in the room. Once the feeling lands, the argument doesn&rsquo;t have to. You&rsquo;re not being persuaded of anything, exactly. You&rsquo;re being congratulated. And nobody fact-checks a compliment.</p>
-<h2>3. One villain: a direction</h2>
+<h2 id="p3">3. One villain: a direction</h2>
 <p>Every machine needs a bad guy. The center&rsquo;s bad guy isn&rsquo;t a group of people. It&rsquo;s a direction: &ldquo;the extremes.&rdquo; &ldquo;The fringes.&rdquo; &ldquo;The far left and the far right,&rdquo; always named in one breath, as if they were the same thing in the same amounts. Anyone pushing hard for change — any change, from any side — gets filed under the same label. The villain is volume. The villain is urgency. Which means the one thing this machine can never be against is the way things already are.</p>
-<h2>4. Team before truth</h2>
+<h2 id="p4">4. Team before truth</h2>
 <p>The center has a team too. The team is the adults in the room, and the uniform is a posture: calm, measured, above it all. Dan Kahan&rsquo;s research on identity-protective cognition shows people defend the claims their group lives by, because being wrong in public costs standing. The center runs the same play with better manners. Question the posture and you&rsquo;re not answered — you&rsquo;re diagnosed. Emotional. Hysterical. Partisan. The posture is protected harder than any fact, because the posture is the product.</p>
-<h2>5. Flood the zone with process</h2>
+<h2 id="p5">5. Flood the zone with process</h2>
 <p>Polls. Strategy. Electability. Who&rsquo;s up, who&rsquo;s down, who&rsquo;s winning the week. Cover a campaign as a game long enough and the governing never gets a turn.</p>
 <p>This one has receipts. Harvard&rsquo;s Shorenstein Center studied coverage of the 2016 general election across ten major outlets. Thomas Patterson&rsquo;s report found that the horse race — polls, strategy, the contest itself — made up 42 percent of general-election coverage. Policy, what the candidates would actually do with the job, made up 10 percent. In Patterson&rsquo;s words, policy coverage &ldquo;was given less than a fourth the space and airtime given to the horserace.&rdquo; The race is exciting and endless and means nothing the day after the election. The policy is the part that governs your life for four years. Guess which one got the cameras.</p>
-<h2>6. Glue two unlike things into a balance</h2>
+<h2 id="p6">6. Glue two unlike things into a balance</h2>
 <p>Here&rsquo;s the center&rsquo;s signature move. Take one side&rsquo;s documented lie and the other side&rsquo;s exaggeration. Put them on a scale. Announce that the scale balances. The word &ldquo;both&rdquo; just did the work the evidence was supposed to do.</p>
 <p>On genuinely open questions, hearing both sides is the job. The mechanic is what happens when the evidence isn&rsquo;t balanced and the coverage is anyway. Two researchers, Maxwell and Jules Boykoff, counted it. They sampled 636 stories on global warming from the New York Times, the Washington Post, the Los Angeles Times, and the Wall Street Journal, published between 1988 and 2002. In 52.7 percent of them, the coverage gave roughly equal weight to the scientific consensus — humans are warming the planet — and to the claim that natural causes alone explain it, a claim the evidence had already left behind. Their paper is called &ldquo;Balance as Bias,&rdquo; and the title is the finding.</p>
 <p>The tobacco industry wrote the playbook decades earlier. A 1969 Brown &amp; Williamson memo, now public in the tobacco documents archive, put it in one sentence: &ldquo;Doubt is our product.&rdquo; You don&rsquo;t have to win the argument. You just have to keep it looking like an argument — two sides, equal time, no conclusion — while the product keeps selling. Naomi Oreskes and Erik Conway documented in <em>Merchants of Doubt</em> how some of the same hired scientists carried that play from tobacco to climate. And in 2011, the BBC&rsquo;s own Trust review of its science coverage, led by Professor Steve Jones, admitted the formula gave &ldquo;undue emphasis&rdquo; to minority views on settled questions. An institution looked at its own balance and named the bias in it. That almost never happens. Which brings us to the next part.</p>
-<h2>7. Make it smug</h2>
+<h2 id="p7">7. Make it smug</h2>
 <p>The sigh. The knowing look. Everybody in politics is ridiculous, both parties are a mess, isn&rsquo;t it all just absurd. Mockery aimed at everyone equally feels like independence. Mostly it&rsquo;s a hiding place. If everything is a joke, you never have to say which claim was true — and saying which claim was true is the one thing this machine is built to avoid.</p>
-<h2>8. Never correct, never admit</h2>
+<h2 id="p8">8. Never correct, never admit</h2>
 <p>When the sensible middle turns out to have been wrong, nobody apologizes. The middle just moves. The goalposts relocate, the conversation starts fresh, and the people who were right early — the ones who were called extreme for it — get written out of the retelling.</p>
 <p>Before the Iraq invasion in 2003, the prestige press largely amplified the government&rsquo;s case that Saddam Hussein had weapons of mass destruction. One bureau didn&rsquo;t: Knight Ridder&rsquo;s Washington reporters, Jonathan Landay and Warren Strobel among them, kept publishing skeptical stories sourced to intelligence officials who doubted the claims. They were treated as outliers. They were right. The weapons weren&rsquo;t there. The New York Times later published an editors&rsquo; note acknowledging its own coverage had been flawed — a rare, honest postmortem. But notice what happened to the respectable middle: it didn&rsquo;t conclude it had failed. It concluded the subject was closed, and moved on, its authority intact. The skeptics didn&rsquo;t get the authority. Being right early earned them nothing, because the machine doesn&rsquo;t keep score. Keeping score would require admitting there was a game.</p>
 <p>A fairness note, because this series holds itself to the same standard: corrections do work on audiences. Thomas Wood and Ethan Porter tested it across more than ten thousand subjects and found that corrections, on average, move people&rsquo;s beliefs toward the truth — even people predisposed to resist them. The problem in this beat isn&rsquo;t that correcting is useless. It&rsquo;s that the respectable middle so rarely does it out loud.</p>
-<h2>9. Say it like the respectable people already agree</h2>
+<h2 id="p9">9. Say it like the respectable people already agree</h2>
 <p>The consensus of the comfortable gets presented as the boundary of what&rsquo;s possible. Anything outside it isn&rsquo;t argued against — it&rsquo;s dismissed in advance with a single word: unrealistic. Not wrong. Not unwise. Unrealistic, as if reality itself had voted. But &ldquo;realistic&rdquo; here just means &ldquo;what the people currently holding power will currently accept.&rdquo; It&rsquo;s a weather report about power, dressed up as a law of physics.</p>
-<h2>10. Sell the feeling, hide the ask</h2>
+<h2 id="p10">10. Sell the feeling, hide the ask</h2>
 <p>So what does the machine want? Reasonableness is the product: the subscription, the brand, the seat at the table, the reputation for being the sane one. And the practical result, every time, is the same. Whoever already holds power wins by default, because &ldquo;not yet&rdquo; and &ldquo;slow down&rdquo; always land in their favor. Psychologists William Samuelson and Richard Zeckhauser documented the underlying tilt back in 1988: given a choice, people disproportionately pick the status quo, whatever it is. A politics built on calm will always cash that tilt in for the people the current arrangement already serves. Doing nothing gets treated as the neutral option. It never is. Doing nothing is a decision — one that keeps every current winner winning.</p>
 <p>That&rsquo;s the tell. Centrist propaganda rarely tells you something false. It tells you the truth matters less than the tone — and that the safest place is wherever things already stand.</p>
 <p>Ask who the calm serves. Then decide how calm you feel like being.</p>
@@ -108,6 +136,13 @@ footer a{color:#F5E642}
 </ul>
 <p style="font-size:.85rem;color:#555">Photos: Wikimedia Commons, credited in the video. Video narration: AI voice (house voice). This is an explainer — it carries no fact-check verdict; the research claims above are the receipts.</p>
 </div>
+<!-- PC-MORE-LIKE-THIS:START (Jan 1, 2027; special case: inserted before the comments block because this page has no <main>) -->
+<div class="pc-more"><p class="pc-more-label">More like this</p><nav class="pc-morail" aria-label="Related coverage">
+<a class="pc-chip" href="https://progressiveconversations.com/stories/propaganda-psychology-explainer.html">The Psychology of Propaganda, in Simple Terms</a>
+<a class="pc-chip" href="https://progressiveconversations.com/stories/propaganda-psychology-left-explainer.html">Same Machine, Different Fuel</a>
+<a class="pc-chip" href="https://progressiveconversations.com/issues.html">Issues Library</a>
+</nav></div>
+<!-- PC-MORE-LIKE-THIS:END -->
 <!-- PC-COMMENTS:START (Discussion block — Discord since Dec 26, 2026. The guarded Giscus loader below is parked and never activates; see ~/workspace/progressive-conversations/comments-giscus/README.md) -->
 <section class="pc-comments" aria-label="Comments">
 <div class="wrap">
@@ -141,5 +176,23 @@ footer a{color:#F5E642}
 </section>
 <!-- PC-COMMENTS:END -->
 <footer>Progressive Conversations &middot; <a href="https://progressiveconversations.com/">progressiveconversations.com</a> &middot; Get The Morning Progressive free every morning.</footer>
+<!-- PC-STORY-RAIL-JS:START -->
+<script>
+/* PC story rail scrollspy — Jan 1, 2027. */
+(function(){
+  var rail=document.getElementById('storyRail'); if(!rail) return;
+  var chips=Array.prototype.slice.call(rail.querySelectorAll('.pc-chip'));
+  var secs=chips.map(function(c){var id=c.getAttribute('href');return (id&&id.charAt(0)==='#')?document.querySelector(id):null;});
+  function center(chip){var br=rail.getBoundingClientRect(),bb=chip.getBoundingClientRect();var t=rail.scrollLeft+(bb.left-br.left)-(rail.clientWidth-chip.offsetWidth)/2;rail.scrollTo({left:Math.max(0,t),behavior:'smooth'});}
+  function setActive(chip,scroll){chips.forEach(function(c){c.classList.toggle('active',c===chip);});if(scroll)center(chip);}
+  var lockUntil=0;
+  chips.forEach(function(chip,i){chip.addEventListener('click',function(e){var el=secs[i];if(!el)return;e.preventDefault();setActive(chip,true);lockUntil=Date.now()+700;el.scrollIntoView({behavior:'smooth',block:'start'});});});
+  var ticking=false;
+  function spy(){ticking=false;if(Date.now()<lockUntil)return;var line=window.scrollY+rail.offsetHeight+12;var cur=secs[0];for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=line)cur=secs[i];}if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=secs[secs.length-1];var chip=chips[secs.indexOf(cur)];if(chip&&!chip.classList.contains('active'))setActive(chip,true);}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(spy);}},{passive:true});
+  spy();
+})();
+</script>
+<!-- PC-STORY-RAIL-JS:END -->
 </body>
 </html>
